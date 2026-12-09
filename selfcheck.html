@@ -285,7 +285,7 @@ function parse(md){
     if ((m = /^\x3c!--\s*成本標籤:\s*(.*?)\s*-->/.exec(line))){
       for (const kv of m[1].split(/\s+/)){ const [k,v] = kv.split('='); const p = {'錢':'money','時間':'time','毅力':'will','收益':'level','口徑':'lens'}[k]; if (p) e[p] = v; }
     }
-    else if ((m = /^- 說人話：(.*)$/.exec(line))) e.human = m[1];
+    else if ((m = /^- (?:說人話|簡單講)：(.*)$/.exec(line))) e.human = m[1];
     else if ((m = /^- 成本：(.*)$/.exec(line))) e.cost = m[1];
     else if ((m = /^- 證據等級：\s*([ABC])/.exec(line))) e.grade = m[1];
     else if ((m = /^- 備註：(.*)$/.exec(line))) e.note = m[1];

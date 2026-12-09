@@ -36,7 +36,7 @@ const norm = s => s.replace(/\s+/g, '')
   .replace(/第\d+(節|條)/g, '第#$1')
   .replace(/(第#條)（[^（）]{1,30}）/g, '$1');
 
-const FIELD_MAP = { 成本: '成本', 说人话: '說人話', 說人話: '說人話', 收益: '收益', 证据等级: '證據等級', 證據等級: '證據等級', 备注: '備註', 備註: '備註' };
+const FIELD_MAP = { 成本: '成本', 说人话: '說人話', 說人話: '說人話', 簡單講: '說人話', 收益: '收益', 证据等级: '證據等級', 證據等級: '證據等級', 备注: '備註', 備註: '備註' };
 
 function parse(text) {
   const out = [];
@@ -49,7 +49,7 @@ function parse(text) {
       out.push(e); continue;
     }
     if (!e) continue;
-    if ((m = /^- (成本|说人话|說人話|收益|证据等级|證據等級|备注|備註)：(.*)$/.exec(line))) e.f[FIELD_MAP[m[1]]] = m[2].trim();
+    if ((m = /^- (成本|说人话|說人話|簡單講|收益|证据等级|證據等級|备注|備註)：(.*)$/.exec(line))) e.f[FIELD_MAP[m[1]]] = m[2].trim();
   }
   for (const x of out) x.n = Object.fromEntries(FIELDS.map(k => [k, norm(x.f[k] ?? '')]));
   return out;
