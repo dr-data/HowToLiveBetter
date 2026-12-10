@@ -21,10 +21,10 @@ const CHECK_ONLY = process.argv.includes('--check');
 
 // 節內的裸引用（「見第 8 條」）只在這幾個欄位裡找：來源欄裡的「第 N 條」幾乎都是
 // 法條條款號，掃進來全是誤報。
-const FIELDS = /^- (說人話|收益|備註|成本)：/;
+const FIELDS = /^- (說人話|簡單講|收益|備註|成本)：/;
 // 但帶節號的跨節引用（「見第 11 節第 16 條」）不會和法條混淆，來源欄裡也有，一併掃。
 // book/26 第 103 條那處「日誌留存見第 11 節第 16 條」就寫在來源欄裡，差點漏掉。
-const CROSS_FIELDS = /^- (說人話|收益|備註|成本|來源)：/;
+const CROSS_FIELDS = /^- (說人話|簡單講|收益|備註|成本|來源)：/;
 
 const files = readdirSync(resolve(ROOT, 'book')).filter(f => /^\d\d-.*\.md$/.test(f)).sort();
 // docs/ 下的長文也掃。它們和節首引言一樣，長期不在掃描範圍內：條號被順延撞歪時

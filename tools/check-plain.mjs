@@ -77,8 +77,9 @@ for (const f of files) {
   for (const line of lines) {
     const h = line.match(/^### (\d+)\. (.*)$/);
     if (h) { flush(); no = Number(h[1]); title = h[2]; fields = {}; continue; }
-    const m = line.match(/^- (說人話|成本|收益)：(.*)$/);
-    if (m && no) fields[m[1]] = m[2];
+    const m = line.match(/^- (說人話|簡單講|成本|收益)：(.*)$/);
+    // 第 1 節標成「簡單講」，和第 2 節起的「說人話」是同一欄。
+    if (m && no) fields[m[1] === '簡單講' ? '說人話' : m[1]] = m[2];
   }
   flush();
 }
