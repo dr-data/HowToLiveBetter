@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemini 劃詞改稿台</title>
+<style>
+  :root {
+    --bg: #15171e;
+    --panel: #1e212b;
+    --soft: #262a36;
+    --border: rgba(255,255,255,.12);
+    --t1: #f2f4f8;
+    --t2: #c4c9da;
+    --t3: #8c93aa;
+    --brand: #5c73e7;
+    --brand2: #a8b5ff;
+    --green: #10b981;
+    --red: #f43f5e;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--t1);
+    font: 13px/1.55 "Inter", -apple-system, BlinkMacSystemFont, "PingFang HK", "PingFang SC", sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 14px;
+    background: #111319;
+    border-bottom: 1px solid var(--border);
+  }
+  header b {
+    font-size: 13.5px;
+    color: var(--brand2);
+  }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--soft);
+    color: var(--t2);
+    border-radius: 7px;
+    padding: 4px 10px;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .btn:hover {
+    border-color: var(--brand2);
+    color: #fff;
+  }
+  .btn.pri {
+    border: 0;
+    background: linear-gradient(135deg, #4f6ef7, #3451b2);
+    color: #fff;
+    font-weight: 600;
+    padding: 6px 14px;
+  }
+  .btn.pri:hover { filter: brightness(1.08); }
+  .btn.pri:disabled { opacity: .5; cursor: not-allowed; }
+  .btn.rep {
+    border-color: var(--green);
+    background: rgba(16,185,129,.18);
+    color: #6ee7b7;
+    font-weight: 600;
+  }
+  .btn.rep:hover { background: rgba(16,185,129,.3); color: #fff; }
+  .btn.danger:hover { border-color: var(--red); color: #fda4af; }
+
+  main {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    flex: 1;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .sec-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--brand2);
+  }
+  .quote {
+    padding: 8px 10px;
+    border-left: 3px solid var(--brand);
+    background: rgba(255,255,255,.04);
+    border-radius: 0 7px 7px 0;
+    color: var(--t2);
+    font-size: 12.5px;
+    max-height: 110px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .chip {
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,.04);
+    color: var(--t2);
+    border-radius: 999px;
+    padding: 3px 9px;
+    font: inherit;
+    font-size: 11.5px;
+    cursor: pointer;
+  }
+  .chip:hover {
+    border-color: var(--brand2);
+    color: #fff;
+    background: rgba(92,115,231,.2);
+  }
+  .chip.on {
+    border-color: #6ee7b7;
+    background: rgba(16,185,129,.22);
+    color: #a7f3d0;
+    font-weight: 600;
+  }
+  textarea {
+    width: 100%;
+    resize: vertical;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: #12141a;
+    color: var(--t1);
+    font: inherit;
+    line-height: 1.55;
+  }
+  textarea:focus {
+    outline: none;
+    border-color: var(--brand2);
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .chk {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: var(--t3);
+    cursor: pointer;
+    user-select: none;
+  }
+  .chk input { accent-color: var(--brand); margin: 0; }
+  .msg { font-size: 12px; color: var(--t3); }
+  .cands { display: flex; flex-direction: column; gap: 4px; }
+  .cand {
+    text-align: left;
+    border: 1px solid rgba(16,185,129,.35);
+    background: rgba(16,185,129,.1);
+    color: #c8f5e0;
+    border-radius: 7px;
+    padding: 5px 9px;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .cand:hover { background: rgba(16,185,129,.22); color: #fff; }
+  .acts { display: flex; flex-wrap: wrap; gap: 6px; }
+
+  /* Edit list */
+  .ed-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .ed-empty {
+    color: var(--t3);
+    text-align: center;
+    padding: 14px 6px;
+    font-size: 12px;
+  }
+  .ed-item {
+    padding: 9px 10px;
+    border-radius: 8px;
+    background: rgba(255,255,255,.04);
+    border: 1px solid var(--border);
+    font-size: 12px;
+  }
+  .ed-head {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 5px;
+  }
+  .ed-link {
+    flex: 1;
+    min-width: 0;
+    color: var(--brand2);
+    font-weight: 600;
+    text-decoration: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .ed-link:hover { text-decoration: underline; }
+  .ed-diff { word-break: break-word; line-height: 1.5; }
+  .ed-diff del {
+    color: #fda4af;
+    background: rgba(244,63,94,.16);
+    text-decoration: line-through;
+    padding: 0 3px;
+    border-radius: 3px;
+  }
+  .ed-diff ins {
+    color: #6ee7b7;
+    background: rgba(16,185,129,.16);
+    text-decoration: none;
+    padding: 0 3px;
+    border-radius: 3px;
+  }
+  .srv-box {
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgba(255,255,255,.04);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 12px;
+  }
+  .srv-st {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+    background: #f59e0b;
+  }
+  .dot.ok { background: #10b981; }
+  .commit-in {
+    width: 100%;
+    padding: 6px 9px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: #12141a;
+    color: var(--t1);
+    font: inherit;
+    font-size: 12px;
+  }
+  .commit-in:focus { outline: none; border-color: var(--brand2); }
+  .save-log {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #6ee7b7;
+    word-break: break-word;
+  }
+  .save-log.err { color: #fda4af; }
+  .save-log a { color: var(--brand2); }
+</style>
+</head>
+<body>
+  <header>
+    <b>✦ Gemini 劃詞改稿台</b>
+    <button type="button" class="btn" id="open-gm">打開 Gemini 頁</button>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="sec-title">
+        <span id="sel-ctx">在左側網頁劃選任意文字即可同步到此</span>
+      </div>
+      <div class="quote" id="sel-quote">（尚未選中文字——在左側網頁用鼠標高亮選中要改的詞句或條目）</div>
+
+      <div class="chips" id="chips">
+        <button type="button" class="chip" data-k="hk">🇭🇰 改港式用語</button>
+        <button type="button" class="chip" data-k="short">✂️ 精簡改寫</button>
+        <button type="button" class="chip" data-k="words">🔄 3 個換詞建議</button>
+        <button type="button" class="chip" data-k="law">🔍 查香港法例/數據</button>
+        <button type="button" class="chip" data-k="check">🧐 挑錯審校</button>
+      </div>
+
+      <textarea id="prompt" rows="2" placeholder="可點選上方一個或多個需求標籤，並在此補充具體改字指令（⌘/Ctrl+Enter 發送）…"></textarea>
+      <div class="row">
+        <label class="chk"><input type="checkbox" id="with-ctx" checked> 附帶本條全文背景</label>
+        <button type="button" class="btn pri" id="send">✦ 詢問 Gemini</button>
+      </div>
+
+      <div class="msg" id="msg">回覆區（可直接手動改字，或選中局部片段再點替換）：</div>
+      <div class="cands" id="cands" hidden></div>
+      <textarea id="ans" rows="5" placeholder="Gemini Web 的實時回覆會顯示在這裡…"></textarea>
+
+      <div class="acts">
+        <button type="button" class="btn rep" id="rep">替換到左側頁面</button>
+        <button type="button" class="btn" id="pin">釘在條目下</button>
+        <button type="button" class="btn" id="cp-one">複製此條 Prompt</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="sec-title">
+        <span>已收集改動清單（<span id="ed-cnt">0</span> 處）</span>
+        <div style="display:flex;gap:5px">
+          <button type="button" class="btn" id="dl-md" title="下載成 Markdown 文件">下載 .md</button>
+          <button type="button" class="btn danger" id="clear-all">清空</button>
+        </div>
+      </div>
+
+      <div class="srv-box">
+        <div class="srv-st">
+          <span><i class="dot" id="srv-dot"></i><span id="srv-txt">正在檢測本地保存服務…</span></span>
+          <button type="button" class="btn" id="srv-check">刷新狀態</button>
+        </div>
+        <div id="srv-tip" style="color:var(--t3);font-size:11.5px" hidden>
+          首次使用請在倉庫終端執行：<code style="background:#111319;padding:2px 5px;border-radius:4px;color:#e2e8f0">node tools/save-server.mjs</code><br>
+          （或在 Finder 雙擊 <code style="background:#111319;padding:2px 5px;border-radius:4px;color:#e2e8f0">tools/start-save-server.command</code>）
+        </div>
+        <input type="text" class="commit-in" id="commit-msg" placeholder="Git 提交說明（留空則自動生成，如 edit: update book/01-...）">
+        <div class="row">
+          <label class="chk"><input type="checkbox" id="auto-push" checked> 提交後自動 git push 到 GitHub</label>
+        </div>
+        <button type="button" class="btn rep" id="save-gh" style="width:100%;padding:7px 12px;font-size:12.5px">⬆ 寫入本地 book/*.md 並推送到 GitHub</button>
+        <div class="save-log" id="save-log" hidden></div>
+      </div>
+
+      <button type="button" class="btn" id="cp-all" style="width:100%">或：複製全部改動 Prompt</button>
+      <div class="ed-list" id="ed-list"></div>
+    </section>
+  </main>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

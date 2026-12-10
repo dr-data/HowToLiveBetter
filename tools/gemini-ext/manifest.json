@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "HowToLiveBetter · Gemini 劃詞改稿台",
+  "version": "2.0.0",
+  "description": "在 HowToLiveBetter 網頁直接劃詞詢問免費版 Gemini Web（零 API Key），一鍵替換上頁、釘選備註、開啟側邊改稿台並導出改動 Prompt。",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "activeTab",
+    "storage",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "https://gemini.google.com/*",
+    "https://howtolivebetter.shorlol.workers.dev/*",
+    "https://*.workers.dev/*",
+    "https://*.pages.dev/*",
+    "https://dr-data.github.io/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "action": {
+    "default_title": "打開 Gemini 側邊改稿台 (Open Gemini Edit Studio)"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://howtolivebetter.shorlol.workers.dev/*",
+        "https://*.workers.dev/*",
+        "https://*.pages.dev/*",
+        "https://dr-data.github.io/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+      ],
+      "js": ["page-studio.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "js": ["gemini-content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
