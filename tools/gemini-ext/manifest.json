@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "HowToLiveBetter · Gemini 劃詞改稿台",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "在 HowToLiveBetter 網頁直接劃詞詢問免費版 Gemini Web（零 API Key），一鍵替換上頁、釘選備註、開啟側邊改稿台並導出改動 Prompt。",
   "permissions": [
     "tabs",

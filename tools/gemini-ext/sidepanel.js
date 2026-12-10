@@ -296,6 +296,7 @@
       after,
       prompt: promptEl.value.trim()
     }, () => {
+      void chrome.runtime?.lastError;
       curSelection = { ...curSelection, text: after };
       selQuoteEl.textContent = after;
       const prev = btn.textContent;
@@ -317,6 +318,7 @@
       after,
       prompt: promptEl.value.trim()
     }, () => {
+      void chrome.runtime?.lastError;
       const prev = btn.textContent;
       btn.textContent = '已釘在條目下 ✓';
       setTimeout(() => { btn.textContent = prev; }, 1200);
@@ -347,6 +349,7 @@
 
   function checkSaveServer() {
     chrome.runtime.sendMessage({ type: 'CHECK_SAVE_SERVER' }, (res) => {
+      void chrome.runtime?.lastError;
       if (res && res.ok) {
         srvDot.classList.add('ok');
         srvTxt.textContent = `本地倉庫已連接（分支：${res.branch || 'main'}）`;
@@ -381,6 +384,7 @@
       commitMessage: commitIn.value.trim(),
       push: autoPushEl.checked
     }, (res) => {
+      void chrome.runtime?.lastError;
       saveGhBtn.disabled = false;
       saveGhBtn.textContent = origBtnTxt;
       checkSaveServer();
