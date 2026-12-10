@@ -13,7 +13,7 @@
 想在任何目錄下都能用，複製到個人 skill 目錄：
 
 ```bash
-mkdir -p ~/.claude/skills/life-decision-guide && curl -fsSL -o ~/.claude/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/eternity4719/HowToLiveBetter/main/skills/life-decision-guide/SKILL.md"
+mkdir -p ~/.claude/skills/life-decision-guide && curl -fsSL -o ~/.claude/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/dr-data/HowToLiveBetter/main/skills/life-decision-guide/SKILL.md"
 ```
 
 之後直接問「每天通勤兩小時值不值」「朋友讓我替他擔保，籤不籤」就會觸發；也可以顯式說「用 life-decision-guide 回答」。
@@ -25,7 +25,7 @@ mkdir -p ~/.claude/skills/life-decision-guide && curl -fsSL -o ~/.claude/skills/
 想在任何目錄下都能用，複製到 Codex 的個人 skill 目錄 `~/.agents/skills`：
 
 ```bash
-mkdir -p ~/.agents/skills/life-decision-guide && curl -fsSL -o ~/.agents/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/eternity4719/HowToLiveBetter/main/skills/life-decision-guide/SKILL.md"
+mkdir -p ~/.agents/skills/life-decision-guide && curl -fsSL -o ~/.agents/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/dr-data/HowToLiveBetter/main/skills/life-decision-guide/SKILL.md"
 ```
 
 之後直接問問題就會按描述自動觸發，也可以輸入 `$life-decision-guide` 顯式調用。注意是 `$` 不是 `/`，新版 Codex 輸入 `/life-decision-guide` 會報 `Unrecognized command`。沒出現就重啟一次 Codex。
@@ -34,14 +34,26 @@ mkdir -p ~/.agents/skills/life-decision-guide && curl -fsSL -o ~/.agents/skills/
 
 ## 正文從哪來
 
-本地有這個倉庫就讀本地的 `book/`；没有就现取：
+本地有這個倉庫就讀本地的 `book/`；沒有就現取：
 
 ```bash
-git clone --depth 1 https://github.com/eternity4719/HowToLiveBetter.git "${TMPDIR:-/tmp}/hltb"
+git clone --depth 1 https://github.com/dr-data/HowToLiveBetter.git "${TMPDIR:-/tmp}/hltb"
 ```
 
 整本 1.3 MB，淺克隆一次幾秒。取不到網絡就如實說取不到，不替代正文。
 
+## 打成離線包
+
+要把 skill 上傳到別處，或者發給連不上 GitHub 的人，在倉庫根目錄跑：
+
+```bash
+node tools/skill/build.mjs
+```
+
+產物是 `dist/life-decision-guide.zip`，約 1 MB。裡面除了 SKILL.md，還帶着全書正文和一份條目索引 `references/index.tsv`，裝上以後不用聯網。壓縮包裡套着一層 `life-decision-guide/` 目錄。上傳的地方要求 SKILL.md 在壓縮包根上的，加 `--flat`。
+
+包裡的正文停在打包那一刻。正文改了要重新打一次。
+
 ## 改動須知
 
-SKILL.md 裡不留任何會跟著正文漂的清單和數值：節的清單去讀 README 的「這本書想回答的問題」表，性價比檔的算法去讀 `index.html` 裡的 `COST_W` 和 `e.ratio` 兩行。所以增刪節、改檔位規則都不用動這個目錄。
+SKILL.md 裡不留任何會跟着正文漂的清單和數值：節的清單去讀 README 的「這本書想回答的問題」表，性價比檔的算法去讀 `index.html` 裡的 `COST_W` 和 `e.ratio` 兩行，離線包裡的索引是打包時現算的。所以增刪節、改檔位規則都不用動這個目錄。

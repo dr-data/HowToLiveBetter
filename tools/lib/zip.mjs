@@ -1,5 +1,5 @@
-// 自己打 zip：EPUB 和 Anki 牌组两套构建共用。
-// EPUB 要求 mimetype 第一个且不压缩，通用 zip 库不一定保证，所以每个文件可以单独指定 store。
+// 自己打 zip：EPUB 和 Anki 牌組兩套構建共用。
+// EPUB 要求 mimetype 第一個且不壓縮，通用 zip 庫不一定保證，所以每個文件可以單獨指定 store。
 import { deflateRawSync } from 'node:zlib';
 
 const crcTable = new Int32Array(256).map((_, n) => {
@@ -14,7 +14,12 @@ const crc32 = buf => {
 };
 
 // files: [{ name, data: Buffer, store?: true }]
-export function zip(files, now = new Date()) {
+// unix：把「由哪個系統打的包」標成 Unix。文件名本來就按 UTF-8 寫並打了 UTF-8 標誌，多數工具認這個標誌；
+// 但不認它的老 unzip（Git Bash 自帶的那個）見到默認的 DOS 標記，會把文件名當 DOS 代碼頁再轉一遍，
+// 中文全成亂碼，標成 Unix 它就原樣照搬。要給人解壓出中文文件名的包才開，EPUB 和 Anki 不解壓，用不着。
+export function zip(files, now = new Date(), { unix = false } = {}) {
+  const madeBy = unix ? (3 << 8) | 20 : 20;
+  const attrs = unix ? (0o100644 << 16) >>> 0 : 0;
   const dosTime = (now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1);
   const dosDate = ((now.getFullYear() - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate();
   const locals = [];
@@ -38,7 +43,7 @@ export function zip(files, now = new Date()) {
     local.writeUInt16LE(name.length, 26);
     const central = Buffer.alloc(46);
     central.writeUInt32LE(0x02014b50, 0);
-    central.writeUInt16LE(20, 4);
+    central.writeUInt16LE(madeBy, 4);
     central.writeUInt16LE(20, 6);
     central.writeUInt16LE(0x0800, 8);
     central.writeUInt16LE(method, 10);
@@ -48,6 +53,7 @@ export function zip(files, now = new Date()) {
     central.writeUInt32LE(data.length, 20);
     central.writeUInt32LE(f.data.length, 24);
     central.writeUInt16LE(name.length, 28);
+    central.writeUInt32LE(attrs, 38);
     central.writeUInt32LE(offset, 42);
     locals.push(local, name, data);
     centrals.push(central, name);

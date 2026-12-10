@@ -60,6 +60,7 @@ h2+.q{border-top:0}
 .seg button[aria-pressed="true"]{background:var(--brand-soft);color:var(--brand-1);font-weight:600}
 .seg button.no[aria-pressed="true"]{background:var(--red-soft);color:var(--red-1)}
 .seg button.yes[aria-pressed="true"]{background:var(--green-soft);color:var(--green-1)}
+.profile-age{width:7em;padding:6px 10px;border:1px solid var(--divider);border-radius:8px;background:var(--bg-soft);color:var(--t1);font:inherit}
 .bar{position:sticky;bottom:0;margin-top:32px;padding:14px 0;background:var(--bg);border-top:1px solid var(--divider);display:flex;align-items:center;gap:16px}
 .bar .prog{flex:1;color:var(--t2);font-size:14px}
 .btn{border-radius:20px;padding:0 20px;line-height:38px;font-weight:600;font-size:14px;background:var(--brand-1);color:#fff;transition:background .2s}
@@ -80,6 +81,9 @@ html.dark .btn{color:#1b1b1f}
 .card .h a{flex:none;font-size:13px;white-space:nowrap}
 .card .human{margin:8px 0 10px;color:var(--t1)}
 .card .cost{font-size:13.5px;color:var(--t2);margin-top:6px}
+.card .caution{font-size:13.5px;color:var(--t2);background:var(--yellow-soft);border-radius:8px;padding:10px 12px;margin:10px 0}
+.card .caution summary{cursor:pointer;font-weight:600;color:var(--t1)}
+.card .caution[open] summary{margin-bottom:6px}
 .card .also{margin-top:10px;padding-top:10px;border-top:1px dashed var(--divider);font-size:13.5px;color:var(--t2)}
 .badges{display:flex;flex-wrap:wrap;gap:6px}
 .badge{display:inline-block;border-radius:10px;padding:0 10px;line-height:20px;font-size:12px;font-weight:600;white-space:nowrap}
@@ -134,7 +138,7 @@ html.dark .btn{color:#1b1b1f}
   <section id="ask" hidden>
     <h1>生活自查</h1>
     <p class="lead">回答下面的問題，看看書裡哪些事你還沒做到。結果會告訴你哪一塊漏得最多、先做哪幾件、哪些一次辦完就行。每條單獨給出證據和出處，不彙總成一個分數。</p>
-    <div id="qs"></div>
+    <div id="qs"><div id="profile-qs"></div><div id="topic-qs"></div></div>
     <div class="bar">
       <span class="prog" id="prog"></span>
       <button class="btn ghost" id="reset" type="button">清空</button>
@@ -164,11 +168,13 @@ html.dark .btn{color:#1b1b1f}
    找不到就在控制台報錯並跳過這題。
    when(p) 按基本情況決定這題問不問；also 是沒做到時順帶列出的相關條目。 */
 const PROFILE = [
-  {id:'age', text:'你的年齡', opts:[['<30','30 歲以下'],['30','30–44'],['45','45–59'],['60','60 歲以上']]},
+  {id:'ageYears', text:'你的週歲年齡', type:'number'},
   {id:'sex', text:'你的性別', opts:[['m','男'],['f','女']]},
   {id:'kid', text:'家裡有 4 歲以下的孩子嗎', opts:[['y','有'],['n','沒有']]},
 ];
-const ageAtLeast = (p, a) => ({'<30':20,'30':30,'45':45,'60':60})[p.age] >= a;
+const validAge = age => age !== undefined && age !== null && String(age).trim() !== ''
+  && Number.isInteger(Number(age)) && Number(age) >= 0 && Number(age) <= 120;
+const ageAtLeast = (p, a) => validAge(p.ageYears) && Number(p.ageYears) >= a;
 const GROUPS = [
   {name:'煙、酒和檳榔', mod:'身體', qs:[
     {sec:2, key:'戒煙，越早越好', text:'不抽煙，或者已經戒了', also:[{sec:2, key:'先去拿藥'},{sec:2, key:'戒煙門診'}]},
@@ -181,7 +187,7 @@ const GROUPS = [
     {sec:2, key:'全穀物', text:'主食裡有一部分是糙米、燕麥、全麥這類全穀物'},
     {sec:2, key:'5 份', text:'每天吃夠一斤左右的水果和蔬菜'},
     {sec:2, key:'堅果', text:'每天吃一小把堅果'},
-    {sec:2, key:'低鈉鹽', text:'家裡做飯用低鈉鹽'},
+    {sec:2, key:'低鈉鹽', text:'家裡做飯用低鈉鹽', hint:'有腎功能不全或正在吃保鉀類藥物的，換鹽前先問醫生；不適用可以跳過'},
     {sec:2, key:'滾燙', text:'熱茶熱湯放一放再喝，不喝滾燙的'},
     {sec:2, key:'抽油煙機', text:'炒菜時從開火到做完一直開著抽油煙機', hint:'不做飯可以跳過'},
   ]},
@@ -199,7 +205,7 @@ const GROUPS = [
     {sec:1, key:'系安全帶', text:'坐車時前排後排都系安全帶'},
     {sec:1, key:'不酒駕', text:'開車不超速、不酒駕', hint:'不開車可以跳過'},
     {sec:1, key:'戴頭盔', text:'騎電動車、電單車戴頭盔並扣好', hint:'不騎可以跳過'},
-    {sec:1, key:'電動單車不推進樓道', text:'電動車不推進樓道，不在家裡充電', hint:'沒有電動車可以跳過'},
+    {sec:1, key:'不推進樓道', text:'電動車不推進樓道，不在家裡充電', hint:'沒有電動車可以跳過'},
     {sec:1, key:'煙霧報警器', text:'家裡裝了煙霧報警器'},
     {sec:1, key:'燃氣軟管', text:'燃氣軟管和灶具到期換過，沒自己改過管道', hint:'家裡不用燃氣可以跳過'},
     {sec:1, key:'野生蘑菇', text:'不採、不買、不吃野生蘑菇'},
@@ -215,17 +221,17 @@ const GROUPS = [
   ]},
   {name:'檢查和疫苗', mod:'身體', qs:[
     {sec:1, key:'量血壓', text:'最近一年量過血壓，高了在吃藥控制'},
-    {sec:1, key:'空腹血糖', text:'查過空腹血糖', when:p => ageAtLeast(p,30)},
-    {sec:1, key:'乙肝兩對半', text:'查過乙肝兩對半，沒抗體的打了疫苗'},
+    {sec:1, key:'空腹血糖', text:'查過空腹血糖', hint:'這條針對超重的人，不適用可以跳過', when:p => ageAtLeast(p,35)},
+    {sec:1, key:'乙肝兩對半', rev:2, text:'核對過乙肝接種史，需要補種的已按醫生建議接種', hint:'接種後抗體下降，不一定需要重打；拿不準可先查原條目'},
     {sec:1, key:'幽門螺桿菌', text:'查過幽門螺桿菌'},
     {sec:1, key:'HPV 疫苗', text:'打過 HPV 疫苗', when:p => p.sex === 'f'},
     {sec:1, key:'宮頸癌篩查', text:'做過宮頸癌篩查', when:p => p.sex === 'f' && ageAtLeast(p,30)},
-    {sec:1, key:'乳腺癌篩查', text:'近兩年做過乳腺鉬靶', when:p => p.sex === 'f' && ageAtLeast(p,45)},
+    {sec:1, key:'乳腺癌篩查', text:'近兩年做過乳腺鉬靶', when:p => p.sex === 'f' && ageAtLeast(p,40)},
     {sec:1, key:'結直腸癌篩查', text:'做過結直腸癌篩查（大便潛血或腸鏡）', when:p => ageAtLeast(p,45)},
     {sec:1, key:'流感疫苗', text:'每年打流感疫苗', when:p => ageAtLeast(p,60)},
-    {sec:1, key:'帶狀皰疹疫苗', text:'打過帶狀皰疹疫苗', when:p => ageAtLeast(p,60)},
-    {sec:1, key:'肺炎球菌疫苗', text:'打過肺炎球菌疫苗', when:p => ageAtLeast(p,60)},
-    {sec:1, key:'骨密度', text:'做過骨密度檢查', when:p => p.sex === 'f' && ageAtLeast(p,60)},
+    {sec:1, key:'帶狀皰疹疫苗', text:'打過帶狀皰疹疫苗', when:p => ageAtLeast(p,50)},
+    {sec:1, key:'肺炎球菌疫苗', text:'打過肺炎球菌疫苗', when:p => ageAtLeast(p,65)},
+    {sec:1, key:'骨密度', text:'做過骨密度檢查', when:p => p.sex === 'f' && ageAtLeast(p,65)},
   ]},
   {name:'急救常識', mod:'急救常識', qs:[
     {sec:13, key:'有人倒地沒呼吸', text:'看到有人倒地沒呼吸，知道要立刻用力按壓胸口，並讓旁人找 AED'},
@@ -266,7 +272,7 @@ const GROUPS = [
     {sec:14, key:'鎖屏密碼', text:'手機設了鎖屏密碼，SIM 卡設了 PIN 碼'},
     {sec:8, key:'通訊錄裡的舊號碼', text:'家人影片或電話要你轉賬，會先掛斷，用通訊錄裡的舊號碼打回去核實'},
     {sec:8, key:'不把銀行卡', text:'從不把銀行卡、手機卡、支付賬號借給別人'},
-    {sec:8, key:'徵信報告', text:'查過自己的徵信報告'},
+    {sec:8, key:'信貸報告', text:'查過自己的個人信貸報告'},
     {sec:8, key:'簽字前', text:'簽字前會把紙看完，不在空白紙上籤'},
   ]},
 ];
@@ -314,8 +320,10 @@ let ans = {};
 try { ans = JSON.parse(localStorage.getItem(STORE) || '{}'); } catch (e) {}
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(ans)); } catch (e) {} };
 const profile = () => Object.fromEntries(PROFILE.map(p => [p.id, ans['p:'+p.id]]));
-const profileDone = () => PROFILE.every(p => ans['p:'+p.id]);
-const qid = q => q.sec + ':' + q.key;
+// 使用新字段 ageYears，舊版年齡段答案不會被當成實際年齡；其他答案保留。
+const profileDone = () => PROFILE.every(p => p.type === 'number'
+  ? validAge(ans['p:'+p.id]) : p.opts.some(([v]) => v === ans['p:'+p.id]));
+const qid = q => q.sec + ':' + q.key + (q.rev ? ':v' + q.rev : '');
 const shown = (q, p) => q.entry && modOn(q.g.mod) && (!q.when || (profileDone() && q.when(p)));
 const activeQs = () => { const p = profile(); return GROUPS.flatMap(g => g.qs).filter(q => shown(q, p)); };
 
@@ -325,19 +333,26 @@ function seg(name, opts, cur){
 }
 const YN = [['y','做到了','yes'],['n','沒做到','no'],['s','跳過']];
 
-function renderAsk(){
+function renderAsk(updateProfile = true){
   const p = profile();
   let h = `<h2 style="border-top:0;padding-top:0;margin-top:0">基本情況<small>決定問哪些題</small></h2>`;
-  for (const f of PROFILE) h += `<div class="q"><div class="txt">${f.text}</div>${seg('p:'+f.id, f.opts, ans['p:'+f.id])}</div>`;
+  for (const f of PROFILE) {
+    const control = f.type === 'number'
+      ? `<input class="profile-age" id="profile-age" type="number" inputmode="numeric" min="0" max="120" step="1" data-k="p:${f.id}" aria-label="${f.text}" value="${esc(String(ans['p:'+f.id] ?? ''))}">`
+      : seg('p:'+f.id, f.opts, ans['p:'+f.id]);
+    h += `<div class="q"><div class="txt">${f.text}</div>${control}</div>`;
+  }
   h += `<div class="q"><div class="txt">想查哪幾塊<small>點一下取消，不查的整塊不出題</small></div><div class="mods">`
     + MODS.map(m => `<button type="button" data-mod="${m}" aria-pressed="${modOn(m)}">${m}</button>`).join('') + `</div></div>`;
+  if (updateProfile) document.getElementById('profile-qs').innerHTML = h;
+  h = '';
   for (const g of GROUPS){
     const qs = g.qs.filter(q => shown(q, p));
     if (!qs.length) continue;
     h += `<h2>${g.name}</h2>`;
     for (const q of qs) h += `<div class="q"><div class="txt">${esc(q.text)}${q.hint ? `<small>${esc(q.hint)}</small>` : ''}</div>${seg(qid(q), YN, ans[qid(q)])}</div>`;
   }
-  document.getElementById('qs').innerHTML = h;
+  document.getElementById('topic-qs').innerHTML = h;
   const qs = activeQs(), n = qs.filter(q => ans[qid(q)]).length;
   document.getElementById('prog').textContent = profileDone() ? `已答 ${n} / ${qs.length} 題` : '先填基本情況';
 }
@@ -350,6 +365,7 @@ function card(e, also){
     `<a href="./#e-${a.sec}-${a.n}">${esc(plain(a.title))}</a>`).join('；') + `</div>` : '';
   return `<div class="card" id="c-${e.sec}-${e.n}">
     <div class="h"><b>${esc(plain(e.title))}</b><a href="./#e-${e.sec}-${e.n}">第 ${e.sec} 節第 ${e.n} 條 →</a></div>
+    ${e.note ? `<details class="caution"><summary>適用條件與注意事項</summary>${esc(plain(e.note))}</details>` : ''}
     ${e.human ? `<div class="human">${esc(plain(e.human))}</div>` : ''}
     <div class="badges"><span class="badge ${r}">性價比 ${e.ratio}</span><span class="badge ${e.grade}">證據 ${e.grade} 級</span><span class="badge plain">收益 ${e.level}</span>${lens}${e.dispute ? '<span class="badge warn">有爭議</span>' : ''}</div>
     <div class="cost">要花的：${esc(plain(e.cost))}</div>${alsoH}
@@ -421,6 +437,7 @@ function renderOut(){
     `- [ ] ${plain(e.title)}\n`
     + `  性價比${e.ratio}，證據 ${e.grade} 級，${PILES.find(p => p.will === e.will)?.name ?? ''}${e.dispute ? '，有爭議（先看原條目的備註）' : ''}\n`
     + `  要花的：${plain(e.cost)}\n`
+    + (e.note ? `  適用條件與注意事項：${plain(e.note)}\n` : '')
     + `  https://dr-data.github.io/HowToLiveBetter/#e-${e.sec}-${e.n}`).join('\n\n');
   document.getElementById('done').innerHTML = yes.map(q =>
     `<li><a href="./#e-${q.entry.sec}-${q.entry.n}">${esc(plain(q.entry.title))}</a></li>`).join('');
@@ -463,8 +480,13 @@ document.getElementById('qs').addEventListener('click', ev => {
   ans[b.dataset.k] = ans[b.dataset.k] === b.dataset.v ? undefined : b.dataset.v;
   save(); renderAsk();
 });
+document.getElementById('qs').addEventListener('input', ev => {
+  if (!ev.target.matches('input[data-k="p:ageYears"]')) return;
+  ans['p:ageYears'] = ev.target.value;
+  save(); renderAsk(false);
+});
 document.getElementById('go').addEventListener('click', () => {
-  if (!profileDone()) { document.getElementById('prog').textContent = '先把基本情況三題填上'; return; }
+  if (!profileDone()) { document.getElementById('prog').textContent = '請填完整基本情況，年齡填 0 到 120 的整數'; return; }
   renderOut(); show('out');
 });
 document.getElementById('back').addEventListener('click', () => show('ask'));
