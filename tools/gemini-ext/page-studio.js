@@ -2,10 +2,6 @@
 // Preserves 100% native card layout (.card-h, .badges, .human callout, .rows grid, ul.chunks, ol sources, bold, links, xrefs)
 // for single-word edits, single-field Markdown pastes, AND whole-item / multi-field rewrites.
 (function () {
-  if (typeof window.__HLTB_STUDIO_CLEANUP__ === 'function') {
-    try { window.__HLTB_STUDIO_CLEANUP__(); } catch (_) {}
-  }
-
   function isHltbSite() {
     if (location.hostname === 'howtolivebetter.shorlol.workers.dev') return true;
     if (location.pathname.includes('HowToLiveBetter')) return true;
@@ -15,7 +11,79 @@
   }
 
   if (!isHltbSite()) return;
+
+  // Notify any older content-script instance (across isolated worlds after extension reload) to self-destruct immediately!
+  document.dispatchEvent(new CustomEvent('hltb-studio-supersede'));
   document.getElementById('hltb-gm-studio-host')?.remove();
+
+  const life = new AbortController();
+  const sig = { signal: life.signal };
+  let dead = false;
+  let domObserver = null;
+  let selTimer = 0;
+  let patchTimer = 0;
+
+  function isExtAlive() {
+    try {
+      return !dead && typeof chrome !== 'undefined' && !!(chrome.runtime && chrome.runtime.id);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function teardown() {
+    if (dead) return;
+    dead = true;
+    clearTimeout(selTimer);
+    clearTimeout(patchTimer);
+    try { life.abort(); } catch (_) {}
+    try { if (domObserver) domObserver.disconnect(); } catch (_) {}
+    try { if (host && host.isConnected) host.remove(); } catch (_) {}
+    try { if (pageStyle && pageStyle.isConnected) pageStyle.remove(); } catch (_) {}
+  }
+
+  document.addEventListener('hltb-studio-supersede', teardown, sig);
+
+  function safeSend(payload, cb) {
+    if (!isExtAlive()) { teardown(); return; }
+    try {
+      if (typeof cb === 'function') {
+        chrome.runtime.sendMessage(payload, (res) => {
+          void chrome.runtime?.lastError;
+          if (!isExtAlive()) { teardown(); return; }
+          cb(res);
+        });
+      } else {
+        const p = chrome.runtime.sendMessage(payload);
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+      }
+    } catch (_) {
+      teardown();
+    }
+  }
+
+  function safeStorageSet(obj) {
+    if (!isExtAlive()) { teardown(); return; }
+    try {
+      const p = chrome.storage.local.set(obj);
+      if (p && typeof p.catch === 'function') p.catch(() => {});
+    } catch (_) {
+      teardown();
+    }
+  }
+
+  function safeStorageGet(keys, cb) {
+    if (!isExtAlive()) { teardown(); return; }
+    try {
+      chrome.storage.local.get(keys, (data) => {
+        void chrome.runtime?.lastError;
+        if (!isExtAlive()) { teardown(); return; }
+        cb(data || {});
+      });
+    } catch (_) {
+      teardown();
+    }
+  }
 
   const STORE_EDITS = 'hltb_edits_v2';
   const STORE_PAUSED = 'hltb_studio_paused';
@@ -847,7 +915,7 @@
   }
 
   function saveEdits() {
-    chrome.storage.local.set({ [STORE_EDITS]: edits }).catch(() => {});
+    safeStorageSet({ [STORE_EDITS]: edits });
     dockCnt.textContent = String(edits.length);
   }
 
@@ -972,7 +1040,7 @@
           badge = document.createElement('span');
           badge.className = 'badge hltb-gm-badge';
           badge.title = '點擊打開側邊改稿台查看或撤銷改動';
-          badge.addEventListener('click', () => chrome.runtime.sendMessage({ type: 'OPEN_SIDE_PANEL' }).catch(() => {}));
+          badge.addEventListener('click', () => safeSend({ type: 'OPEN_SIDE_PANEL' }));
           cardEl.querySelector('.badges')?.appendChild(badge);
         }
         badge.textContent = `✎ 已改 ${cardEdits.length}`;
@@ -1463,19 +1531,17 @@
 
   function triggerAskGemini() {
     if (!curSel) return;
+    if (!isExtAlive()) { teardown(); return; }
     const fullPrompt = buildPromptText(curSel, promptEl.value, withCtxEl.checked);
     activeReqId = 'req_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7);
     sendBtn.disabled = true;
     candsEl.hidden = true;
     ansEl.value = '';
     msgEl.textContent = '正在透過瀏覽器已登入的 Gemini Web 查詢…';
-    chrome.runtime.sendMessage({
+    safeSend({
       type: 'ASK_GEMINI',
       requestId: activeReqId,
       prompt: fullPrompt
-    }).catch(err => {
-      sendBtn.disabled = false;
-      msgEl.textContent = '⚠ 擴展連接失敗（請刷新頁面後再試）：' + String(err.message || err);
     });
   }
 
@@ -1562,9 +1628,8 @@
   }
 
   // ---------- 6. Event Wiring ----------
-  let selTimer = 0;
   function handleSelectionCheck() {
-    if (paused) return;
+    if (paused || !isExtAlive()) { if (!isExtAlive()) teardown(); return; }
     const sel = window.getSelection();
     if (!sel || sel.isCollapsed || !sel.rangeCount) {
       barEl.hidden = true;
@@ -1603,10 +1668,10 @@
       ctx
     };
 
-    chrome.runtime.sendMessage({
+    safeSend({
       type: 'SELECTION_SYNC',
       selection: { text: cleanText, ctx }
-    }).catch(() => {});
+    });
 
     barEl.hidden = false;
     const bw = barEl.offsetWidth || 360;
@@ -1620,28 +1685,33 @@
   }
 
   document.addEventListener('mouseup', (ev) => {
+    if (!isExtAlive()) { teardown(); return; }
     if (paused || ev.composedPath().includes(host)) return;
     clearTimeout(selTimer);
     selTimer = setTimeout(handleSelectionCheck, 30);
-  });
+  }, sig);
 
   document.addEventListener('keyup', (ev) => {
+    if (!isExtAlive()) { teardown(); return; }
     if (paused || ev.composedPath().includes(host)) return;
     clearTimeout(selTimer);
     selTimer = setTimeout(handleSelectionCheck, 50);
-  });
+  }, sig);
 
   document.addEventListener('selectionchange', () => {
+    if (!isExtAlive()) { teardown(); return; }
     const sel = window.getSelection();
     if (!sel || sel.isCollapsed) barEl.hidden = true;
-  });
+  }, sig);
 
   window.addEventListener('scroll', () => {
+    if (!isExtAlive()) { teardown(); return; }
     if (!barEl.hidden) barEl.hidden = true;
-  }, { passive: true });
+  }, { passive: true, signal: life.signal });
 
   // Click any green inline <mark> to reopen studio for tweaking/undoing
   document.addEventListener('click', (ev) => {
+    if (!isExtAlive()) { teardown(); return; }
     if (paused) return;
     const mk = ev.target.closest?.('mark.hltb-gm-edited');
     if (!mk || !mk.dataset.editId) return;
@@ -1663,7 +1733,7 @@
     promptEl.value = ed.prompt || '';
     msgEl.textContent = `正在查看已改文字（原字：「${ed.before.slice(0, 32)}${ed.before.length > 32 ? '…' : ''}」）：`;
     openStudioPopover();
-  });
+  }, sig);
 
   barEl.addEventListener('mousedown', (ev) => { ev.preventDefault(); ev.stopPropagation(); });
   barEl.addEventListener('click', (ev) => {
@@ -1694,8 +1764,8 @@
       const ny = Math.max(6, Math.min(innerHeight - 48, oy + ev.clientY - sy));
       popEl.style.left = Math.round(nx) + 'px';
       popEl.style.top = Math.round(ny) + 'px';
-    });
-    window.addEventListener('mouseup', () => { dragging = false; });
+    }, sig);
+    window.addEventListener('mouseup', () => { dragging = false; }, sig);
   })();
 
   $('close').addEventListener('click', () => {
@@ -1704,10 +1774,10 @@
     sendBtn.disabled = false;
   });
   $('open-side').addEventListener('click', () => {
-    chrome.runtime.sendMessage({ type: 'OPEN_SIDE_PANEL' }).catch(() => {});
+    safeSend({ type: 'OPEN_SIDE_PANEL' });
   });
   $('open-gm').addEventListener('click', () => {
-    chrome.runtime.sendMessage({ type: 'OPEN_GEMINI_TAB' }).catch(() => {});
+    safeSend({ type: 'OPEN_GEMINI_TAB' });
   });
   $('chips').addEventListener('click', (ev) => {
     const c = ev.target.closest('button[data-k]');
@@ -1769,18 +1839,18 @@
   });
 
   $('dock-side').addEventListener('click', () => {
-    chrome.runtime.sendMessage({ type: 'OPEN_SIDE_PANEL' }).catch(() => {});
+    safeSend({ type: 'OPEN_SIDE_PANEL' });
   });
   dockPush.addEventListener('click', () => {
     const repEdits = edits.filter(e => e.kind === 'replace');
     if (!repEdits.length) {
-      chrome.runtime.sendMessage({ type: 'OPEN_SIDE_PANEL' }).catch(() => {});
+      safeSend({ type: 'OPEN_SIDE_PANEL' });
       return;
     }
     const prevLabel = dockPush.textContent;
     dockPush.textContent = '推送中…';
     dockPush.disabled = true;
-    chrome.runtime.sendMessage({
+    safeSend({
       type: 'SAVE_TO_GITHUB',
       edits: repEdits,
       push: true
@@ -1788,7 +1858,7 @@
       dockPush.disabled = false;
       if (!res || !res.ok) {
         dockPush.textContent = res?.offline ? '未開本地服務(點側欄)' : '保存失敗(看側欄)';
-        chrome.runtime.sendMessage({ type: 'OPEN_SIDE_PANEL' }).catch(() => {});
+        safeSend({ type: 'OPEN_SIDE_PANEL' });
         setTimeout(() => { dockPush.textContent = prevLabel; }, 2600);
         return;
       }
@@ -1804,28 +1874,29 @@
   });
   dockCp.addEventListener('click', (ev) => {
     if (!edits.length) {
-      chrome.runtime.sendMessage({ type: 'OPEN_SIDE_PANEL' }).catch(() => {});
+      safeSend({ type: 'OPEN_SIDE_PANEL' });
       return;
     }
     copyText(formatAllPrompts(), ev.currentTarget);
   });
   dockPause.addEventListener('click', () => {
     paused = !paused;
-    chrome.storage.local.set({ [STORE_PAUSED]: paused }).catch(() => {});
+    safeStorageSet({ [STORE_PAUSED]: paused });
     updateDockUI();
   });
   document.addEventListener('keydown', (ev) => {
+    if (!isExtAlive()) { teardown(); return; }
     if (ev.altKey && ev.shiftKey && (ev.code === 'KeyE' || ev.key === 'E' || ev.key === 'e')) {
       ev.preventDefault();
       paused = !paused;
-      chrome.storage.local.set({ [STORE_PAUSED]: paused }).catch(() => {});
+      safeStorageSet({ [STORE_PAUSED]: paused });
       updateDockUI();
     }
-  });
+  }, sig);
 
   const listRoot = document.getElementById('list') || document.body;
-  let patchTimer = 0;
-  const domObserver = new MutationObserver((mutations) => {
+  domObserver = new MutationObserver((mutations) => {
+    if (!isExtAlive()) { teardown(); return; }
     if (isPatchingDom || !edits.length) return;
     let relevant = false;
     for (const m of mutations) {
@@ -1839,36 +1910,39 @@
   });
   domObserver.observe(listRoot, { childList: true, subtree: true });
 
-  chrome.storage.local.get([STORE_EDITS, STORE_PAUSED], (data) => {
+  safeStorageGet([STORE_EDITS, STORE_PAUSED], (data) => {
     if (Array.isArray(data[STORE_EDITS])) edits = data[STORE_EDITS];
     paused = !!data[STORE_PAUSED];
     updateDockUI();
     patchAllCards();
   });
 
-  chrome.storage.onChanged.addListener((changes, area) => {
-    if (area !== 'local') return;
-    if (changes[STORE_EDITS]) {
-      const oldList = Array.isArray(changes[STORE_EDITS].oldValue) ? changes[STORE_EDITS].oldValue : edits;
-      const newList = Array.isArray(changes[STORE_EDITS].newValue) ? changes[STORE_EDITS].newValue : [];
-      edits = newList;
-      dockCnt.textContent = String(edits.length);
-      const allAffected = new Set([...oldList, ...newList].map(e => e.cardId).filter(Boolean));
-      for (const cid of allAffected) {
-        const removed = oldList.filter(o => o.cardId === cid && !newList.some(n => n.id === o.id));
-        if (removed.length && removed.every(r => COMMITTED_EDIT_IDS.has(r.id))) {
-          promoteCommittedCardDom(cid);
-        } else {
-          resetAndRepatchCard(cid);
+  try {
+    chrome.storage.onChanged.addListener((changes, area) => {
+      if (!isExtAlive()) { teardown(); return; }
+      if (area !== 'local') return;
+      if (changes[STORE_EDITS]) {
+        const oldList = Array.isArray(changes[STORE_EDITS].oldValue) ? changes[STORE_EDITS].oldValue : edits;
+        const newList = Array.isArray(changes[STORE_EDITS].newValue) ? changes[STORE_EDITS].newValue : [];
+        edits = newList;
+        dockCnt.textContent = String(edits.length);
+        const allAffected = new Set([...oldList, ...newList].map(e => e.cardId).filter(Boolean));
+        for (const cid of allAffected) {
+          const removed = oldList.filter(o => o.cardId === cid && !newList.some(n => n.id === o.id));
+          if (removed.length && removed.every(r => COMMITTED_EDIT_IDS.has(r.id))) {
+            promoteCommittedCardDom(cid);
+          } else {
+            resetAndRepatchCard(cid);
+          }
         }
       }
-    }
-    if (changes.hltb_last_committed_ids && Array.isArray(changes.hltb_last_committed_ids.newValue)) {
-      for (const id of changes.hltb_last_committed_ids.newValue) COMMITTED_EDIT_IDS.add(id);
-    }
-  });
+      if (changes.hltb_last_committed_ids && Array.isArray(changes.hltb_last_committed_ids.newValue)) {
+        for (const id of changes.hltb_last_committed_ids.newValue) COMMITTED_EDIT_IDS.add(id);
+      }
+    });
 
-  chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
+    chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
+      if (!isExtAlive()) { teardown(); return false; }
     if (!msg || !msg.type) return false;
 
     if (msg.type === 'PAGE_ACTION') {
@@ -1927,6 +2001,9 @@
       sendBtn.disabled = false;
       msgEl.textContent = '⚠ ' + (msg.error || '查詢失敗');
     }
-    return false;
-  });
+      return false;
+    });
+  } catch (_) {
+    teardown();
+  }
 })();

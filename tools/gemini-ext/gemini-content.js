@@ -2,8 +2,31 @@
 // Submits multi-line prompts atomically into Gemini Web's Quill editor WITHOUT triggering Enter/insertParagraph premature submit,
 // and streams the clean response back.
 (function () {
-  if (window.__HLTB_GEMINI_CONTENT_V3__) return;
-  window.__HLTB_GEMINI_CONTENT_V3__ = true;
+  document.dispatchEvent(new CustomEvent('hltb-gemini-supersede'));
+  let dead = false;
+  const life = new AbortController();
+  document.addEventListener('hltb-gemini-supersede', () => {
+    dead = true;
+    try { life.abort(); } catch (_) {}
+  }, { signal: life.signal });
+
+  function isExtAlive() {
+    try {
+      return !dead && typeof chrome !== 'undefined' && !!(chrome.runtime && chrome.runtime.id);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function safeRuntimeSend(payload) {
+    if (!isExtAlive()) return;
+    try {
+      const p = chrome.runtime.sendMessage(payload);
+      if (p && typeof p.catch === 'function') p.catch(() => {});
+    } catch (_) {
+      dead = true;
+    }
+  }
 
   const sleep = (ms) => new Promise(r => setTimeout(r, ms));
   const escHtml = (s) => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
@@ -226,22 +249,22 @@
       const generating = isStillGenerating(latest);
 
       if (!text) {
-        chrome.runtime.sendMessage({
+        safeRuntimeSend({
           type: 'GEMINI_STATUS',
           requestId,
           message: 'Gemini 正在思考中…'
-        }).catch(() => {});
+        });
         continue;
       }
 
       if (text !== lastText) {
         lastText = text;
         stableTicks = 0;
-        chrome.runtime.sendMessage({
+        safeRuntimeSend({
           type: 'GEMINI_STREAM',
           requestId,
           text
-        }).catch(() => {});
+        });
       } else if (!generating) {
         stableTicks++;
         if (stableTicks >= 3) {
@@ -259,20 +282,22 @@
     };
   }
 
-  chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
-    if (!msg) return false;
-    if (msg.type === 'PING_GEMINI_CONTENT') {
-      sendResponse({ ok: true });
+  try {
+    chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
+      if (!isExtAlive() || !msg) return false;
+      if (msg.type === 'PING_GEMINI_CONTENT') {
+        sendResponse({ ok: true });
+        return false;
+      }
+      if (msg.type === 'RUN_GEMINI_PROMPT') {
+        activeChain = activeChain
+          .catch(() => {})
+          .then(() => runPrompt(msg.requestId, msg.prompt))
+          .then(res => sendResponse(res))
+          .catch(err => sendResponse({ ok: false, error: String(err && err.message ? err.message : err) }));
+        return true;
+      }
       return false;
-    }
-    if (msg.type === 'RUN_GEMINI_PROMPT') {
-      activeChain = activeChain
-        .catch(() => {})
-        .then(() => runPrompt(msg.requestId, msg.prompt))
-        .then(res => sendResponse(res))
-        .catch(err => sendResponse({ ok: false, error: String(err && err.message ? err.message : err) }));
-      return true;
-    }
-    return false;
-  });
+    });
+  } catch (_) {}
 })();
