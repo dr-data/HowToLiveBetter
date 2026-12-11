@@ -177,7 +177,7 @@ const validAge = age => age !== undefined && age !== null && String(age).trim() 
 const ageAtLeast = (p, a) => validAge(p.ageYears) && Number(p.ageYears) >= a;
 const GROUPS = [
   {name:'煙、酒和檳榔', mod:'身體', qs:[
-    {sec:2, key:'戒煙，越早越好', text:'不抽煙，或者已經戒了', also:[{sec:2, key:'先去拿藥'},{sec:2, key:'戒煙門診'}]},
+    {sec:2, key:'戒煙，越早越好', text:'不抽煙，或者已經戒了', also:[{sec:2, key:'評估戒煙藥物'},{sec:2, key:'戒煙門診'}]},
     {sec:2, key:'少喝或不喝酒', text:'不喝酒，或者很少喝'},
     {sec:2, key:'不嚼檳榔', text:'不嚼檳榔'},
   ]},
