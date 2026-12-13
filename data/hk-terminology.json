@@ -1,0 +1,136 @@
+{
+  "generated": "2026-12-14",
+  "description": "Hong Kong terminology dictionary for localised content",
+  "terms": [
+    {
+      "mainland": "信息",
+      "hk": "資訊",
+      "note": "Information"
+    },
+    {
+      "mainland": "账户",
+      "hk": "帳戶",
+      "note": "Account"
+    },
+    {
+      "mainland": "屋苑",
+      "hk": "屋苑",
+      "note": "Estate/housing complex (same in HK)"
+    },
+    {
+      "mainland": "按揭",
+      "hk": "按揭",
+      "note": "Mortgage (same in HK)"
+    },
+    {
+      "mainland": "按金",
+      "hk": "按金",
+      "note": "Deposit (same in HK)"
+    },
+    {
+      "mainland": "人工",
+      "hk": "人工",
+      "note": "Wage/labour cost (same in HK)"
+    },
+    {
+      "mainland": "覆诊",
+      "hk": "覆診",
+      "note": "Follow-up appointment"
+    },
+    {
+      "mainland": "急症室",
+      "hk": "急症室",
+      "note": "Emergency department (same in HK)"
+    },
+    {
+      "mainland": "港铁",
+      "hk": "港鐵",
+      "note": "MTR (HK railway)"
+    },
+    {
+      "mainland": "120",
+      "hk": "999",
+      "note": "Emergency number in HK"
+    },
+    {
+      "mainland": "119",
+      "hk": "999",
+      "note": "Fire/emergency number in HK"
+    },
+    {
+      "mainland": "12356",
+      "hk": "18111",
+      "note": "Mental health hotline in HK"
+    },
+    {
+      "mainland": "12355",
+      "hk": "2382 0000",
+      "note": "Life Hotline (Suicide Prevention Services) 24-hour hotline staffed by trained volunteers; 2466 7350 is Hospital Authority Mental Health Direct (psychiatric consultation), not a volunteer-run suicide prevention hotline"
+    },
+    {
+      "mainland": "12308",
+      "hk": "1868",
+      "note": "Mainland consular protection number (+86-10-12308); HK equivalent is Immigration Department Assistance to HK Residents Unit 24-hour hotline 1868"
+    },
+    {
+      "mainland": "12333",
+      "hk": "2717 1771",
+      "note": "Labour Department enquiry hotline in HK (handled by 1823); NOT 182 183 which is a carer support hotline"
+    },
+    {
+      "mainland": "人社局",
+      "hk": " labour Department",
+      "note": "Human resources bureau in mainland; Labour Department in HK"
+    },
+    {
+      "mainland": "劳动仲裁",
+      "hk": "Labour Tribunal",
+      "note": "Labour arbitration in mainland; Labour Tribunal in HK"
+    },
+    {
+      "mainland": "结核病定点医院",
+      "hk": "chest clinic",
+      "note": "TB designated hospital in mainland; chest clinic in HK"
+    },
+    {
+      "mainland": "国家卫健委",
+      "hk": "Department of Health",
+      "note": "National Health Commission in mainland; Department of Health in HK"
+    },
+    {
+      "mainland": "国家食品安全风险评估中心",
+      "hk": "Centre for Food Safety",
+      "note": "National food safety risk assessment center in mainland; CFS in HK"
+    },
+    {
+      "mainland": "金融监管总局",
+      "hk": "HKMA/SFC",
+      "note": "Financial regulatory commission in mainland; HK Monetary Authority and Securities and Futures Commission in HK"
+    },
+    {
+      "mainland": "应急管理部",
+      "hk": "Fire Services Department / Observatory",
+      "note": "Emergency management ministry in mainland; HK uses Fire Services Department and Observatory for disaster response"
+    },
+    {
+      "mainland": "国务院灾害调查组",
+      "hk": "not-applicable",
+      "note": "State Council disaster investigation team in mainland; HK has different disaster investigation mechanisms"
+    },
+    {
+      "mainland": "卫生部",
+      "hk": "Department of Health",
+      "note": "Ministry of Health in mainland; Department of Health in HK"
+    },
+    {
+      "mainland": "碘盐",
+      "hk": "iodized salt",
+      "note": "Iodized salt (same concept, but HK salt iodization policy differs)"
+    },
+    {
+      "mainland": "碘片",
+      "hk": "potassium iodide",
+      "note": "Iodine tablets; in HK, only taken when official instruction given"
+    }
+  ]
+}

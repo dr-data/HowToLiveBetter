@@ -1,0 +1,6287 @@
+{
+ "generated": "2026-12-11",
+ "total": 785,
+ "chapters": 35,
+ "items": [
+  {
+   "id": 1,
+   "title": "系安全帶，前排後排都系",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "騎電單車（電單車）、電動單車戴頭盔並扣好",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "裝煙霧報警器；冬天在室內燒煤、用燃氣取暖的再裝一氧化碳報警器",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "燃氣軟管和灶具到期就換，不自己改管道，燃氣公司上門推銷可以直接拒絕",
+   "chapter": "01",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "不採、不買、不吃野生蘑菇，任何「土辦法鑑別」都不成立",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "電動單車（電動單車）不推進樓道、不進電梯、不在家裡充電",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "量血壓，高了就吃藥降到達標",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 8,
+   "title": "35 歲以後只要超重，就去查一次空腹血糖，正常也每三年再查",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "開車不超速、不酒駕，不看手機，困了就停車歇",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "坐車時給 4 歲以下兒童用安全座椅，不要抱在懷裡",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "家裡有小孩就給窗戶和陽台裝限位器，紗窗不算防護",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "兒童近水不離視線，划船、野泳穿救生衣",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "60 歲以上練平衡和腿部力量，改造家裡的浴室和樓梯",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "查乙肝兩對半，沒有抗體就打疫苗",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "被鐵釘、木刺扎到或者傷口沾了泥土，當天去處理，順便問破傷風要不要打",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "女性接種 HPV 疫苗，越早越好",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "女性 40 歲起做乳腺癌篩查，每兩年一次鉬靶",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "30 歲以上女性做宮頸癌篩查，優先 HPV 檢測",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "45 到 50 歲起做結直腸癌篩查，做查大便隱血的糞便免疫化學檢測或者腸鏡",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "有心血管病的人和老年人每年打流感疫苗",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 21,
+   "title": "50 歲以後打帶狀皰疹疫苗",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "65 歲以上打肺炎球菌疫苗",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "查幽門螺桿菌，陽性就根除",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 24,
+   "title": "重度吸煙者每年做一次低劑量胸部 CT",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 25,
+   "title": "抑鬱或有自殺念頭時打 18111 或求助熱線，家裡不囤安眠藥和農藥",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 26,
+   "title": "備齊滅火器、滅火毯、逃生呼吸面罩和急救包，每年檢查一次",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 27,
+   "title": "尿裡出現肉眼看得見的血，哪怕不疼、哪怕第二天就乾淨了，也要去查一次",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 28,
+   "title": "勃起功能出了問題，先去查心血管，別當成單純的「那方面的事」",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 29,
+   "title": "減重、戒煙、把血壓血糖控住，勃起功能能跟著好轉",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 30,
+   "title": "性行為全程用安全套，不和別人共用針具",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 31,
+   "title": "有過高危行為就去查一次艾滋病，衞生署免費匿名測試、結果保密",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 32,
+   "title": "自殺念頭一冒出來先告訴身邊的一個人，把這幾十分鐘交出去",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 33,
+   "title": "別把「救回來」當成兜底：喝農藥、吸煤氣之後急診能保住的是命，可能保不住肺和腦子",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 34,
+   "title": "別拿「躺幾天就好」賭高處墜落：進了創傷 ICU 的人多數活下來，代價按年算",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 35,
+   "title": "別拿「少一個腎沒什麼」換錢：剩下那個要替兩個幹活，賣過腎的人事後 86% 說身體變差",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 36,
+   "title": "不撿、不拆、不賣來路不明的金屬件，帶三葉草警示標誌的離遠點",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 37,
+   "title": "賭到借錢還賭、心情一直低落時，先打 18111 或戒賭熱線，再把銀行卡和支付密碼交給家人管",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 38,
+   "title": "有高危性行為的男男性行為者，去診所或機構問暴露前預防藥，按時吃能少感染約七成",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 39,
+   "title": "65 歲以上的女性去做一次雙能 X 線骨密度檢查，絕經後有骨質疏鬆危險因素的不用等到 65 歲",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 40,
+   "title": "查出骨質疏鬆，或者輕輕一摔就骨折過，就請醫生開抗骨質疏鬆藥並堅持用，別拿補鈣代替",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 41,
+   "title": "上野外冰面前先打孔量厚度，不到 15 釐米別上，河上的冰和冰釣洞邊別去",
+   "chapter": "01",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 42,
+   "title": "裝好護罩、戴上護目鏡加面屏再用角磨機，雙手握穩，別裝木工鋸片切木頭",
+   "chapter": "01",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 43,
+   "title": "直接問身邊情緒不對的人「你有沒有想過自殺」，問了不會讓他更想",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 44,
+   "title": "心慌、心跳亂就去做心電圖，查出房顫請醫生評估吃抗凝藥防中風，別拿阿司匹林代替",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 45,
+   "title": "成年人查一次丙肝抗體，陽性就再查核酸，確診了吃 8 到 12 周口服藥，絕大多數能治好",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 46,
+   "title": "下化糞池、窨井、污水池、密閉地窖之前先通風，有人倒在裡面別跟著下去，立即打 999 報警",
+   "chapter": "01",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 47,
+   "title": "45 歲以上，住在胃癌食管癌高發地區、有家族史或幽門螺桿菌陽性的，去做胃鏡篩查",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 48,
+   "title": "泡發的木耳、銀耳當頓吃完別過夜，河粉、腸粉這類濕米粉買來當天吃，家裡不自制酵米麵",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 49,
+   "title": "咳嗽、咳痰兩週以上或者痰裡帶血，去結核病定點醫院查肺結核，確診了按方案把藥吃滿，別覺得好了就停",
+   "chapter": "01",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 50,
+   "title": "在家把做好的飯菜兩小時內放進冰箱、不用等放涼，冷藏的剩菜三四天內吃完、吃前熱透，凍肉放冷藏室或用微波爐解凍",
+   "chapter": "01",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "戒煙，越早越好",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "別在家裡和車裡抽煙，也別讓客人在家裡抽",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "戒煙別光靠忍，先去拿藥：吃伐尼克蘭的成功率能翻一倍多",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "定一個戒煙日，到那天一次停掉，別先慢慢減",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "去戒煙門診，或者打 1833 183 尋求戒煙服務",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "已經戒不掉再考慮電子煙，本來不吸煙的人別碰",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "不喝含糖飲料，換成無糖的也不算解決",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "不嚼檳榔",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "把家裡的食鹽換成低鈉鹽（鉀鹽）",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "認真刷牙，每天清一次牙縫，缺了牙去看牙醫",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "每天走到 7000–8000 步，或者每週累計快走 150–300 分鐘",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "成年後定期查血脂，40 歲前每 2 到 5 年一次、40 歲起每年一次；有高血壓、高血脂就按醫囑規律吃藥，別自行停",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "每晚睡 7 小時左右，作息固定",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "常打網球、羽毛球、乒乓球這類球拍類運動",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "把爬樓梯、快走趕路這類零碎的用力活動攢到每天四五分鐘",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "每週做 30–60 分鐘力量訓練",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "別連著坐太久，隔一陣起身動一動",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "少吃加工肉（火腿、培根、香腸、午餐肉）",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "少喝或不喝酒",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "每天都喝酒、一停就手抖心慌的人，別自己硬戒",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 21,
+   "title": "想少喝酒，先把一週喝了多少數出來，再找醫生聊幾分鐘",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "每天吃一小把堅果",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "把一部分紅肉換成魚和禽肉",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 24,
+   "title": "把一部分精米白麵換成全穀物",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 25,
+   "title": "每週喝三次以上茶",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 26,
+   "title": "每天喝三到四杯咖啡，咖啡因總量不超過 400 mg，不加糖不加奶蓋",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 27,
+   "title": "每天吃夠 5 份（約 400 g）水果蔬菜",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 28,
+   "title": "少吃超加工食品（薯片、方便面、糕點、速食）",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 29,
+   "title": "做飯、取暖不燒煤和柴，換成電或燃氣",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 30,
+   "title": "熱的東西放一放再喝，不喝滾燙的茶、湯和咖啡",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 31,
+   "title": "白天出門曬曬太陽，別整天不見光",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 32,
+   "title": "把 BMI 控制在 20–25，超重就減",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 33,
+   "title": "每週吃四次以上辣椒",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 34,
+   "title": "每天喝一兩份奶或乳酪",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 35,
+   "title": "雞蛋不用戒，一天一個以內就行",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 36,
+   "title": "有條件就泡澡，別隻沖淋浴",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 37,
+   "title": "把午睡控制在半小時內，別超過一小時，非得睡一兩小時才撐得住就去查原因",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 38,
+   "title": "熬夜之後第二天晚上就補覺，別攢到週末",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 39,
+   "title": "上夜班幹得越久心血管風險越高，能轉崗就趁早轉",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 40,
+   "title": "買正規預包裝食用油，不買小作坊散裝自榨花生油",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 41,
+   "title": "做飯用植物油代替豬油和黃油，不必為了健康換著買油，也別指望亞麻籽油護心",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 42,
+   "title": "炒菜、煎炸時打開抽油煙機，從開火一直開到做完",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 43,
+   "title": "絕經前後潮熱盜汗影響到生活，就去婦科評估激素治療，別硬扛也別自己買藥，更別拿它防心臟病",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 44,
+   "title": "本來就想養狗的，把每天遛狗算進走路量，別為了長壽專門去養狗",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 45,
+   "title": "查出糖尿病前期（血糖偏高、還沒到糖尿病），就靠少吃、減重、多動把糖尿病往後推，每半年複查一次血糖",
+   "chapter": "02",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 46,
+   "title": "家裡的花生、玉米、堅果和米麵發了黴，整包扔掉，別挑掉黴的吃剩下的；嚼到發苦的堅果馬上吐掉",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 47,
+   "title": "別吃淡水魚蝦做的魚生、生魚片、魚生粥和醉蝦，常吃過的去醫院查一次肝吸蟲，查出來按醫囑吃吡喹酮",
+   "chapter": "02",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "關掉非必要通知，工作時把手機放到視線之外",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "固定起牀時間，週末也一樣",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "每晚睡夠 7 到 8 小時，別把 6 小時當作夠用",
+   "chapter": "03",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "下午兩點以後不碰咖啡因",
+   "chapter": "03",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "把郵件和消息改成每天固定幾次批量處理",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "做需要連續思考的工作時，把哪怕幾秒鐘的打斷也擋在外面",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "一次只做一件事，不要邊開會邊回消息",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "睡前一小時不看發光螢幕，要看就看紙書或不開螢幕燈的墨水屏",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "到點就睡，不為遊戲、短片、色情內容熬夜",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "深夜不做重大決定、不發要緊的消息",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "下午困了就睡 10 分鐘，不要睡半小時",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "在開放式辦公室工作時用耳塞或找安靜房間做需要記憶的活",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "別把每週工作時間一味往上加：過了 49 小時上下，多幹一小時多出的活越來越少",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "發現自己在反覆回想同一件糟心事時，換個需要動手的活",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "把「事情肯定會更糟」這類念頭當症狀看，不當事實看",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 16,
+   "title": "減少讓你消耗的人際關係，學會拒絕不想接的請求",
+   "chapter": "03",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "生氣時先離場，把對方當天氣而不是當敵人",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "情緒低落時先做性價比最高的幾件事：動起來、多見光、按時睡、找人說、打 18111",
+   "chapter": "03",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "把警察、醫生、櫃員當成按規則上班的人，別當成角色：能推動事情的是文書和期限，不是情緒",
+   "chapter": "03",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "別把「別人過得怎麼樣」當每日必讀：給刷同齡人動態的應用設限或關掉",
+   "chapter": "03",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "覺得「所有人都看見我出醜了」的時候，把這個估計除以二",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "把「別人要求我做到完美」當症狀看，不當事實看",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "生氣時別靠打沙袋、跑一圈來發泄，先讓身體慢下來",
+   "chapter": "03",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 24,
+   "title": "心裡壓著一件事，可以連著幾天把想法和感受寫下來，但別指望它治病",
+   "chapter": "03",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 25,
+   "title": "痛經就吃布洛芬這類止痛藥，別硬扛；痛到耽誤上班上學、吃三個月藥也壓不住，就去婦科查",
+   "chapter": "03",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 26,
+   "title": "長期失眠（一週三晚以上、拖了三個月以上）先做失眠的認知行為治療，別一上來就長期吃安眠藥",
+   "chapter": "03",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 27,
+   "title": "打鼾很響、有人看見你睡著時憋氣、白天困到開車都想睡的，去醫院做睡眠監測查睡眠呼吸暫停，中重度的夜裡戴呼吸機",
+   "chapter": "03",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 1,
+   "title": "把「打算做」寫成「幾點、在哪、遇到什麼就做什麼」",
+   "chapter": "04",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "開工前寫下退出條件",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "決定是否繼續時，只看未來投入和未來回報，不看已投入多少",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "估工期時按過去同類任務的實際耗時估，不按計劃推",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "會前發議程，沒議程的會不開；能站著開就站著開",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "砍會議數量，能用文字異步解決的不開會",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "把大任務拆成子任務再估時、再開工",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "給沒有外部截止的事自己定一個日期",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "把拖延當成在躲開難受，不要當成不夠努力",
+   "chapter": "04",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "把要用的東西擺到手邊，把不想碰的挪遠，別指望當場忍住",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "想讓自己做到就把錢押上，但先問自己肯不肯押",
+   "chapter": "04",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "新習慣按月算，不要按「21 天」算",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "拖延已經影響生活的，用有隨機試驗支持的自助材料，不用非找治療師",
+   "chapter": "04",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "用自己的時薪決定哪些家務外包",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "給短片和無目的刷屏設硬上限",
+   "chapter": "04",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "不看電視和滾動新聞，需要的信息定時集中看",
+   "chapter": "04",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "花一次時間學常用軟件的鍵盤快捷鍵和自動化",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "選住處時把通勤時長放在前面，縮短單程通勤",
+   "chapter": "04",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "關掉所有自動續費，改為到期手動續",
+   "chapter": "05",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "每年五月申報薪俸稅做個稅彙算，各項免稅額與扣除該報就報",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "強積金不只被動扣供：整合個人帳戶，查清法定提取條件",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "每年重算一次手機和寬帶套餐，用不上的降檔，運營商不給轉就投訴",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "不買彩票",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "看到「高收益」「保本」「穩賺」直接走開",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "不用信用卡最低還款，不為消費開分期或消費貸；非借不可，先把利息換成年化利率再比",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "不給主播打賞、不給遊戲充值、不衝動下單",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "孩子用手機充值打賞，未經家長追認的大額支出可依法主張退款",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "教孩子記一句話：網上任何人讓你拿家長的手機去操作、去報驗證碼，都是騙子",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "拒絕電子產品的延長保修（延保）",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "優先選通過生物等效性測試的通用名仿製藥",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "辦理長者醫療券配偶共用（家庭共濟），夫妻帳戶互通看病與防套現",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "喝燒開的自來水，不常年訂飲水機用的桶裝水、買瓶裝水",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "不頻繁交易股票，行情暴漲暴跌的時候更要少動手",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "不借錢投資、不加槓桿、不買自己看不懂的",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "用寬基指數基金替代主動管理基金作為長期底倉（長期拿著不動的那部分錢）",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "同類基金優先選費率低的",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "別把錢押在一隻股票、一個平台、一套房上",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "邊際稅率較高的納稅人善用強積金可扣稅自願性供款（TVC）或延期年金，每年上限 60,000 港元扣稅",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "健身房按次付費或短週期付費，除非有一年以上的穩定記錄",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "交預付款要籤書面合同；商家出風險要停收，跑路前你有權要回未消費的餘額",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "大額非必需購買設 24 小時冷靜期，網購善用退換貨保障",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 24,
+   "title": "不為「劃線價」和大促囤貨",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 25,
+   "title": "保險優先買消費型，把「返還」「分紅」當作不保證的部分",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 26,
+   "title": "三者險買夠：第三者責任保險保額要充足，賠償超出法定限額須個人承擔",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 27,
+   "title": "先存出 3 到 6 個月生活費的應急金，放在隨時能取的地方",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 28,
+   "title": "提前還按揭之前先做一道比較題，不要憑感覺",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 29,
+   "title": "網購認平台規則和法條，不認主播和「好評」",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 30,
+   "title": "直播間買的東西出了問題，先向平台要賣家和帶貨人的信息，平台必須給",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 31,
+   "title": "買到不安全的食品保留物證，向食環署舉報劣食並追討賠償（含十倍賠償界限）",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 32,
+   "title": "買大件電器先查消委會抽檢報告、機電署安全認證與能源標籤",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 33,
+   "title": "手串、玉石、名錶、潮玩按「花掉的錢」算賬，不按「存下的錢」算",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 34,
+   "title": "珠寶玉石只認 HOKLAS 或國際權威檢測報告，並到發證機構官網核對證書",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 35,
+   "title": "盲盒、抽卡這類隨機銷售，按「這筆錢不會回來」算",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 36,
+   "title": "在意食品里加了什麼，就買預包裝的：散裝櫃枱法律上不要求標配料表",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 37,
+   "title": "虧了的股票也要按事先定好的規則賣掉，不靠往下補倉攤平成本翻身",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 38,
+   "title": "買美股與海外資產認準香港持牌機構，防範無牌平台與美股股息遺產稅陷阱",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 39,
+   "title": "只給自己扛不住的損失買保險，扛得住的損失用應急金兜著",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 40,
+   "title": "家裡有人靠你的收入過日子，先給掙錢的人買定期壽險，別先給孩子買",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 41,
+   "title": "簽了一年以上的人身險又後悔，在猶豫期內退掉，保費基本全退",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 42,
+   "title": "在銀行櫃枱簽字前，先看清手裡的是存款還是保險",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 43,
+   "title": "想退保自己找保險公司辦，別找無牌「代理退保」中介，有爭議找保險投訴局或保監局",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 44,
+   "title": "保單受益人寫具體指定姓名，避免賠償金淪為遺產還債，索償時效依約辦理",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 45,
+   "title": "別買虛擬貨幣與無牌平台高息代幣：黑平台極易捲款跑路，虧損無法追回",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 46,
+   "title": "自僱人士依法參加強積金按入息供款，善用最低入息豁免與退休保障組合",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 47,
+   "title": "買新車提車當場逐項驗車收好單據：發現重大瑕疵及時拒收，善用原廠保用及法定退款權利",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 48,
+   "title": "買二手車先委託獨立第三方驗車並查牌簿，合約寫明非事故水浸車，遇欺詐可撤銷合約索償",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 49,
+   "title": "在車行（4S 店）買車拒付不合理金融服務費，保險、上會貸款與出牌不必由店家包辦",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 50,
+   "title": "跟團遊被強迫或誘導購物：善用旅監局退款保障，在期限內要求旅行社全額退款",
+   "chapter": "05",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 51,
+   "title": "銀行員工推薦的理財，先在這家銀行自己的 App 或官網裡查到再買，查不到的可能是員工私賣的「飛單」",
+   "chapter": "05",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "不要為了長壽或防心血管病吃複合維生素",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "不要為了預防心血管病吃普通魚油",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "不要為了長壽給不缺維生素 D 的人補維生素 D",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "不要為了防癌吃抗氧化補劑（β 胡蘿蔔素、維生素 E、維生素 A）",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "不要指望氨糖（葡萄糖胺）/軟骨素治膝關節炎",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "不要靠維生素 C 預防感冒",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "不要給沒有症狀的自己做「全身 PET-CT」或「腫瘤標誌物套餐」",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "不要指望手環/手錶的運動量化幫你減重",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "不要為了「更健康」花溢價買有機食品",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "不要花大錢買保健品、膏方、滋補品來「調理身體」",
+   "chapter": "06",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "不要在沒有腸道問題時長期吃益生菌",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "不要為了「增強免疫力」逼自己洗冷水澡",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "不要買排毒、清腸、酵素、鹼性水這類產品",
+   "chapter": "06",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "不要為了湊夠「每天 8 杯水」強迫自己喝水",
+   "chapter": "06",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "不要花錢算命、看塔羅、看星座來做決定",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "不要買防藍光眼鏡來「保護視力」，也不要相信「對著螢幕幹幾個月眼睛就廢了」，但眼睛脹痛發紅要當急症",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "不要把獻血當保健：「排毒、降血脂、防心梗」沒有隨機試驗支持，頻繁獻倒是真會缺鐵",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 18,
+   "title": "不要靠通用體檢套餐（身體檢查）防病，按年齡性別做那幾項有證據的篩查",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 19,
+   "title": "不要因為體檢查出（身體檢查查出）尿酸高、但從沒痛過，就開始吃降尿酸藥",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "不要因為體檢查出（身體檢查查出）膽囊結石、但從沒疼過，就去預防性切膽囊",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 21,
+   "title": "不要為了防腎結石把鈣戒掉",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "不要為了「轉運」「招財」「養人」買水晶、手串、貔貅這類物件",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "不要指望買東西改善心情或身份感",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 24,
+   "title": "不要為了「在周圍人裡往上挪一檔」多花錢換房、換車、換圈子",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 25,
+   "title": "不要相信「意志力像肌肉，用一會兒就沒了」",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 26,
+   "title": "不要指望吃早餐或 16:8 輕斷食幫你控制體重，吃飯時間挑你能長期堅持的",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 27,
+   "title": "不要相信「手淫傷身」「戒色才能變好」，真正要看的是有沒有耽誤睡覺、工作和關係",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 28,
+   "title": "不要花錢做「性取向矯正」「同性戀治療」，也不要把家裡人送去",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 29,
+   "title": "不要指望學會「正確搬運姿勢」、上搬運培訓就能防腰痛，要減的是搬的重量和次數，平時多鍛鍊",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 30,
+   "title": "不要指望骨折之後猛補鈣、喝骨頭湯能讓骨頭長得更快",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 31,
+   "title": "不要指望靠 AI 聊天機器人自己判斷病情和法律問題，看病、打官司、花大錢之前，把它說的依據找到原文核一遍",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 32,
+   "title": "不要因為「人隨時會死，早點把錢花完才快樂」就不存錢，三十歲的人約九成能活到六十歲",
+   "chapter": "06",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 33,
+   "title": "不要因為中老年人膝蓋慢慢疼起來（骨關節炎、退化性半月板撕裂）就做關節鏡清理或切半月板，先減重、練大腿肌肉",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 34,
+   "title": "不要指望長期失眠靠吃褪黑素治好，它平均只讓人早睡著約 7 分鐘，先做失眠的認知行為治療",
+   "chapter": "06",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 35,
+   "title": "不要因為感冒、普通發燒就要求輸液，也不要在換季時去輸液「衝血管」「通血管」",
+   "chapter": "06",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 36,
+   "title": "不要為了防大災花大錢囤末日裝備（高價手電、戰術背包、成套應急包、長期儲備食品），照官方清單給每人備 3 天的水和吃的就夠",
+   "chapter": "06",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 37,
+   "title": "不要在核事故的消息傳來時搶購碘鹽、自己吃碘片，碘鹽裡的碘不夠防輻射，碘片等政府通知了再吃",
+   "chapter": "06",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "失業了先追討遣散費或長期服務金，生活遇困可申領失業保障與綜援",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "被欠薪先向勞工處投訴與調停，再上勞資審裁處追討，程序簡捷且費用極低",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "打不起官司就申請法律援助，討薪、贍養費、工傷這類案子本來就在範圍內",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "走投無路時求助救助站與無家者支援服務，提供免費臨時食宿與緊急庇護",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 5,
+   "title": "找工作先用勞工處公共就業服務與招聘中心，切勿向中介預繳費用",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "突發變故先申請臨時救助與急難基金，社工評估可迅速獲批現金援助",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 7,
+   "title": "收入資產不足可申請綜援兜底，低收入在職家庭申領在職家庭津貼",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "殘疾人士申請傷殘津貼（普通與高額兩項補貼），免入息審查並享二元乘車優惠",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "公立醫院醫療安全網，持香港身分證就診享逾九成資助且困難可減免",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 10,
+   "title": "得了重病先走公營醫療與醫療救助（撒瑪利亞及關愛基金），切勿借貸",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 11,
+   "title": "身份證丟了立刻向入境處補辦，獲發行街紙（申請身分證收據）合法急用",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "就業困難人士善用勞工處中高齡就業計劃與自力更生支援，享在職培訓津貼",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "失業報讀再培訓課程領職業培訓補貼與津貼，別自費報讀昂貴私立培訓班",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "求職別只投簡歷，用系統方法：學技巧、定目標、找人幫",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "不交押金不押證件、不籤培訓貸款、不碰金字塔傳銷與高利貸",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "住房困難先申請排公租房（公屋），輪候期間善用過渡性房屋與現金津貼",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "把住和吃壓到最低：合租月租善用租管保障，自炊與食物銀行代替外賣",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "失業停工強積金資產不會清零，公營醫療不綁定就業，切勿光顧違法套現中介",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "坐過牢破過產法律上都有重來的路，罪犯自新與期滿解除破產助重新出發",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "大病之前，在公立醫療外考慮配一份醫療險或重疾險，認準「保證續保」",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "實在沒地方睡，24 小時場所僅宜應急，優先尋求避寒中心與無家者宿舍",
+   "chapter": "07",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 22,
+   "title": "被欠了工錢，先分清僱你的是誰：無商業登記或工程分判仍走勞工處，自僱幹私活上小額錢債",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "信用卡、網貸已經還不上直接聯絡銀行商討債務舒緩，切勿光顧洗底中介",
+   "chapter": "07",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "出了交通事故先停車、救人、報警，不要跑",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "發現被騙立刻報警並聯絡銀行要求止付，別先自己查",
+   "chapter": "08",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 3,
+   "title": "記住反詐硬規則：來電不輕信、信息不透露、鏈接不點擊、轉賬多核實，七種最常見的騙局都是這個形狀",
+   "chapter": "08",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 4,
+   "title": "影片裡看見臉、電話裡聽見聲音都不算核實，涉及轉賬先掛斷，用自己通訊錄裡的舊號碼打回去",
+   "chapter": "08",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "被指控或被傳喚，先請律師，不私了、不刪記錄",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "出了事主動去說清楚：自首最多能減四成刑，犯罪較輕的還能減更多甚至免罰，「躲過追訴期」這條路是堵死的",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "喝了酒就不碰方向盤，包括電動車和「挪一下車」，也別把車借給喝了酒或沒駕駛執照的人開",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "不把銀行卡、手機卡、支付賬號借給任何人，「跑分」不是兼職",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "免費查閱個人信貸報告，看有沒有不是自己辦的貸款和信用卡",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "起了衝突先報警不動手，先動手的那個容易讓對方的還手算成正當防衞",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "躲不掉的侵害可以還手，但只打正在動手的那個人，他停你就停",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "跟誰結了怨——被欠薪、被開除、被坑了錢——走投訴、仲裁、起訴，別去找人算賬",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "再恨也別對不相干的人下手：駕車衝撞人群、在公共場所行兇按謀殺與意圖傷人定罪，判處終身監禁",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "冒出「拉個墊背的」「同歸於盡」這種念頭，當急症處理：離開現場，把車鑰匙和刀交給別人，打 18111",
+   "chapter": "08",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 15,
+   "title": "身邊人說出誰也別想好過或帶孩子一起走，別當氣話：親屬可送公立急症，警務人員接報亦會介入",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "網上不罵人、不造謠、不轉發沒核實的事；被網暴先留證再報警",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "簽字前把紙看完，不替人簽字，不在空白紙上籤",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "借錢寫清借條，替人擔保前先想清楚自己願不願意替他還",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "維權有期限：合約訴訟時效 6 年、勞資申索 1 年，逾期對方一句「已過時效」就告不進去",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "被起訴、被執行了，如實報財產、能還多少還多少，別把房和錢轉給親友或公司",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "被法庭頒禁止出境令或被宣告破產，先查清限制條件，能和解清償的申請撤銷",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "網購、二手交易被騙，先平台投訴，再報警，再算值不值得起訴",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "戀愛和婚內的大額贈與，交付之前想清楚，交付之後原則上要不回",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 24,
+   "title": "婚約禮金留紀錄：未成婚可按條件餽贈追討，借婚索款屬欺詐重罪",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 25,
+   "title": "婚前財產不用怕，房子加名和父母出資先寫清楚",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 26,
+   "title": "結婚前核對對方婚姻狀況，以結婚為幌子騙錢的按詐騙罪追究",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 27,
+   "title": "上門維修、驗車、裝修，先問價再動手，全程在旁邊看著",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 28,
+   "title": "別當「掛名法人」與掛名董事，別把身分證借人註冊公司",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 29,
+   "title": "出入境不幫陌生人帶東西，不代收來路不明的包裹",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 30,
+   "title": "養狗必須牽繩：不牽繩出了事是無過錯責任（你有沒有錯都要賠），賠到底。狗還要按時打狂犬病疫苗、辦養犬登記",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 31,
+   "title": "對方喝到意識不清、睡著，或者可能不滿 14 歲，就不要發生關係",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 32,
+   "title": "被拿裸聊要錢直接報警：一分錢不給、一條不刪，勒索私密照片屬嚴重刑事罪行",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 33,
+   "title": "被人捏造事實舉報，可要求追究：虛報罪案最高判監半年，誣告妨礙司法公正判重刑",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 34,
+   "title": "證據不足應當判無罪，逼出來的口供應當排除；判了還有申訴和再審",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 35,
+   "title": "無罪釋放或撤控可申請訟費與特惠補償，彌補律師費與羈留損失",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 36,
+   "title": "受害人索賠別單獨赴對方的約：走消委會或法庭途徑，別把「賠錢」與「不曝光」綁成要挾",
+   "chapter": "08",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 37,
+   "title": "被網暴了：先開防護、先固證，再在平台、禁令、報警三條路里挑",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 38,
+   "title": "「先給人買保險再動手」這條路法律上從頭堵死：錢一分拿不到，罪按故意殺人加保險詐騙數罪併罰",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 39,
+   "title": "報警當場要受案回執與報案編號，跟進調查進度，遇拖延投訴警察課",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 40,
+   "title": "別給辦案的人送錢送禮：在香港向執法人員行賄屬嚴重罪行，最高判監七年",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 41,
+   "title": "可能翻臉的電話和麵談，直接開錄音：自己參加的談話，不用先徵得對方同意",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 42,
+   "title": "現場出了事，先拍全景，再拍位置關係，最後拍損壞和傷情，原圖原影片別刪",
+   "chapter": "08",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 43,
+   "title": "被家暴了：先報警留下出警記錄，再去法院申請人身安全保護令，不用先離婚，也不收費",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 44,
+   "title": "家裡人賭博欠了債，別急著替他還：賭債法律不保護，為賭借的錢也不算夫妻共同債務",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 45,
+   "title": "熟人讓你「幫忙刷個臉、做個見證」去辦貸款，或者要你念驗證碼，別答應：這叫 AB 貸，借款人是你，不是擔保人",
+   "chapter": "08",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 46,
+   "title": "給門窗裝好鎖、門外裝一盞感應燈，出門真的鎖上：防入室盜竊靠這幾樣，單裝一個報警器看不出用",
+   "chapter": "08",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "群裡不轉發不知真假的災情、疫情、警情消息，不 P 圖、不用 AI 造現場圖",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "不在網上或公開場合侮辱國旗國歌，不改詞曲，不拿國旗國歌開玩笑",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "境外網站上的東西看完就關，不截圖、不轉發、不搬進群裡，也不在評論區跟著說",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "黃色影片（色情影片）自己看歸自己，別往群裡發、別賣「資源」、別建群",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "「兼職」要你用自己的卡收錢、取現、轉賬，不管給多少好處費都不做",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "有人拉你去「包裝材料」貸款、按貸款額分你好處費，一個都不做",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "撿到銀行卡不取錢，撿到手機、錢包聯繫失主或交給警察，不揣走",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "優惠用自己的真實身份領，不買虛擬號批量註冊小號，不靠漏洞重複領",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "陽台、窗戶不往外扔任何東西，煙頭、垃圾袋、酒瓶都算",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "不網購仿真槍、鋼珠槍、氣槍，不買來路不明的「玩具槍」",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "買了無人機先實名登記，機場、軍事區和城市管制空域不飛，不破解限高",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "不偷拍別人，不在出租屋、民宿、酒店房間裝攝像頭",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "麻將、撲克可以打，不抽頭、不當莊、不組局收錢，不玩網絡賭博",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "不吃野味，不買賣、不養保護動物當寵物，野蘭花、崖柏、紅豆杉也別挖別買賣",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "要債不扣人、不關人、不跟到家裡賴著不讓走",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "身份證不借人，不用別人的身份證，也不拿別人的證件登記、開卡、買票",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "被警察攔下或帶走時配合，不推、不打、不搶執法記錄儀，喝了酒更要忍",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "對方不滿 16 歲就不能發生性行為，「對方同意」不是理由",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "動手打人前算清這筆賬：拘留、賠錢、判刑",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "孩子生下來無力撫養，必須經社會福利署合法收養：私下收錢送養屬違法，遺棄孩子最高判監 10 年",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "別偽造事故、別誇大損失騙理賠：這是保險詐騙罪，幫你作證、幫你修車、幫你鑑定的人一起算",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "不賣自己的器官，也別幫人找供體：商業買賣器官屬違法，更會造成終身傷殘",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "別招嫖或涉賣淫場所：公眾地方拉客可判監 6 個月，經營賣淫場所最高判監 10 年",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 24,
+   "title": "漢化漫畫、搬運影視劇、分享網盤資源和盜版電子書，不收錢也是侵權；掛廣告、收會員費就可能判刑",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 25,
+   "title": "寫同人、做二創拿去出版或賣錢，先取得原作許可，或者把借來的人物名字和關係換成自己的",
+   "chapter": "09",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 26,
+   "title": "別為了防身買甩棍、電擊器、匕首、辣椒水帶在身上，放在車裡也算攜帶",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 27,
+   "title": "捕魚、釣魚時，禁漁期和禁漁區不下網，任何時候都不電魚、毒魚、炸魚，不用禁用漁具",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 28,
+   "title": "掃墓、野炊時不在郊野與林區點火，發現山火立即撥打 999",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 29,
+   "title": "考公職、DSE、考駕駛執照和專業試時，不找人替考、不買賣答案，不幫人組織作弊",
+   "chapter": "09",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "認識更多人，而不是死磕一個：兩個人合不合得來，見面之前預測不出來",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "對方明確拒絕之後就停下，繼續糾纏或跟蹤可觸犯法例，不是「誠意」",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "判斷對方有沒有興趣，看行為不看「信號」：誰主動、誰安排、誰跟進",
+   "chapter": "10",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "關係好不好，主要看你自己在這段關係裡的感受，不是看對方條件",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "想拉近距離就輪流回答一組由淺入深的問題，別學話術",
+   "chapter": "10",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "異地戀不比同城差，真正的坎是搬到一起之後的頭三個月",
+   "chapter": "10",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "先看登記數據再聽長輩：結婚率、離婚率各是什麼口徑",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "把結婚的健康收益算進去，但按觀察性數據打折",
+   "chapter": "10",
+   "evidence": "A（爭議）",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "時間賬按「無酬勞動」算，談清分工再領證",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "結婚的錢賬先看法律預設規則，再決定要不要書面約定",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "父母出資買樓，在轉賬的時候就把是借是送寫清楚",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "配偶一方大額借的錢，你沒簽字也沒追認，不自動變成你的債",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "登記結婚先交擬結婚通知書，展示 15 整天無反對後簽署發證",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "婚前做一次婚檢，有重大疾病必須在登記前如實告訴對方",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "算退出成本：在香港離婚須經家事法庭，分居一年起或證明法定事實",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "給「為長輩結婚」單獨記一筆賬，別和自己的賬混在一起",
+   "chapter": "10",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "把關係好壞當成一筆健康賬：吵架對事不對人，別罵人、別挖苦",
+   "chapter": "10",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "同性伴侶辦好持久授權與遺囑，趁清醒做好醫療指示：不辦就缺乏代管權和繼承權",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "別靠隱瞞性取向結婚，也別把形婚當成省事的辦法：法律上它就是一段真婚姻，想退出只能走離婚",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "關係卡在反覆吵架和冷戰裡，兩個人一起去做伴侶治療：乾等著基本不會自己好",
+   "chapter": "10",
+   "evidence": "A（爭議）",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "辦了婚禮、擺了酒席，也要去領結婚證：沒登記的在法律上不算夫妻，對方去世你沒有配偶的繼承權",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "配偶拿共同的錢大額打賞主播、轉給婚外的人：法庭可推翻無效轉讓，離婚時加回扣減",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "有未成年孩子的夫妻離婚時，把孩子跟誰、每月撫養費多少、探望的方式和時間都寫進離婚協議：寫得越具體，離婚後越少再打官司",
+   "chapter": "10",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "動手前先問一句：廠商、平台、公司會不會去報案；被追究後馬上找刑事律師",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "不做、不賣遊戲外掛和輔助，包括「只讀螢幕不碰內存」的 AI 輔助，也不賣給微信這類軟件加功能的改版",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "不寫、不賣搶票、秒殺、刷單、薅羊毛腳本，哪怕只是「自動化點按鈕」",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "爬蟲只爬無需登錄的公開頁面，不繞反爬、不碰個人信息，爬到的數據不賣",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 5,
+   "title": "不接賭博、詐騙、色情 App 的開發單，不替「客戶」搭支付通道、解封賬號",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "離職時交清賬號權限，不刪庫、不留後門、不改密碼鎖系統，哪怕公司欠你錢",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "離職不帶走源碼、客戶名單和技術文檔，不上傳個人網盤，不在下家複用",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "不在別人的電腦、服務器、攝像頭上跑自己的程序，公司機器不拿來挖礦",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "沒有書面授權不測別人的系統，「出於好意」和「事後上報」在法條裡都不是出罪理由",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "漏洞按規定報送，修補前不公開細節、不發利用工具、遵守負責任披露",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "不無牌售賣翻牆工具和 VPN 賬號，不替人非法搭建跨境代理節點",
+   "chapter": "11",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "簽了競業協議，若條款過寬或無涉商業秘密在香港推定無效；僱主違約欠薪可抗辯條款失效",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "上班時間、用公司資源寫的代碼歸公司，自己的開源項目用自己的時間和設備做，不混公司代碼",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "用 GPL 等開源代碼做產品，按許可證要求開源或換許可證，不當「沒人管」",
+   "chapter": "11",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "做 App 只收業務必需的個人信息，14 歲以下要監護人同意，隱私政策寫清楚",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "網站與 App 上線辦妥商業登記，系統留存至少 6 個月日誌防範黑客與溯源",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "提供生成式 AI 服務遵守私隱與版權指引，明確標識 AI 生成防範深度偽造",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "不做、不發自動跳過或屏蔽別家 App 廣告的工具，免費也可能被判不正當競爭",
+   "chapter": "11",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "不搭「AI 中轉站」轉賣未授權大模型接口，防範黑產信用卡欺詐與侵犯私隱",
+   "chapter": "11",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "不寫、不賣、不傳軟件的破解補丁、註冊機和破解版，賣錢夠了數就按侵犯著作權罪判",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "不幫人發起 DDoS 流量攻擊，不賣、不租「壓力測試」打流量平台，打遊戲輸了也別去打對方的服務器",
+   "chapter": "11",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "只拿虧得起的錢創業，不動家底、不借錢開張",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "不給公司貸款籤個人擔保，配偶更不要跟著籤",
+   "chapter": "12",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "開張前選對主體：個體戶和合夥人賠到底，有限公司才「有限」",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "不當掛名股東，不替人代持股權",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "加盟前先查商標註冊與實體店，索取財務數據，把「冷靜期」寫進合同",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "註冊前定好名稱和經營範圍，材料齊備最快當天領取證書",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "要許可證的行當，證沒下來不開張",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "做食品先看落在哪一檔：堂食與食物製造須領牌，無牌經營可判監罰款",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "預包裝食品的標籤規定：食物名稱、保質期、配料與「1+7」營養標籤缺一不可",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "普通食品不許說能治病：標籤、說明書、廣告和直播話術都算",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "食品的刑事線：售賣變質有害或不宜食用食物，面臨監禁刑責",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "沒有收入也按期零申報，收到稅表必須如期如實填報",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "發票只按真實交易開，兩級制利得稅減半但虛報開支可判監",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "自稱稅務局催你交錢的是騙子，繳稅只經官方指定渠道與「稅務易」",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "收錢寫「定金」不寫「訂金」，違約金寫明數，賬期當放貸來審",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "用人第一個月內籤合同，為僱員登記強積金並投購工傷補償保險",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "工資按合同和法律給，加薪、借款、獎金都走書面",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "先賣再造：用預售和小訂單驗證有人買，再投錢生產",
+   "chapter": "12",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "樣品先過量產清單再談開工：算清良率、起訂量與法定安全規格",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "進貨留票據和上家信息，售賣冒牌假貨最高判監五年",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "商品、包裝、吊牌和宣傳圖上的圖案要麼自己做要麼買授權，改個顏色、加個圖標不算「改過了」",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "在崗位上按規程辦事，規程之外的好意先想清楚責任歸誰",
+   "chapter": "12",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 23,
+   "title": "虧了按程序退場：無負債走撤銷註冊，資不抵債走清盤，別放著不管",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 24,
+   "title": "花錢請人代運營網店、上開店培訓、做「無貨源」之前，先問清後面還要不要加錢、銷量從哪來",
+   "chapter": "12",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 25,
+   "title": "每年成立周年日後 42 日內提交周年申報表，逾期可被傳票檢控及重罰",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 26,
+   "title": "找人湊錢做生意，只找親友和員工當面談，不在朋友圈、群裡公開招人投錢，也別讓親友替你再去拉人",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 27,
+   "title": "租鋪面先查這間房能不能開你的店：查大廈公契、入伙紙用途與通風排煙限制",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 28,
+   "title": "幾個人合夥開店，開張前把出資、分錢、誰說了算、誰拿工資、怎麼退出寫成書面協議",
+   "chapter": "12",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "有人倒地沒呼吸，立刻用力按壓胸口，讓旁人打 999 並找 AED",
+   "chapter": "13",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "老人摔倒、有人倒地，先蹲下喊他、打 999，別急著把人扶起來；陌生人這檔走開在香港也合法，停下來就別上手搬",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "突然嘴歪、一側胳膊沒勁、說話說不清，立刻打 999，不要等、不要自己開車去",
+   "chapter": "13",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 4,
+   "title": "突然天旋地轉站不穩、看東西成雙、一隻眼發黑，或者手指點不到自己鼻尖，也按卒中打 999",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "一隻眼睛突然像拉下窗簾一樣黑掉，哪怕幾分鐘就自己好了，也當天按卒中去急診",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 6,
+   "title": "一隻眼又脹又痛、發紅，看燈有一圈彩虹，還頭痛惡心想吐，當天去眼科急診",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "胸口壓著疼、悶、發緊超過 15 分鐘不緩解，或者疼時出冷汗、噁心、喘不上氣，打 999，不要自己扛也不要自己開車",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "突然像被撕開一樣的劇痛，從胸口往後背、往腰一路挪，打 999 並說清「像撕開一樣」",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 9,
+   "title": "突然一記「這輩子最疼的頭痛」，一小時內就到最疼，立刻去急診做頭顱 CT",
+   "chapter": "13",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "老人磕過頭之後兩三週到幾個月變得走路不穩、遲鈍、嗜睡或者一側沒勁，去做頭顱 CT",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "一條腿突然腫起來、發緊、按著疼，儘快就醫；再加上突然喘不上氣或者胸痛，立刻打 999",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 12,
+   "title": "大出血先用手死死壓住傷口，四肢壓不住就上止血帶，同時打 999",
+   "chapter": "13",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "被狗、貓咬傷或抓破皮，先用肥皂水和流水交替衝 15 分鐘，當天去打疫苗",
+   "chapter": "13",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "燙傷後立刻用涼的流動水衝 20 分鐘，別抹牙膏醬油",
+   "chapter": "13",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "突然全身起疹、喘不上氣或者發暈，按過敏性休克處理，立刻叫 999 並說清楚",
+   "chapter": "13",
+   "evidence": "B（指南強推薦，但底層證據等級低）",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "有人抽搐倒地，清開周圍、讓他側躺、看錶計時，什麼都別往嘴裡塞；孩子發燒時抽搐也一樣",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "糖尿病人突然發抖、出冷汗、說話不清，先給 15 克糖，15 分鐘後複測",
+   "chapter": "13",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "有人觸電，先斷電，再用乾燥的木棍之類挑開電源，不要直接上手拉",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "一氧化碳報警器響了，或者一屋子人同時頭痛惡心，先出門再打電話",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "誤服清潔劑、農藥、藥物先別催吐，帶上瓶子立刻就醫；濺到眼睛或皮膚用大量清水至少衝 15 分鐘",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "酸鹼等化學品濺到身上，立刻脫掉污染的衣服、用大量流動清水衝，眼睛要掰開眼皮衝，衝夠時間再走",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 22,
+   "title": "高溫下頭暈、噁心、不出汗或意識不清，立刻挪到陰涼處脫衣潑水降溫，意識不清的不喂水、打 999",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 23,
+   "title": "中暑的人只要清醒，就少量多次喝涼的淡鹽水或運動飲料，別猛灌、別喝酒和高糖飲料",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 24,
+   "title": "火災時貼地爬、摸門再開門、門燙就別開，走樓梯不坐電梯，出去了別回頭",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 25,
+   "title": "看到有人溺水，先叫人和打 999，伸竿、拋漂浮物，自己不下水",
+   "chapter": "13",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 26,
+   "title": "有人噎住說不出話，1 歲以上的站到背後做 5 次拍背加 5 次腹部衝擊，倒下就做心肺復甦",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 27,
+   "title": "在戈壁、沙漠、無人區迷路或車壞了，留在原地或車旁，先報位置，再遮陽保溫，省水，不亂走",
+   "chapter": "13",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 28,
+   "title": "發抖、說話含糊、走路打晃是失溫，換掉濕衣、包起來，先暖軀幹，喝熱甜飲不喝酒",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 29,
+   "title": "被蛇咬，坐下別動、摘掉戒指手錶、儘快送醫院打抗蛇毒血清，不切、不吸、不綁死",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 30,
+   "title": "地震時先看自己在什麼房子裡：符合抗震設防的樓裡就地躲，會垮的老房子門在幾步外就出去",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 31,
+   "title": "遇到熊、野豬、成群野狗，別跑，側身慢慢退開",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 32,
+   "title": "野外遇上雷雨，鑽進有硬頂的車或建築，避開山脊、孤樹、水面和金屬",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 33,
+   "title": "上高原按睡眠海拔（當晚睡在多高）慢慢升，症狀加重就下撤，不要硬扛",
+   "chapter": "13",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 34,
+   "title": "被蜱蟲叮住，用尖頭鑷子貼著皮膚穩穩拉出來，別塗油別用火燒",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 35,
+   "title": "野外的水一律燒開再喝，滾開一分鐘就夠，常見的旅行海拔上不用因為海拔高多煮",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 36,
+   "title": "荒郊野外被陌生人索財，錢給他，不動手，記特徵，脫身後報警",
+   "chapter": "13",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 37,
+   "title": "撞見一群人打架，退開走人，別上去拉架、別圍觀、別撿地上的傢伙；要報警就退到安全距離打 999",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 38,
+   "title": "可能被 HIV 暴露了，72 小時內去拿阻斷藥，越早越好",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 39,
+   "title": "救人受了傷、搭進了錢，先找侵權人索償、向社署申請暴力及執法傷亡賠償，醫療費可申請公立費用減免",
+   "chapter": "13",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 40,
+   "title": "刀、鋼筋、玻璃扎進身體，壓住異物周圍止血，不要把它拔出來",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 41,
+   "title": "懷疑骨折就別再動那個部位，托著不動、冷敷 20 分鐘以內，別自己掰正",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 42,
+   "title": "被性侵之後，先到安全的地方打 999；驗傷之前別洗澡、別洗衣服、別收拾房間，72 小時內去醫院",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 43,
+   "title": "不滿 1 歲的嬰兒噎住哭不出聲，趴著拍背 5 下、翻過來按胸口 5 下，輪著做，別按肚子",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 44,
+   "title": "不滿 1 歲的嬰兒沒反應、沒正常呼吸，開免提打 999，做嬰兒心肺復甦：按 30 下吹 2 口氣",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 45,
+   "title": "孩子吞了紐扣電池，或者吞了兩顆以上的強磁珠，立刻去有胃鏡的醫院急診，別等它自己拉出來、別催吐",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 46,
+   "title": "有人喝醉了，讓他側躺、有人一直守著，別讓他一個人睡；叫不醒、呼吸慢或不規律、抽搐、身上發涼就打 999",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 47,
+   "title": "手指、腳趾被切斷，先壓住傷口止血，斷下來的部分用濕紗布包好裝進密封袋，袋子放進冰水裡，去有手外科的醫院",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 48,
+   "title": "恆牙（換牙之後長出來的牙）整顆撞掉，捏住牙冠衝一下，能放回去就放回去，放不回就泡在牛奶裡，馬上去看牙；乳牙別放回去",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 49,
+   "title": "大便變成黑色、粘馬桶的柏油樣，當天去急診；頭暈、出冷汗或吐血就打 120",
+   "chapter": "13",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "郵箱、支付、社交賬號都開二次驗證，優先用手機彈窗確認，其次才是短訊驗證碼",
+   "chapter": "14",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "郵箱密碼單獨一個，不和任何網站重複",
+   "chapter": "14",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "手機設鎖屏密碼，SIM 卡設 PIN 碼",
+   "chapter": "14",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "手機丟了按這個順序做：掛失 SIM 卡、遠程鎖定、改密碼、報警、凍結銀行卡",
+   "chapter": "14",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "卡被盜刷先掛失凍結再報警，然後要求銀行賠：證明「是你自己刷的」是銀行的責任",
+   "chapter": "14",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "每隔一段時間看一次賬號的登錄設備和已授權應用，不用的清掉",
+   "chapter": "14",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "別為了用 App 點「全部同意」：不是必需的信息，你不同意也不能拒絕給你服務",
+   "chapter": "14",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "你有權查看、複製、更正和刪除自己的個人信息，被拒絕可以起訴",
+   "chapter": "14",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "刷臉不是必須答應的：有別的辦法就不能只讓你刷臉，你不同意得給你其他方式",
+   "chapter": "14",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "別把代碼、密鑰和隱私資料交給來路不明的「AI 中轉站」，讓 AI 自動執行命令時尤其如此",
+   "chapter": "14",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "每年查一次自己名下有幾張電話卡、幾張銀行卡，查出不是自己辦的就去註銷",
+   "chapter": "14",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "換手機號、不用舊號之前，先把銀行、支付和社交賬號改綁到新號上，別讓舊號欠費停機了事",
+   "chapter": "14",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "租房時押金的數額、退還時間和扣減情形，必須寫進合同",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "被斷水斷電、換鎖、上門威脅趕人，先報警留證：法規禁止用這些方式逼你騰房",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "中介不得代收代付租金和押金，錢直接給房東",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "租長租公寓先查它的資金監管賬戶，別圖便宜一次性付一年",
+   "chapter": "15",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "房子租期內被賣掉，租約繼續有效，不用搬",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "租房簽約前核對產權證和抵押情況，所有款項走轉賬並備註用途",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "買二手樓房款切勿交地產代理，訂金與樓款必須走律師樓交易資金專用存款賬戶託管",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "別租隔斷房（劏房）：留意分間單位租管條例，廚房及廁所不得作起居",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "想搬去鄉郊住，只租農房村屋，切勿私下購買未補地價丁屋或非法寮屋",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "買期房時先看預售許可證，定金、首付和貸款只打進合同寫明的預售資金監管賬戶",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "買新房交了認購定金或者首付，沒簽成正式合同、貸款批不下來（比如簽約後政策收緊、銀行停貸）又怪不到你的，要求開發商退錢",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "買新房籤合同前看清面積誤差怎麼處理，樓書、廣告和沙盤上的承諾拍照留好",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "買新房遇上開發商逾期交房、逾期辦證，先發書面催告留證據，再按合同要違約金",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "買樓簽約前土地註冊處查冊查清有沒有查封和抵押，簽約後由律師及時登記合約防一房多賣",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "揹著浮動利率按揭的，利率比新發放的按揭高出一截時，找銀行協商降利率或者申請置換",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "買首套房首期不足先用按揭保險計劃做高成數按揭，別借發展商高息二按",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "住屋苑被物業管理公司停水停電逼催交管理費，向民政事務總署或監管局投訴；欠交管理費物管只能循小額錢債或土地審裁處追討",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "買一手新樓收樓驗樓把瑕疵填妥清單，在法定保養期與《住宅質量保證書》承諾內要求發展商免費修葺",
+   "chapter": "15",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "藥按醫囑吃滿，別感覺好了就停",
+   "chapter": "16",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "高血壓、糖尿病、放化療、透析或抗排斥等重大慢病，善用公立專科與撒瑪利亞基金資助",
+   "chapter": "16",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "複查按醫生給的間隔做，把每次的指標記在同一個本子上",
+   "chapter": "16",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "別為了試偏方、保健品停掉正規治療",
+   "chapter": "16",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "病情穩定的慢性病，在公立門診或社區一次開到最長 16 星期藥物並可選門診協作",
+   "chapter": "16",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "在社區簽家庭醫生之前問清楚診金共付額、資助藥物與自費項目",
+   "chapter": "16",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "確診糖尿病就去查一次眼底，之後按醫生給的間隔查；每年查一次腳",
+   "chapter": "16",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "得過腎結石就把水喝到每天 2.5–3 升，鹽降到 6 克以內",
+   "chapter": "16",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "確診痛風后長了痛風石、影像上看到骨頭被啃出缺損或每年發作 2 次以上的，就長期吃降尿酸藥，把血尿酸壓到 360 µmol/L 以下並一直維持",
+   "chapter": "16",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "得過痛風的，吃燒烤、聚餐時別一頓吃下大量肉和海鮮，酒也要少喝",
+   "chapter": "16",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "查出乙肝表面抗原陽性的，每半年做一次肝臟 B 超加甲胎蛋白，按醫生評估決定吃不吃抗病毒藥，吃上了別自己停",
+   "chapter": "16",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 12,
+   "title": "確診慢阻肺的，複診時讓醫生或藥師看你當面用一遍吸入劑；因為急性加重住過院的，出院後去做肺康復",
+   "chapter": "16",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "有糖尿病的每年查一次尿白蛋白肌酐比和血肌酐，有高血壓的也要查，早點發現慢性腎病",
+   "chapter": "16",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "結腸癌做完手術和化療的，參加有人指導的運動方案，堅持練滿三年",
+   "chapter": "16",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "趁老人清醒，辦妥持久授權書與意定監護安排",
+   "chapter": "17",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 2,
+   "title": "把遺囑立了，記住遺囑後立的推翻先立的，且見證人不得為受益人",
+   "chapter": "17",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "老人的錢單獨放一個賬戶，大額支出定一個雙人確認的規矩",
+   "chapter": "17",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "給老人備好一句隨時能說出口的推辭：「我要回去和家裡人商量」",
+   "chapter": "17",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "凡是讓老人先交錢的「投資養老」都別碰：辦卡、買牀位、買養老公寓、旅居養老、買老年產品是同一套非法集資",
+   "chapter": "17",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "除了按證公司的安老按揭（住房反向抵押養老保險），其他「以房養老」都別碰，絕不抵押房子去買理財",
+   "chapter": "17",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "家裡老人長期臥牀或重度失能，申請社署長期護理服務券與高額傷殘津貼",
+   "chapter": "17",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "家裡有人長期臥牀，把壓瘡當頭號敵人：上電動氣墊牀、定時翻身、每天看一遍骨頭突出的地方",
+   "chapter": "17",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "老人的白內障已經影響看路，就去眼科評估做手術；兩隻眼都有的，第二隻別拖太久",
+   "chapter": "17",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "家裡老人遛狗，把牽繩握在手心、別纏在手上，繩子收短，狗先訓練到牽著不往前猛衝",
+   "chapter": "17",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "送老人住安老院，先查社署牌照與違規記錄、籤書面協議並逐項核對收費",
+   "chapter": "17",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "父母住院需要陪護照顧，善用有薪年假與家庭友善假，並向稅務局申請供養父母免稅額",
+   "chapter": "17",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "老人記性越來越差、開始耽誤過日子，帶去醫院的記憶門診或者神經內科查一次，先排除抑鬱、吃的藥、聽不清看不清這類能改的原因",
+   "chapter": "17",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "計清有咩津貼先：2 萬蚊新生嬰兒獎勵金同育兒津貼，加埋出世首年 26 萬蚊薪俸稅子女免稅額",
+   "chapter": "18",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "法定產假天數 14 星期享五分之四薪酬，男士侍產假 5 天；後 4 星期產假薪酬由政府全數發還僱主",
+   "chapter": "18",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "知道這條：不得因懷孕、生育、哺乳降工資或者辭退",
+   "chapter": "18",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "養孩子的時間賬按「誰的時間被佔掉」算，不按「辛不辛苦」算",
+   "chapter": "18",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "錢賬分三段算：0 到 3 歲、義務教育、義務教育之後",
+   "chapter": "18",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "為長輩生、為婚姻生、為養老生，各記一筆賬",
+   "chapter": "18",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "打算晚幾年再生孩子的，先把女方的年齡這筆賬算上：40 歲前後自然懷上的幾率、試管嬰兒的成功率都明顯往下走",
+   "chapter": "18",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "加班費按合約約定核算，法定假日不得以款項代替（買假違法），拖欠工資可向勞工處追討",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "有薪年假隨年資由 7 天增至 14 天，未休離職折現，首 10 天法定不得買假",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "試用期首月解僱無需通知期與代通知金，滿月後至少 7 天，強積金自入職起算",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "裁員遣散費按月薪三分之二乘年資計算，滿 24 個月可領，上限 39 萬港元",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "解僱無足夠通知期須付代通知金，合約無約定者法定通知期至少一個月",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "懷孕病假或工傷期間遭不合法解僱，僱主可被檢控且須付最高 15 萬補償金",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "不要簽「個人原因主動辭職」，那一簽遣散費與長期服務金全部落空",
+   "chapter": "19",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "離職前存好工資單、考勤、合約、強積金紀錄與對話紀錄備查",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "從事粉塵噪聲或高危工序前先查明危害，法定職業健康檢查費用全由僱主承擔",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "粉塵、噪聲、化學毒物造成的損傷不少是不可逆的（比如塵肺、噪聲聾）：防護用品單位必須給，沒有防護措施的作業可以拒絕",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "因工受傷須做工傷認定與呈報，僱主須 14 天內報勞工處，逾期不報自己報",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "別信「撐到工位猝死算工傷」：突發不適先打 999 叫救護車，切勿硬撐打卡",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 13,
+   "title": "僱主沒交工傷保險工傷賠償一樣有，由僱主全資賠付，還可申請援助基金",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "傷情穩定後由勞工處安排工傷判傷評估，永久喪失工作能力按月薪乘百分比折算",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "工亡的三筆錢要分清：法定死亡補償、殯殮費，以及普通法疏忽索償",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "在單位長期被欺負、辱罵、刁難，別硬扛：先記下來留證據，再按性質走投訴、報警或者平機會",
+   "chapter": "19",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "離職時索取離職證明書與稅務申報表，寫明任職期限、職位與薪俸結算",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "離職補償先分清稅務責任：法定遣散費全額免稅，大額約滿酬金可申請撥回平攤",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "轉工時及時整合強積金個人帳戶，善用半自由行與積金易，未滿 65 歲不可提早套現",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "沒簽書面合約亦享法定保障：符合連續性受僱即享年假病假，僱主須依法提供條件清單",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "不交或少交強積金可向積金局投訴，拖欠供款加徵 5% 附加費，屢犯可判監",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "離職時公司索要違約金先審視合法性：懲罰性條款普通法無效，私扣工資屬違法",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "僱主要調崗降薪若不同意須書面提出來，預設照做一個月會被視為接受變更",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 24,
+   "title": "經外判或中介派遣工作要分清僱主：中介負法定僱傭責任，工作場所疏忽兩家均可追究",
+   "chapter": "19",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 25,
+   "title": "勞動合同要拿回自己那一份；已經在空白或沒填全的合同上籤了字，當天就發書面消息要單位填好交你一份，把「籤的時候是空白」留下記錄",
+   "chapter": "19",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "讓嬰兒期的孩子仰著睡，睡硬的平面，同房不同牀，牀上不放任何軟東西",
+   "chapter": "20",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "出生後 24 小時內打上乙肝疫苗第一針",
+   "chapter": "20",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "按香港兒童免疫接種計劃與國家免疫規劃把該打的疫苗打齊，全程免費，錯過了只補沒打完的劑次",
+   "chapter": "20",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "前 6 個月只餵母乳，連水都不用喂，6 個月起加輔食並繼續母乳",
+   "chapter": "20",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "衝奶粉用 70 ℃ 以上的水，衝好放涼再喂，喝剩的倒掉",
+   "chapter": "20",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "不滿 1 歲不喂蜂蜜",
+   "chapter": "20",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "出生時的維生素 K 針一定要打",
+   "chapter": "20",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "不滿 3 個月的嬰兒體溫到 38 ℃ 就直接去醫院，不在家觀察",
+   "chapter": "20",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "無論多累多氣都不要搖晃嬰兒",
+   "chapter": "20",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "尿布不看牌子看三件事：合不合身、換得勤不勤、有沒有被抽檢通報過",
+   "chapter": "20",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "大件按「借、買二手、買新」的順序考慮，別一次性配齊",
+   "chapter": "20",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "孩子有嚴重濕疹或雞蛋過敏，別躲著花生，按醫生指導早點加上，但絕不能喂整粒",
+   "chapter": "20",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "盯住新生兒黃疸的幾個信號：出生 24 小時內就黃、叫不醒不吃奶，就當天去醫院；越來越黃、大便發白，就儘快去查",
+   "chapter": "20",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 14,
+   "title": "懷孕、餵奶時在吃素，就補維生素 B12 或吃強化食品；孩子的輔食要有動物性食物，非要全素先找醫生",
+   "chapter": "20",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "給嬰兒添置東西時別買帶輪子的學步車，想讓他坐著玩就換成沒輪子的遊戲站台或遊戲圍欄",
+   "chapter": "20",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "孩子出生後就每天喂 400 國際單位維生素 D，吃母乳的尤其別漏，足月的 6 個月內一般不用另補鈣",
+   "chapter": "20",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "給嬰兒洗澡先放冷水再兌熱水，用手腕內側或手肘試過再放孩子；能設出水溫度的熱水器調到 50 ℃ 以下",
+   "chapter": "20",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "出發前查一次保安局外遊警示，標了「黑色警示」的地方切勿前往",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "把入境處 1868 和駐外使領館電話存進手機，再抄一份放錢包，別等出事再找",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 3,
+   "title": "知道領事保護能做什麼、不能做什麼：能探視，不能撈人，費用還得自己付",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "買一份含境外醫療和醫療轉運的保險，別隻買航班延誤險",
+   "chapter": "21",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 5,
+   "title": "「境外高薪招聘」一律當詐騙看，被騙去電詐園區人身自由盡失兼觸犯法例",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "出發前啟動海外 ATM 提款並設限額；攜帶逾 12 萬港元現金進出境須向海關申報",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "護照、簽證、身份證都拍照存一份在雲端，丟了先報警再補旅行證",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 8,
+   "title": "境外自駕先去運輸署辦國際駕駛許可證，切勿輕信網上非官方「國際駕駛許可證」",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "找中介辦留學或移民切勿造假材料，聲稱「保簽包過」涉欺詐且招致終身拒簽",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "別替陌生人出具邀請函，也別讓人借你的名義辦出入境手續",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "出境前把行程、住處和同行人發給一位家人，約好多久聯繫一次",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 12,
+   "title": "出國帶藥先查目的地規定：含偽麻黃鹼、可待因的感冒藥和止咳藥，安眠藥、精神類藥和強效止痛藥，帶原包裝、處方或醫生證明，只帶自用量",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "返港入境切勿攜帶肉類、家禽、生熟蛋類與瀕危動植物，帶受管制物品須走紅通道申報",
+   "chapter": "21",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "進 KTV、酒吧、密室之前先看一眼安全出口在哪，被鎖被堵就換一家",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "點單前要價目表，娛樂場所必須明碼標價，不接受「先玩後算」",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "場子裡有人遞「東西」就立刻走，容留和提供都不是「幫朋友」",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "不吃陌生人給的糖和零食，不喝離開過視線的飲料，不接別人遞的煙彈",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "劇本殺、密室別去開在居民樓裡或者地下二層以下的",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 6,
+   "title": "心情差到抑鬱的程度，就去走或者跑，抗抑鬱的效應量（效果大小）跟強度成正比",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "焦慮到影響生活時，正念減壓課的效果不劣於常用的抗焦慮藥",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "當場想緩過來，用 5 分鐘「循環嘆息」：吸氣兩段，呼氣拉長",
+   "chapter": "22",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "把「定期和人見面」當成健康支出，別隻在心情差時才找人",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 10,
+   "title": "選住處時把周邊綠地算進去，但別指望「多去公園」就延壽",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 11,
+   "title": "喝了酒別泡溫泉、蒸桑拿，回家也別泡熱水澡",
+   "chapter": "22",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "滑雪、滑單板、輪滑、騎山地車時戴頭盔",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "上了 50 歲，給自己培養一個愛好、一直做下去，但別拿它代替抑鬱的治療",
+   "chapter": "22",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "未滿 15 歲不能去打工：非法僱用兒童最高罰款 50,000 元，肯招的都是黑工",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "把「讀書有沒有用」也放進死亡率賬裡：每多受一年教育，成人死亡風險降約 1.9%",
+   "chapter": "23",
+   "evidence": "A（爭議）",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 3,
+   "title": "判斷「學歷是不是貶值了」之前，先看全港的學歷結構：15 歲及以上人口約 35% 具專上學歷，年輕一代逾六成",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "「讀不起」先按政策算一遍：中小學免學費，大專有全額學費助學金與免入息審查貸款",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "成績未如理想不等於路斷了：VTC、學徒計劃與應用教育文憑可貫通升學與投考公務員",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "把「讀書還是打工」算成一道題：先去打工早掙的三年工資，對上接著讀書換來的、往後幾十年的年收入差",
+   "chapter": "23",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "先記住基準線：多受一年教育，全球平均的私人回報（落到自己收入上的那部分）約為每年 9%",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "花錢考證之前，先查這張證在不在資歷名冊（HKQR）或法定牌照機構名單裡",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "培訓優先走政府補貼渠道：持續進修基金上限 25,000 元，ERB 就業掛鈎課程免學費兼有津貼",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "挑技能時優先看「要不要動手、要不要現場判斷」，這類最難被自動化頂掉",
+   "chapter": "23",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "學之前先確認這個技能有沒有等級評價與註冊階梯，等級能不能換成錢",
+   "chapter": "23",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "別把「網上說工資高」當成缺人：查政府統計處工資中位數與勞工處、建造業人力短缺預測",
+   "chapter": "23",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "同樣的錢和時間，優先選能直接上崗的短週期項目",
+   "chapter": "23",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "學完先合上書自己考一遍，別回頭重讀",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "把同樣的時間攤到幾天，別一次學完",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "別把劃重點、反覆讀、寫摘要當成主要學法",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "幾種題型混著練，別一種連做二十道",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "別按「我是視覺型、他是聽覺型」挑學法",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "要背的內容按將來的用法出題考自己，別原樣背一遍就算完",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "考專業資格先弄清所屬法定學會與認可路徑：工程、會計、測量各有法定註冊或學會認證",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "會計專業資格靠 QP 考試與認可經驗：通過公會單元考加 3 年工作經驗成為 CPA",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 22,
+   "title": "別找中介代辦、別偽造工作經驗、別買假學歷：使用虛假文書屬嚴重罪行，最高判監 14 年",
+   "chapter": "23",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 23,
+   "title": "拿到專業資格不等於自動漲工資：公營看職位編制空缺，私企看牌照投標價值與跳槽機會",
+   "chapter": "23",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 24,
+   "title": "本科畢業要不要接著讀碩士：先算學費和少賺的兩三年工資，再看專業回報；在職者可選兼讀制免斷收入",
+   "chapter": "23",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 25,
+   "title": "碩士畢業要不要接著讀博士：目標崗位明確要博士才讀，讀之前把心理負擔也算進去",
+   "chapter": "23",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "常見病先看基層門診，經基層逐級轉診至專科，轉院康復病床費用連續計算",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 2,
+   "title": "公立醫療收費按服務層級劃分，基層門診收費遠低於急症與專科，善用普通科門診最省錢",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 3,
+   "title": "公立專科門診須憑轉介信分流預約，善用 HA Go 跨聯網預約，切勿幫襯非法中介代預約",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 4,
+   "title": "境外或大灣區就醫前先查清資助計劃與保險條款，非緊急跨境就醫先核實預先批核",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "每次看完病，把病歷、檢查報告和影像自己存一份",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "對診療有疑問就當場要求封存病歷，雙方在場、開清單、各執一份",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "急重的傷病直奔急診預檢分診台，別去掛號（登記處）窗口排隊",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 8,
+   "title": "沒帶錢、沒帶證件、說不清自己是誰，急診也必須先救",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 9,
+   "title": "傷殘鑑定要等治療終結或者臨牀治療效果穩定之後再做",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "治完之後若留下長期身體障礙，向勞工及福利局申請殘疾人士登記證（殘疾人證）",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "謝救過你的醫生，走感謝信、錦旗和滿意度評價，別走紅包：準則禁的是財物，不是謝意",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "種牙之前先問清包乾價含哪些項目，索取全包報價清單，切勿輕信超低價廣告",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "公立醫院自費昂貴藥物申請撒瑪利亞基金與關愛基金資助，或憑外配處方到非牟利社區藥房購買",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "公立專科或普通科穩定慢性病複診，善用 HA Go 遙距醫療與藥物送遞免排隊，初診不適用",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "住院前索取費用預算表與明細清單，非全包自費項目先問清再同意，帳單爭議向醫院投訴及衞生署反映",
+   "chapter": "24",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 1,
+   "title": "人在家裡或外面沒了，先分清自然死亡還是非自然死亡：意外、死因不明、獨居才發現的，立刻報警，遺體和現場不要動",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "死亡證明是後面所有事的鑰匙：醫院自然死亡由醫生簽發，24 小時內到生死登記處辦理",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "遺體接運、存放、火化只能走持牌殯儀館或殮殯商，醫院殮房不辦殯儀，火化須憑許可證預訂",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "對死因有異議，及早提出向死因裁判官呈報並要求驗屍，同時要求醫院封存病歷",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "給去世的人辦理死亡登記與註銷身分證：自然死亡須在 24 小時內向生死登記處申報",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "殯葬服務基礎項目清單收費依法制定：政府火化與公眾骨灰位有法定標準，私營服務須明碼實價",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "遇到強制搭售、標價外加價、把一項拆成幾項收費，記下來向消委會投訴或向海關舉報",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "殯葬代理、用品代購這類中介，必須委託持牌殮殯商，查明牌照再委託",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "分散在各處的錢要逐個去取：強積金累算權益、僱員補償工傷死亡賠償與各項身後津貼",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "死者的賬號和個人信息，按平台數碼遺產政策申請悼念或刪除，病歷可由家屬向醫管局索取",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "親人去世留下欠債，繼承人只用繼承到的遺產去還；不想擔就在分遺產前書面聲明放棄繼承",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "家裡人去世後辦繼承別預設先去公證：5 萬元以內小額存款直接去銀行取，物業與大額遺產去遺產承辦處",
+   "chapter": "25",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "平台不要自己收錢再轉給賣家，讓錢走持牌支付機構直接結算",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "香港開網站無須電訊牌照或備案，但有商業行為須辦商業登記，特定行業須領專門牌照",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "香港做網絡視聽或直播無須廣播牌照，但受淫褻不雅物品與版權條例嚴格監管",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "香港架設伺服器無須備案，但雲端代管須符合私隱條例保障資料安全",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "讓賣家進駐平台撮合交易，須核驗商業登記、留存交易記錄並配合稅務申報",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "用戶發布內容平台須設投訴下架機制，收到私隱公署通知或侵權投訴須即時處置",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "香港網站無須強制用戶實名登記，不得超額收集香港身份證號碼等個人資料",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "未成年人網絡打賞合約可被撤銷，平台須設家長同意及退款退費機制",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "接到侵權通知要及時處理：落實安全港機制，轉送異議通知無下文應恢復",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "將用戶個人資料轉移至境外，須訂立合約條款並向用戶清楚披露",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "選服務器先看停機能不能忍，再看有沒有人運維，最後才比價",
+   "chapter": "26",
+   "evidence": "C",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "網站或 App 用戶資料外洩須即時補救，通報私隱公署並通知受影響用戶",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "賣自動續費會員的，開通前和每次扣錢前都要顯著提醒用戶，取消入口要好找",
+   "chapter": "26",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "準備懷孕就開始每天補 0.4 毫克葉酸，一直吃到孕早期滿 3 個月",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "孕早期去母嬰健康院建檔登記，用足公營免費產檢與母子健康評估",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "第一次產檢就把艾滋病、梅毒、乙肝三項查掉，查出來艾滋病也有免費的阻斷",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "整個孕期一支煙一口酒都不要，家裡人也別在屋裡抽",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "有子癇前期高危因素的，孕 12 周後開始每天一片小劑量阿司匹林",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "孕 24 周及以後做一次妊娠期糖尿病篩查，別嫌喝糖水麻煩",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "背下這張「立刻去醫院」的清單，孕期和產後一年內都算數",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 8,
+   "title": "破水了就地平躺、墊高臀部、打 999，不要走動也不要洗澡",
+   "chapter": "27",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "想要無痛分娩就直接說，它不增加剖宮產的風險",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "沒有醫學指徵就別主動要求剖宮產，也別為了挑日子開刀",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 11,
+   "title": "懷孕前確認產假薪酬與生育保險保障，公立醫院低收費兜底全套分娩",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "憑醫院出生醫學證明及早申領《出生登記證明書》（出世紙），孩子名字提前核對清楚",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "新生兒足跟血篩查和聽力篩查都別拒絕",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "憑出世紙確認新生兒公營醫療保障資格，公立醫院兒科住院每天僅 120 元",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "孩子出生後 42 天內向生死登記處申報出生登記，網上或現場均可辦理",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "產後 42 天那次複查別跳過，母嬰健康院同時涵蓋產後抑鬱篩查",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "懷孕了不用把貓送走，貓砂換別人每天鏟，肉要做熟、碰土戴手套",
+   "chapter": "27",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "懷孕期間趕上流感季就打一針流感滅活疫苗，孕期哪個階段都能打，別用鼻噴的",
+   "chapter": "27",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "懷孕 28 周以後入睡時側著躺，左側右側都行，別仰面躺著睡",
+   "chapter": "27",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "生完孩子恢復同房就要避孕，餵奶不等於避孕；想要下一胎，至少隔 18 個月再懷",
+   "chapter": "27",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "懷孕期間不吃沒經過巴氏消毒的奶和軟奶酪、冷的熟食滷味和冷燻魚，冰箱裡拿出來的熟食和剩菜熱透再吃",
+   "chapter": "27",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "不要用極端節食、斷食或催吐來控制體重，要減就從運動那一側減",
+   "chapter": "28",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "打針、埋線、開刀之前查兩樣：機構有沒有私營醫療牌照，動手的人是不是註冊醫生",
+   "chapter": "28",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "面部填充避開鼻背、眉間、額頭這幾個部位，更別為省錢找非正規注射",
+   "chapter": "28",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "不要買承諾「快速瘦」的減肥藥、減肥咖啡、瘦身糖果和酵素梅（號稱泡過酵素的梅子）",
+   "chapter": "28",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "不要用合成代謝類固醇（「增肌針」「口服藥」）來長肌肉",
+   "chapter": "28",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 6,
+   "title": "要吃減肥藥、打司美格魯肽這類減重針，就去醫院拿處方、按醫生安排加量和複查，別在不用處方就發貨的網店買，也別去美容院打",
+   "chapter": "28",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "性激素類藥只在醫生開方並定期複查的前提下用，不要網購、不要自己加量",
+   "chapter": "28",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "如果「覺得自己醜」已經到反覆照鏡子、反覆想改的程度，先做一次體像評估再談手術",
+   "chapter": "28",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "矯正牙齒要找有正畸資質的醫生當面檢查、按時複診，別網購牙套自己在家戴",
+   "chapter": "28",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "買祛斑美白霜認準正規門市與成分標籤，別買網購來路不明或美容院自調的祛斑霜",
+   "chapter": "28",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "親人剛走的那幾天別一個人待著，有心臟病、高血壓、糖尿病的照常吃藥，胸口壓著疼就叫 999",
+   "chapter": "29",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "被告知重病診斷的那一週，別一個人去拿報告，治療以外的決定往後放",
+   "chapter": "29",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "失業之後先把作息、求職和生活節奏固定下來，公營醫療有兜底，別整天待在家裡",
+   "chapter": "29",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "親人死於自殺、意外或兇案的，別指望硬扛，主動去找專業幫助",
+   "chapter": "29",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 5,
+   "title": "喪偶後的頭半年，把三餐、睡覺、慢性病的藥和複查交給一個固定的人盯著",
+   "chapter": "29",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "沒有親人也沒有朋友的，把「盯著你的那個人」換成三樣東西：能進你家門的鄰居、社區的探訪名單、手機裡的緊急聯絡",
+   "chapter": "29",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 7,
+   "title": "家長去世後，如實告訴孩子、讓他參加告別",
+   "chapter": "29",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 8,
+   "title": "哀傷過了半年還在原地、日子過不下去，去精神科或臨牀心理科登記預約",
+   "chapter": "29",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "別一上來就花錢做哀傷諮詢，先看自己的哀傷是不是真的卡住了（第 8 條那幾條症狀）",
+   "chapter": "29",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "分居離婚之後理清看病與保險、別用酒頂著",
+   "chapter": "29",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "要人陪著說話打 18111，青少年打熱線，要看醫生掛精神科或臨床心理門診",
+   "chapter": "29",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 12,
+   "title": "變故後的頭三個月，凡是不可逆的大決定一律往後推",
+   "chapter": "29",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "別拿死當還債的辦法：兩年內的壽險不賠，工傷不認，債照樣先從遺產里扣",
+   "chapter": "29",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "自己經歷車禍、被打、災難之後，別指望出事後馬上做的一次性心理晤談；過了一個月噩夢、閃回、提心吊膽還很重的，去精神科做創傷聚焦的心理治療",
+   "chapter": "29",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "孩子說突然劇痛、而且越來越重，立刻去醫院，不要讓他忍到放學",
+   "chapter": "30",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "該做的治療別為了「等考完」往後拖，有些窗口跟著骨齡走，不跟著考試安排走",
+   "chapter": "30",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "孩子被欺凌，當天就報到學校並要求書面處理，涉及打人、搶錢、傳謠的直接報警",
+   "chapter": "30",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "讓孩子每天在戶外待夠 2 小時，這是目前不花錢、不用藥的辦法裡，唯一有隨機試驗支持的防近視辦法",
+   "chapter": "30",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "0 到 3 歲不給螢幕，3 到 6 歲儘量不給，中小學生非學習用途每天不超過 1 小時",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "把近視當成會留下的損傷：度數越深，將來視網膜脫離、黃斑病變、青光眼越多",
+   "chapter": "30",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "每年那次學生體檢（學生健康檢查）的報告單要自己看一遍，異常項當年帶去醫院查",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "12 到 18 歲的孩子做一次抑鬱篩查，別拿學校的心理測評當診斷",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "不買號稱能「治癒近視」「降低度數」的產品和服務",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "睡眠、作業、體育和排名都有明文規定，學校做不到可以提",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "孩子撐不住了可以休學，學籍學校必須給他留著，最長 1 年",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "查出視力不良，去醫院做散瞳驗光，之後按醫生給的間隔複查",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "恆磨牙長出來以後做窩溝封閉",
+   "chapter": "30",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "孩子愛打遊戲，先看睡覺、作業和出門活動有沒有被擠掉，別光盯著玩了多久",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "孩子說自己喜歡同性，別罵、別趕出家門、別送去「矯正」：家裡的態度和他會不會自殺有關",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "管孩子別動手打，也別吼罵、罵他笨：常捱打捱罵的孩子，行為和情緒問題都更多",
+   "chapter": "30",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "孩子難管、自己總忍不住打罵，去上一期教具體做法的家長課",
+   "chapter": "30",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "別把孩子送進封閉管理的「戒網癮學校」「特訓營」：法律禁止用傷害身心的辦法戒網癮，已經有孩子被關死",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "教孩子認識身體的隱私部位，被人碰了、被要求保密都要回家說；孩子說了先信、別罵，帶去報警和就醫",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "不到年齡別讓孩子騎車上路、切勿騎電動單車上路：撞了人父母賠，被撞也可能分擔過失",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "孩子運動時撞了頭、之後頭痛頭暈或者發懵，當天別再上場；吐了又吐、越來越困、頭痛越來越重，立刻去急診",
+   "chapter": "30",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "先把門檻對一遍：常見出路的年齡和學歷要求大多都是明文寫死的",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "年滿十八歲須於 30 日內換領成人身份證：法定成年責任與登記義務明文規定",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "投考公務員與紀律部隊先過品格審查：刑事案底、破產或虛假陳述直接終身封死公職門檻",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "讀大學與專上教育的兩筆公帑資助：學資處助學金全包學費，免入息審查貸款兜底",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "職訓局學徒訓練計劃與職學計劃：法定合約保障薪金，僱主保送讀書免學費",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "入職公務員的三筆賬：政府退休積金供款最高 25%、試用期滿轉常規、醫療與房屋配額",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "投考公務員的兩道硬門檻：綜合招聘考試取得二級，基本法及國安法考過 60 分",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "入職中小學教師的兩道法定關卡：註冊檢定教員、考過基本法及國安法測試",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "投考紀律部隊員佐級門檻不卡學位：文憑試五科二級可報，體能測驗一關刷大半",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "學歷不是一錘子買賣：副學位可銜接、都會大學免試入學，學歷只認資歷名冊查得到的，「免考包過」是詐騙",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "不進單位就是靈活就業：自僱人士必須 60 日內登記強積金，醫療無僱主福利須自理",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "送外賣、接單平台常標榜自僱：留意實質控制權測試，上線前查清團體意外險",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "醫管局護士學校全免學費兼鎖定職位：畢業即入公立醫院，代價是合約履約三年",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "赴海外工作先查職業介紹所牌照：法定佣金上限一成，境外求職切勿交押金",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "在港給境外公司遠程工作：薪俸稅須主動向稅局申報，留存合約發票防銀行凍結",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "青年創業起步先查政府資助：青年發展基金可獲 60 萬種子金，按證擔保借低息貸款",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "大學畢業生投考公務員新政：大三已可提早報考，有條件聘錄提前一年鎖定公職",
+   "chapter": "31",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "交學費之前先查學校是否獲當地官方認證及符合評審局評估標準",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "盯住美國 F-1 新規的官司：「最長四年、讀完 30 天內走」原定 2026 年 9 月 15 日生效，前一天被法院暫停，眼下仍是「讀完為止」",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "打工時數是美加英澳四國都寫死的紅線，超一小時就是違反簽證條件",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "身份的根是「全日制在讀」：休學、退學、轉學空檔期一律不能打工",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "美國：搬家後 10 天內必須報新地址",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "出發前和在讀期間，看一眼官方外遊警示與安全提示",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 7,
+   "title": "澳大利亞：OSHC 必須覆蓋全程且中間不能斷，落地拿不出保險可能被拒絕入境",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "英國：簽證費之外還有一筆按年收的醫療附加費，學生每年 776 英鎊，申請時一次付清",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "回港前預留學歷評估時間：評審局學歷評估一般需 15 個工作天",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "報名前核實院校官方認證名冊，提防「保證認證」話術與虛假大學",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "美國：畢業後做 OPT 的，把沒工作的天數記下來，累計不能超過 90 天，拿到 STEM 延期的合計不能超過 150 天",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "加拿大：申請學籤之前，先通過學校拿到省級證明信（PAL/TAL），公立大學讀碩士、博士的從 2026 年起不用",
+   "chapter": "32",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "脊髓損傷之後突然劇烈頭痛、出汗，先扶坐直、鬆開衣物，同時叫 999 救護車",
+   "chapter": "33",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "脊髓損傷致殘之後的頭十年是自殺的高風險期，別當成「想開點」就行的事",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 3,
+   "title": "精神障礙住院以自願為原則，非自願羈留須經醫生評估及法官或裁判官簽署命令",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "長期照護家裡殘疾人的那個人，自己的身體要有人盯著",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "高"
+  },
+  {
+   "id": 5,
+   "title": "長期坐輪椅的，坐墊換成減壓型，每天看一遍坐骨和尾骨",
+   "chapter": "33",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "別買「能治好癱瘓、失明、耳聾」的療法和器械",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "領取殘疾人士登記證後，向社署及地區支援中心把各類資助與津貼一次問全",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "幼兒有殘疾或自閉症，及早經評估申請學前康復服務與訓練津貼",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "家裡的斜道、扶手與浴室改裝，公屋租戶向房屋署申請免費改裝或申領資助",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "求職時主動說明持證，僱主可申領就業展才能培訓津貼",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "殘疾人士個人所得稅享法定免稅額，報稅時直接申索傷殘免稅額",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "帶導盲犬進公共場所和公共交通受法律保障，殘疾人士享二元乘車優惠",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "殘疾考生參加文憑試可申請特別考試安排，作答時間可獲延長",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "學校不得拒收殘疾孩子入學，主流學校推行融合教育且特殊學校有全方位支援",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 15,
+   "title": "雙下肢沒了也能考駕駛執照，經駕駛能力評估駕駛改裝車兼享免稅",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 16,
+   "title": "康復在有康復醫學科的正規機構做，強度聽治療師的，不是越猛越好（證據來自中風）",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 17,
+   "title": "聽力下降就去配助聽器，配它的理由是聽得見，不是防痴呆",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 18,
+   "title": "說成年人管不了自己的事，認定行為能力須向法院申請",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 19,
+   "title": "成年人失能由監護委員會委任監護人，清醒時可立持久授權書",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 20,
+   "title": "因殘疾被拒招可以告，先向平機會投訴調解再考慮法院訴訟",
+   "chapter": "33",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 21,
+   "title": "脊髓損傷後尿不出來的，排尿方式和醫生一起定，別長期插著尿管不管，終身定期查腎和膀胱",
+   "chapter": "33",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "高"
+  },
+  {
+   "id": 1,
+   "title": "同時吃兩種感冒藥或止痛藥之前，先看成分表，對乙酰氨基酚只能佔一種，吃多了沒不舒服也當天去醫院",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "孩子發燒不用阿司匹林、尼美舒利和安乃近，含安乃近的感冒藥也不給未成年人吃，液體退燒藥用藥盒裡配的量具量",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "60 歲以上、胃出過血、在吃抗凝藥或激素的人，吃布洛芬這類止痛藥之前先問醫生",
+   "chapter": "34",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "2 歲以下的孩子感冒，別自己喂複方感冒藥和止咳藥",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "懷孕 20 周以後，別自己吃布洛芬這類止痛藥",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "反酸燒心自己買奧美拉唑，最多吃 7 天；吞嚥困難、嘔血、黑便就直接去醫院",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "普通感冒別找醫生要抗生素",
+   "chapter": "34",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "拉肚子先喝口服補液鹽補水，5 歲以下的孩子不給止瀉藥",
+   "chapter": "34",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "止痛藥一個月別吃超過 15 天，複方止痛藥別超過 10 天，不然頭痛可能就是藥吃出來的",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 10,
+   "title": "過期藥和用不上的剩藥定期清出來，妥善包好丟棄，別留在家裡",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 11,
+   "title": "用頭孢、甲硝唑這類抗菌藥期間和停藥後 7 天內不喝酒，藿香正氣水、止咳糖漿這類含酒精的藥也不碰",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 12,
+   "title": "吃了含氯苯那敏（撲爾敏）、苯海拉明的感冒藥或抗過敏藥，吃藥期間別開車，也別登高幹活、別操作機器",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 13,
+   "title": "長期吃降脂藥、降壓藥這類藥的，先看說明書裡有沒有寫葡萄柚（西柚），寫了就別吃西柚和柚子，也別喝西柚汁",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 14,
+   "title": "有慢性腎病或腎功能不好的人，別自己買布洛芬這類止痛藥長期吃，先問醫生，也別吃楊桃和楊桃汁",
+   "chapter": "34",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 1,
+   "title": "暴雨天開車、騎車、走路都別進積水的下穿隧道、立交橋下和涵洞，看不清水深就繞路；車在水裡熄火了，馬上下車往高處走，別在車裡等",
+   "chapter": "35",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 2,
+   "title": "暴雨預警升到橙色、紅色時，別去地下車庫挪車，別進地下商場和地下通道；人在地下室、地鐵裡發現水往下灌，立刻往地面走",
+   "chapter": "35",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 3,
+   "title": "在山區河谷裡遇上暴雨或收到山洪預警，馬上離開河道、河灘往兩側高處走，不順着河谷往下游跑，不在河灘紮營，撤出來了別回去",
+   "chapter": "35",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 4,
+   "title": "熱浪天每天上午、下午各聯繫一次家裡的老人和有慢病的人，讓他們待在開着空調的屋裡，沒空調就去商場、圖書館避暑，天很熱時別隻靠電扇",
+   "chapter": "35",
+   "evidence": "A",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 5,
+   "title": "停電時別在屋裡、車庫裡用發電機、炭火和燃氣灶取暖，也別在車庫裡開着車取暖；發電機放到室外、離門窗遠一點",
+   "chapter": "35",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 6,
+   "title": "坐飛機時聽完安全演示、數清自己離前後最近的出口隔幾排，坐着就係好安全帶，緊急撤離時一件行李都別拿",
+   "chapter": "35",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 7,
+   "title": "在海邊感到地震搖得厲害或搖得久、看到海水突然退去、聽到海上傳來轟鳴，不等警報，馬上往高處或內陸跑",
+   "chapter": "35",
+   "evidence": "B",
+   "decision": "混合",
+   "risk": "一般"
+  },
+  {
+   "id": 8,
+   "title": "收到核爆或核電站事故的警報，就近進結實樓房的地下室或樓中間，關好門窗待一天以上、聽官方廣播，別開車往外跑，也別出門接孩子",
+   "chapter": "35",
+   "evidence": "B",
+   "decision": "已本地化",
+   "risk": "一般"
+  },
+  {
+   "id": 9,
+   "title": "地震時被埋在廢墟里，護住口鼻、保存體力，拿硬東西敲管道和牆、吹哨子發信號，別一直哭喊；逃出來以後別回受損的房子拿東西",
+   "chapter": "35",
+   "evidence": "C",
+   "decision": "已本地化",
+   "risk": "一般"
+  }
+ ]
+}

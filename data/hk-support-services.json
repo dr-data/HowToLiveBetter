@@ -1,0 +1,90 @@
+{
+  "generated": "2026-12-14",
+  "description": "Hong Kong support services directory for help pages",
+  "services": [
+    {
+      "id": "emergency-999",
+      "name": "Emergency services",
+      "phone": "999",
+      "category": "emergency",
+      "note": "Police, ambulance, fire"
+    },
+    {
+      "id": "mental-health-18111",
+      "name": "24/7 mental health support hotline",
+      "phone": "18111",
+      "category": "mental-health",
+      "note": "Provides emotional support and crisis intervention"
+    },
+    {
+      "id": "mental-health-direct-2466",
+      "name": "Hospital Authority Mental Health Direct",
+      "phone": "2466 7350",
+      "category": "mental-health",
+      "note": "24-hour psychiatric health consultation for crisis management (Hospital Authority)"
+    },
+    {
+      "id": "family-dispute-2382",
+      "name": "Family dispute resolution",
+      "phone": "2382 0000",
+      "category": "social",
+      "note": "Mediation and counselling services"
+    },
+    {
+      "id": "child-protection-2389",
+      "name": "Child protection hotline",
+      "phone": "2389 2222",
+      "category": "child-protection",
+      "note": "24-hour hotline for child protection concerns"
+    },
+    {
+      "id": "elder-abuse-2896",
+      "name": "Elder abuse hotline",
+      "phone": "2896 0000",
+      "category": "elder",
+      "note": "24-hour hotline for elder abuse reports"
+    },
+    {
+      "id": "drug-addiction-18288",
+      "name": "Drug addiction hotline",
+      "phone": "18288",
+      "category": "substance",
+      "note": "24-hour hotline for drug addiction support"
+    },
+    {
+      "id": "gambling-2343",
+      "name": "Gambling support hotline",
+      "phone": "2343 2255",
+      "category": "gambling",
+      "note": "24-hour hotline for gambling support"
+    },
+    {
+      "id": "carer-support-182",
+      "name": "Designated Hotline for Carer Support",
+      "phone": "182 183",
+      "category": "social",
+      "note": "24-hour carer support hotline (Social Welfare Department); NOT a labour dispute hotline"
+    },
+    {
+      "id": "cease-crisis-18281",
+      "name": "CEASE Crisis Centre (芷若園)",
+      "phone": "18281",
+      "category": "social",
+      "note": "24-hour hotline for victims of sexual violence and family/domestic violence crisis (Tung Wah Group of Hospitals); NOT a financial complaint hotline"
+    },
+    {
+      "id": "flood-report-2300",
+      "name": "Drainage Services Department flood report",
+      "phone": "2300 1110",
+      "category": "disaster",
+      "note": "24-hour hotline for reporting street flooding"
+    },
+    {
+      "id": "tb-chest-clinic",
+      "name": "Department of Health chest clinics",
+      "phone": "not-public",
+      "category": "health",
+      "note": "18 chest clinics provide TB examination and treatment; contact via CHP or hospital"
+    }
+  ]
+}

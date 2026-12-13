@@ -1,0 +1,97 @@
+{
+  "generated": "2026-12-14",
+  "description": "Hong Kong official sources registry for localised items",
+  "sources": [
+    {
+      "id": "dh-tb",
+      "name": "Department of Health - Tuberculosis & Chest Service",
+      "url": "https://www.dh.gov.hk/english/press/2016/160319.html",
+      "category": "health",
+      "note": "18 chest clinics provide TB examination and treatment free of charge; CHP TB Laboratory is WHO Supranational TB Reference Laboratory"
+    },
+    {
+      "id": "chp-tb",
+      "name": "Centre for Health Protection - Tuberculosis",
+      "url": "https://www.chp.gov.hk/en/healthtopics/content/24/44.html",
+      "category": "health",
+      "note": "People with tuberculosis should seek medical treatment as soon as possible; prescribed multiple drug therapy for at least six months"
+    },
+    {
+      "id": "cfs-food-safety",
+      "name": "Centre for Food Safety - Handling Leftovers",
+      "url": "https://www.cfs.gov.hk/english/consumer_zone/safefood_all/five_keys_apply_leftovers.html",
+      "category": "food-safety",
+      "note": "Leftovers should be cooled promptly and stored in refrigerator within 2 hours; refrigerated leftovers should be reheated thoroughly and not reheated more than once; dispose of leftovers kept in refrigerator for more than 3 days"
+    },
+    {
+      "id": "cfs-haccp",
+      "name": "Centre for Food Safety - HACCP Programme - Food Safety at Home",
+      "url": "https://www.cfs.gov.hk/english/programme/programme_haccp/popup_box6.html",
+      "category": "food-safety",
+      "note": "Reheat leftovers to at least 75°C before consumption; bring soups, sauces and gravies to boil"
+    },
+    {
+      "id": "hkma-miselling",
+      "name": "Hong Kong Monetary Authority - complaints of alleged mis-selling",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2008/09/20080926-5",
+      "category": "financial",
+      "note": "HKMA investigates complaints of mis-selling against banks; may take appropriate action against individual bank/employees authorised to sell investment products"
+    },
+    {
+      "id": "sfc-unlicensed",
+      "name": "Securities and Futures Commission - unlicensed dealing",
+      "url": "https://www.sfc.hk/sfc/doc/EN/speeches/public/enforcement/06/may06_eng.pdf",
+      "category": "financial",
+      "note": "SFC and HKMA jointly disciplined for unlicensed dealing; banks required to comply with Code of Conduct for Persons Licensed by or Registered with the SFC"
+    },
+    {
+      "id": "labour-tribunal",
+      "name": "Labour Tribunal - Hong Kong Judiciary",
+      "url": "https://www.judiciary.hk/en/court_services_facilities/labour.html",
+      "category": "legal",
+      "note": "Quick, informal and inexpensive way of settling monetary disputes between employees and employers; no legal representation allowed"
+    },
+    {
+      "id": "employment-ordinance",
+      "name": "Employment Ordinance (Cap. 57) - Labour Department",
+      "url": "https://www.labour.gov.hk/eng/public/wcp/ConciseGuide/EO_guide_full.pdf",
+      "category": "legal",
+      "note": "If contract of employment is in writing, employer shall give one copy of the written contract to the employee for retention and reference"
+    },
+    {
+      "id": "hko-rainstorm",
+      "name": "Hong Kong Observatory - Rainstorm Warning System",
+      "url": "https://www.hko.gov.hk/en/wservice/warning/rainstor.htm",
+      "category": "disaster",
+      "note": "RED and BLACK signals warn of heavy rain likely to bring serious road flooding; trigger response actions by Government departments"
+    },
+    {
+      "id": "hko-flood",
+      "name": "Hong Kong Observatory - On Rainstorm Warning and Localised Heavy Rain",
+      "url": "https://www.hko.gov.hk/en/Observatorys-Blog/110589/On-Rainstorm-Warning-and-Localised-Heavy-Rain",
+      "category": "disaster",
+      "note": "Localised Heavy Rain Advisory lists affected areas and rainfall amounts to alert public to possible flooding"
+    },
+    {
+      "id": "fsd-earthquake",
+      "name": "Fire Services Department - Urban Search and Rescue",
+      "url": "https://www.info.gov.hk/gia/general/201101/25/P201101250208.htm",
+      "category": "disaster",
+      "note": "USAR Team members assisted in rescuing those trapped at scene; search dogs and trained handlers enhance possibility of extricating survivors"
+    },
+    {
+      "id": "who-iodine",
+      "name": "World Health Organization - potassium iodide for thyroid protection",
+      "url": "https://www.who.int/zh/news-room/questions-and-answers/item/use-of-potassium-iodide-for-thyroid-protection-during-nuclear-or-radiological-emergencies",
+      "category": "health",
+      "note": "Iodized salt concentration insufficient to block thyroid absorption of radioactive iod; potassium iodide only when public health authority gives clear instruction"
+    },
+    {
+      "id": "who-heat",
+      "name": "World Health Organization - climate change, heat and health",
+      "url": "https://www.who.int/zh/news-room/fact-sheets/detail/climate-change-heat-and-health",
+      "category": "health",
+      "note": "Only use fan when temperature below 40°C; above 40°C fan makes body hotter; spend 2-3 hours in cool place during day"
+    }
+  ]
+}
