@@ -16,7 +16,7 @@
    "title": "騎電單車（電單車）、電動單車戴頭盔並扣好",
    "chapter": "01",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -472,7 +472,7 @@
    "title": "把家裡的食鹽換成低鈉鹽（鉀鹽）",
    "chapter": "02",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -512,7 +512,7 @@
    "title": "常打網球、羽毛球、乒乓球這類球拍類運動",
    "chapter": "02",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -576,7 +576,7 @@
    "title": "每天吃一小把堅果",
    "chapter": "02",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -616,7 +616,7 @@
    "title": "每天吃夠 5 份（約 400 g）水果蔬菜",
    "chapter": "02",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -672,7 +672,7 @@
    "title": "每天喝一兩份奶或乳酪",
    "chapter": "02",
    "evidence": "B",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -1552,7 +1552,7 @@
    "title": "不要為了長壽或防心血管病吃複合維生素",
    "chapter": "06",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -1560,7 +1560,7 @@
    "title": "不要為了預防心血管病吃普通魚油",
    "chapter": "06",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -1576,7 +1576,7 @@
    "title": "不要為了防癌吃抗氧化補劑（β 胡蘿蔔素、維生素 E、維生素 A）",
    "chapter": "06",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -1584,7 +1584,7 @@
    "title": "不要指望氨糖（葡萄糖胺）/軟骨素治膝關節炎",
    "chapter": "06",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -1592,7 +1592,7 @@
    "title": "不要靠維生素 C 預防感冒",
    "chapter": "06",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -1600,7 +1600,7 @@
    "title": "不要給沒有症狀的自己做「全身 PET-CT」或「腫瘤標誌物套餐」",
    "chapter": "06",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -1608,7 +1608,7 @@
    "title": "不要指望手環/手錶的運動量化幫你減重",
    "chapter": "06",
    "evidence": "B",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -1632,7 +1632,7 @@
    "title": "不要在沒有腸道問題時長期吃益生菌",
    "chapter": "06",
    "evidence": "B",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -1648,7 +1648,7 @@
    "title": "不要買排毒、清腸、酵素、鹼性水這類產品",
    "chapter": "06",
    "evidence": "C",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -3589,10 +3589,10 @@
   },
   {
    "id": 49,
-   "title": "大便變成黑色、粘馬桶的柏油樣，當天去急診；頭暈、出冷汗或吐血就打 120",
+   "title": "大便變成黑色、粘馬桶的柏油樣，當天去急診；頭暈、出冷汗或吐血就打 999",
    "chapter": "13",
    "evidence": "B",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -4312,7 +4312,7 @@
    "title": "讓嬰兒期的孩子仰著睡，睡硬的平面，同房不同牀，牀上不放任何軟東西",
    "chapter": "20",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -4360,7 +4360,7 @@
    "title": "出生時的維生素 K 針一定要打",
    "chapter": "20",
    "evidence": "B",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -4368,7 +4368,7 @@
    "title": "不滿 3 個月的嬰兒體溫到 38 ℃ 就直接去醫院，不在家觀察",
    "chapter": "20",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -4392,7 +4392,7 @@
    "title": "大件按「借、買二手、買新」的順序考慮，別一次性配齊",
    "chapter": "20",
    "evidence": "C",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -4880,7 +4880,7 @@
    "title": "境外或大灣區就醫前先查清資助計劃與保險條款，非緊急跨境就醫先核實預先批核",
    "chapter": "24",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
@@ -4928,7 +4928,7 @@
    "title": "治完之後若留下長期身體障礙，向勞工及福利局申請殘疾人士登記證（殘疾人證）",
    "chapter": "24",
    "evidence": "A",
-   "decision": "混合",
+   "decision": "已本地化",
    "risk": "一般"
   },
   {
