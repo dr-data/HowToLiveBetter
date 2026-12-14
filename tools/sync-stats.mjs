@@ -1,6 +1,6 @@
 // 統計對齊：改完條目跑一次。按順序做四件事：
 // ① 重算全書的統計數字，回寫 README.md、index.html、tools/og.html；
-// ② 調 check-refs.mjs 重算 docs/引用对照.md，调 updates.mjs 重算 updates.json；
+// ② 調 check-refs.mjs 重算 docs/引用對照.md，调 updates.mjs 重算 updates.json；
 // ③ 調 check-plain.mjs 查說人話，不合格只提示不中斷；
 // ④ 用無頭 Chrome 把 tools/og.html 重新截成 og.png。
 //
@@ -140,7 +140,7 @@ for (const [file, text] of texts) if (text !== read(file)) writeFileSync(join(RO
 const runTool = name => spawnSync(process.execPath, [join(ROOT, 'tools', name)], { stdio: 'inherit' }).status;
 console.log('');
 if (runTool('check-refs.mjs') !== 0) throw new Error('check-refs.mjs 失敗');
-console.log('提交前掃一眼 docs/引用对照.md 的 diff：條號沒動而「指向的條目」變了，就是被順延撞歪的引用。');
+console.log('提交前掃一眼 docs/引用對照.md 的 diff：條號沒動而「指向的條目」變了，就是被順延撞歪的引用。');
 
 // 最近更新：檢索頁的「新增」「改過」標記，工作區裡沒提交的改動算今天
 console.log('');

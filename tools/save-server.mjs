@@ -379,7 +379,7 @@ const server = http.createServer((req, res) => {
             cwd: ROOT,
             encoding: 'utf8'
           });
-          for (const extra of ['README.md', 'index.html', 'tools/og.html', 'docs/引用对照.md', 'updates.json']) {
+          for (const extra of ['README.md', 'index.html', 'tools/og.html', 'docs/引用對照.md', 'updates.json']) {
             if (existsSync(join(ROOT, extra))) stageFiles.push(extra);
           }
         }

@@ -1,5 +1,5 @@
 // 交叉引用對照表：把正文裡每一處「第 X 條」引用解析成它實際指向的條目標題，
-// 寫進 docs/引用对照.md。那份文件入库，所以插入或删除条目导致引用指向变化时，
+// 寫進 docs/引用對照.md。那份文件入库，所以插入或删除条目导致引用指向变化时，
 // git diff 會直接把變化擺出來——條號沒動而標題變了，就是錯位。
 //
 //   node tools/check-refs.mjs            # 重新生成對照表（sync-stats.mjs 會自動調用）
@@ -30,9 +30,9 @@ const files = readdirSync(resolve(ROOT, 'book')).filter(f => /^\d\d-.*\.md$/.tes
 // docs/ 下的長文也掃。它們和節首引言一樣，長期不在掃描範圍內：條號被順延撞歪時
 // --check 照常顯示通過，對照表的 diff 裡也看不到這些引用。2026-09-21 清點時
 // 三篇長文裡有 23 處「第 X 節第 Y 條」，一處都沒被查過。
-// 只取 docs/ 根下的 .md。子目錄 docs/核实记录/ 不掃：那些文件記的是當時的核實過程，
+// 只取 docs/ 根下的 .md。子目錄 docs/核實記錄/ 不掃：那些文件記的是當時的核實過程，
 // 裡面的條號是歷史狀態，不該跟著正文走。對照表自己也排除掉。
-const docs = readdirSync(resolve(ROOT, 'docs')).filter(f => f.endsWith('.md') && f !== '引用对照.md' && f !== '引用對照.md').sort();
+const docs = readdirSync(resolve(ROOT, 'docs')).filter(f => f.endsWith('.md') && f !== '引用對照.md' && f !== '引用對照.md').sort();
 
 // 先把每節的條目標題讀出來：sections[節號] = { file, titles: { 條號: 標題 } }
 const sections = new Map();
@@ -317,5 +317,5 @@ if (CHECK_ONLY) {
   process.exit(bad ? 1 : 0);
 }
 
-writeFileSync(resolve(ROOT, 'docs/引用对照.md'), body, 'utf8');
-console.log(`已寫入 docs/引用对照.md，共 ${total} 處引用`);
+writeFileSync(resolve(ROOT, 'docs/引用對照.md'), body, 'utf8');
+console.log(`已寫入 docs/引用對照.md，共 ${total} 處引用`);
