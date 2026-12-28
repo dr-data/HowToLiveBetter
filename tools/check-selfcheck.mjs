@@ -38,7 +38,7 @@ const run = code => vm.runInContext(code, context);
 
 assert.equal(run('profileDone()'), false, '舊版30—44歲不能當成實際30歲');
 assert.equal(run("ans['2:低鈉鹽']"), 'n', '更換年齡字段應保留其他答案');
-assert.equal(run("ans[qid(GROUPS.flatMap(g => g.qs).find(q => q.key === '乙肝兩對半'))]"), undefined,
+assert.equal(run("ans[qid(GROUPS.flatMap(g => g.qs).find(q => q.key === '驗乙型肝炎抗原同抗體'))]"), undefined,
   '語義改變後的乙肝題不能沿用舊的已做到答案');
 for (const age of ['', 'abc', '-1', '121', '39.5']) {
   run(`ans['p:ageYears'] = ${JSON.stringify(age)}`);

@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-HK">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>生活自查 · 高性價比人生指南</title>
-<meta name="description" content="回答一組是否題，看看書裡哪些事你還沒做到：哪一塊漏得最多、先做哪幾件、哪些一次辦完就行。每條單獨給出證據和出處，不彙總成「少活幾年」。">
+<title>生活自查 · 高性價比人生指南（香港版）</title>
+<meta name="description" content="答一組係唔係題，睇吓書入面有邊啲事你未做到：邊一範漏得最多、先做邊幾件、邊啲做一次搞掂。每條獨立畀出證據同出處，唔會夾硬加埋做「少活幾年」。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233451b2'/%3E%3Cpath d='M17 33l10 11 20-24' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script>(function(){try{var s=localStorage.getItem('theme');var d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;if(d)document.documentElement.classList.add('dark')}catch(e){}})();</script>
 <style>
@@ -18,7 +18,7 @@
   --yellow-1:#915930; --yellow-soft:rgba(234,179,8,.14);
   --red-1:#b8272c; --red-soft:rgba(244,63,94,.14);
   --gray-1:#565a5f; --gray-soft:rgba(142,150,170,.14);
-  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"PingFang HK","Noto Sans HK","PingFang TC","Microsoft JhengHei",sans-serif;
   color-scheme:light;
 }
 html.dark{
@@ -130,19 +130,19 @@ html.dark .btn{color:#1b1b1f}
 <header class="nav">
   <a class="title" href="./">高性價比人生指南</a>
   <span class="sp"></span>
-  <a class="back" href="./">回檢索頁</a>
+  <a class="back" href="./">返檢索頁</a>
 </header>
 <main class="wrap">
-  <div id="status">正在讀取正文 …</div>
+  <div id="status">讀取緊正文 …</div>
 
   <section id="ask" hidden>
     <h1>生活自查</h1>
-    <p class="lead">回答下面的問題，看看書裡哪些事你還沒做到。結果會告訴你哪一塊漏得最多、先做哪幾件、哪些一次辦完就行。每條單獨給出證據和出處，不彙總成一個分數。</p>
+    <p class="lead">答晒下面啲問題，睇吓書入面有邊啲事你未做到。結果會話你知邊一範漏得最多、先做邊幾件、邊啲做一次就搞掂。每條獨立畀出證據同出處，唔會夾硬計一個總分。</p>
     <div id="qs"><div id="profile-qs"></div><div id="topic-qs"></div></div>
     <div class="bar">
       <span class="prog" id="prog"></span>
       <button class="btn ghost" id="reset" type="button">清空</button>
-      <button class="btn" id="go" type="button">看結果</button>
+      <button class="btn" id="go" type="button">睇結果</button>
     </div>
   </section>
 
@@ -150,14 +150,15 @@ html.dark .btn{color:#1b1b1f}
     <h1>自查結果</h1>
     <p class="verdict" id="verdict"></p>
     <div class="sum" id="sum"></div>
-    <h2>哪一塊漏得最多<small>按做到的比例從低到高排</small></h2>
+    <h2>邊一範漏得最多<small>按做到嘅比例由低到高排</small></h2>
     <div id="bars"></div>
     <div id="todo"></div>
-    <div class="note"><b>為什麼不算「少活幾年」：</b>每條的數字來自不同研究、不同人群，而且抽煙、不運動、睡得差這些習慣常常一起出現。把各條的風險乘到一起會重複計算，算出來的年數會偏大，偏多少也說不清。所以每條只給它自己那份證據。</div>
-    <h2 id="done-h">已經做到的</h2>
+    <div class="note"><b>點解唔計「少活幾年」：</b>每條嘅數字嚟自唔同研究、唔同人群，而且食煙、唔郁、瞓得差呢啲習慣成日一齊出現。將各條風險乘埋一齊會重複計算，計出嚟嘅年數會偏大，偏幾多都講唔清。所以每條只畀佢自己嗰份證據。</div>
+    <div class="note"><b>免責聲明（財務・法律・健康）：</b>呢份自查結果只供一般參考，唔替代醫生、律師或者持牌財務顧問嘅專業意見。涉及具體情況請聯絡香港官方機構或合資格專業人士：急症 <b>999</b>｜精神健康支援 <b>18111</b>｜法援署 <b>2537 7677</b>（<code>ladinfo@lad.gov.hk</code>）｜金管局 <b>2878 1378</b>｜證監會 <b>2231 1222</b>｜醫管局 <b>2300 6555</b>（<code>enquiry@ha.org.hk</code>）。完整電郵同網站見 <a href="disclaimer/README.md">免責聲明</a> 同 <a href="help/README.md">求助目錄</a>。</div>
+    <h2 id="done-h">已經做到嘅</h2>
     <ul class="done-list" id="done"></ul>
     <div class="bar">
-      <span class="prog">答案只存在你這台設備的瀏覽器裡。</span>
+      <span class="prog">答案只會儲喺你呢部機嘅瀏覽器入面。</span>
       <button class="btn ghost" id="back" type="button">改答案</button>
     </div>
   </section>
@@ -168,112 +169,112 @@ html.dark .btn{color:#1b1b1f}
    找不到就在控制台報錯並跳過這題。
    when(p) 按基本情況決定這題問不問；also 是沒做到時順帶列出的相關條目。 */
 const PROFILE = [
-  {id:'ageYears', text:'你的週歲年齡', type:'number'},
-  {id:'sex', text:'你的性別', opts:[['m','男'],['f','女']]},
-  {id:'kid', text:'家裡有 4 歲以下的孩子嗎', opts:[['y','有'],['n','沒有']]},
+  {id:'ageYears', text:'你嘅足歲年齡', type:'number'},
+  {id:'sex', text:'你嘅性別', opts:[['m','男'],['f','女']]},
+  {id:'kid', text:'屋企有冇 4 歲以下嘅細路', opts:[['y','有'],['n','冇']]},
 ];
 const validAge = age => age !== undefined && age !== null && String(age).trim() !== ''
   && Number.isInteger(Number(age)) && Number(age) >= 0 && Number(age) <= 120;
 const ageAtLeast = (p, a) => validAge(p.ageYears) && Number(p.ageYears) >= a;
 const GROUPS = [
-  {name:'煙、酒和檳榔', mod:'身體', qs:[
-    {sec:2, key:'戒煙，越早越好', text:'不抽煙，或者已經戒了', also:[{sec:2, key:'先去拿藥'},{sec:2, key:'戒煙門診'}]},
-    {sec:2, key:'少喝或不喝酒', text:'不喝酒，或者很少喝'},
-    {sec:2, key:'不嚼檳榔', text:'不嚼檳榔'},
+  {name:'煙、酒同檳榔', mod:'身體', qs:[
+    {sec:2, key:'戒煙，越早越好', text:'唔食煙，或者已經戒咗', also:[{sec:2, key:'先去拿藥'},{sec:2, key:'戒煙門診'}]},
+    {sec:2, key:'少飲酒或者唔飲酒', text:'唔飲酒，或者好少飲'},
+    {sec:2, key:'不嚼檳榔', text:'唔咬檳榔'},
   ]},
-  {name:'吃喝', mod:'身體', qs:[
-    {sec:2, key:'含糖飲料', text:'基本不喝奶茶、可樂、果汁這類含糖飲料'},
-    {sec:2, key:'加工肉', text:'很少吃火腿、香腸、培根、午餐肉'},
-    {sec:2, key:'全穀物', text:'主食裡有一部分是糙米、燕麥、全麥這類全穀物'},
-    {sec:2, key:'5 份', text:'每天吃夠一斤左右的水果和蔬菜'},
-    {sec:2, key:'堅果', text:'每天吃一小把堅果'},
-    {sec:2, key:'低鈉鹽', text:'家裡做飯用低鈉鹽', hint:'有腎功能不全或正在吃保鉀類藥物的，換鹽前先問醫生；不適用可以跳過'},
-    {sec:2, key:'滾燙', text:'熱茶熱湯放一放再喝，不喝滾燙的'},
-    {sec:2, key:'抽油煙機', text:'炒菜時從開火到做完一直開著抽油煙機', hint:'不做飯可以跳過'},
+  {name:'飲食', mod:'身體', qs:[
+    {sec:2, key:'含糖飲品', text:'基本唔飲奶茶、可樂、果汁呢類含糖飲品'},
+    {sec:2, key:'加工肉', text:'好少食火腿、腸仔、煙肉、午餐肉'},
+    {sec:2, key:'全穀物', text:'主食有一部分係糙米、燕麥、全麥呢類全穀物'},
+    {sec:2, key:'5 份', text:'每日食夠約 5 份（約一斤）生果同蔬菜'},
+    {sec:2, key:'堅果', text:'每日食一小把果仁'},
+    {sec:2, key:'低鈉鹽', text:'屋企煮飯用低鈉鹽', hint:'有腎功能不全或者食緊保鉀藥嘅，轉鹽前先問醫生；唔適用可以跳過'},
+    {sec:2, key:'滾燙', text:'熱茶熱湯攤凍少少先飲，唔飲滾辣辣嘅'},
+    {sec:2, key:'抽油煙機', text:'炒菜由開火到煮完一直開住抽油煙機', hint:'唔煮飯可以跳過'},
   ]},
-  {name:'動、睡和曬太陽', mod:'身體', qs:[
-    {sec:2, key:'7000', text:'每天走到 7000 步左右，或者每週快走累計 150 分鐘以上'},
-    {sec:2, key:'力量訓練', text:'每週做點力量訓練（俯臥撐、深蹲、器械都算）'},
-    {sec:2, key:'別連著坐太久', text:'不會連著坐好幾個小時不起身'},
-    {sec:2, key:'每晚睡 7', text:'每晚睡 7 小時左右，作息基本固定'},
-    {sec:2, key:'曬曬太陽', text:'白天會出門見見太陽，不是整天待在屋裡'},
-    {sec:2, key:'BMI', text:'體重在正常範圍（BMI 20–25）', hint:'BMI = 體重(公斤) ÷ 身高(米)²'},
-    {sec:2, key:'認真刷牙', text:'每天認真刷牙、清一次牙縫，缺了牙會去補'},
-    {sec:1, key:'平衡和腿部力量', text:'練過平衡和腿部力量，浴室樓梯裝了扶手防滑', when:p => ageAtLeast(p,60)},
+  {name:'運動、瞓覺同曬太陽', mod:'身體', qs:[
+    {sec:2, key:'7000', text:'每日行到 7000 步左右，或者每星期急步行累計 150 分鐘以上'},
+    {sec:2, key:'力量訓練', text:'每星期做少少負重或力量訓練（掌上壓、深蹲、器械都算）'},
+    {sec:2, key:'唔好連續坐太耐', text:'唔會連續坐幾個鐘唔起身郁吓'},
+    {sec:2, key:'每晚睡 7', text:'每晚瞓 7 個鐘左右，作息基本固定'},
+    {sec:2, key:'曬曬太陽', text:'日頭會出街曬吓太陽，唔係成日匿喺室內'},
+    {sec:2, key:'BMI', text:'體重喺正常範圍（BMI 20–25）', hint:'BMI = 體重(公斤) ÷ 身高(米)²'},
+    {sec:2, key:'認真刷牙', text:'每日認真刷牙、清一次牙縫，甩咗牙會去補'},
+    {sec:1, key:'平衡和腿部力量', text:'有練平衡同腳力，浴室同樓梯裝咗扶手防滑', when:p => ageAtLeast(p,60)},
   ]},
-  {name:'出門和家裡的安全', mod:'身體', qs:[
-    {sec:1, key:'系安全帶', text:'坐車時前排後排都系安全帶'},
-    {sec:1, key:'不酒駕', text:'開車不超速、不酒駕', hint:'不開車可以跳過'},
-    {sec:1, key:'戴頭盔', text:'騎電動車、電單車戴頭盔並扣好', hint:'不騎可以跳過'},
-    {sec:1, key:'不推進樓道', text:'電動車不推進樓道，不在家裡充電', hint:'沒有電動車可以跳過'},
-    {sec:1, key:'煙霧報警器', text:'家裡裝了煙霧報警器'},
-    {sec:1, key:'燃氣軟管', text:'燃氣軟管和灶具到期換過，沒自己改過管道', hint:'家裡不用燃氣可以跳過'},
-    {sec:1, key:'野生蘑菇', text:'不採、不買、不吃野生蘑菇'},
-    {sec:1, key:'安全套', text:'和不固定的伴侶發生關係，全程用安全套', hint:'沒有這種情況可以跳過'},
-    {sec:1, key:'安全座椅', text:'孩子坐車用安全座椅，不抱在懷裡', when:p => p.kid === 'y'},
-    {sec:1, key:'限位器', text:'窗戶和陽台裝了限位器或護欄', when:p => p.kid === 'y'},
+  {name:'出街同屋企安全', mod:'身體', qs:[
+    {sec:1, key:'系安全帶', text:'搭車前排後排都有扣安全帶'},
+    {sec:1, key:'唔酒後駕駛', text:'揸車唔超速、唔酒後駕駛', hint:'唔揸車可以跳過'},
+    {sec:1, key:'戴頭盔', text:'揸電單車或者踩單車有戴頭盔並扣好', hint:'唔揸唔踩可以跳過'},
+    {sec:1, key:'不推進樓道', text:'唔會將電動滑板車／鋰電池推入大廈走廊或者放喺屋企充電', hint:'冇電動代步工具可以跳過'},
+    {sec:1, key:'煙霧報警器', text:'屋企裝咗煙霧警報器'},
+    {sec:1, key:'氣體軟喉', text:'氣體軟喉同爐具到期有換，冇自己改喉管', hint:'屋企唔用煤氣／石油氣可以跳過'},
+    {sec:1, key:'野生蘑菇', text:'唔採、唔買、唔食野生菇'},
+    {sec:1, key:'安全套', text:'同非固定伴侶發生關係，全程用安全套', hint:'冇呢個情況可以跳過'},
+    {sec:1, key:'安全座椅', text:'細路搭私家車用安全座椅，唔係抱喺懷入面', when:p => p.kid === 'y'},
+    {sec:1, key:'限位器', text:'窗戶同露台裝咗窗花或者限位器', when:p => p.kid === 'y'},
   ]},
-  {name:'吃藥', mod:'身體', qs:[
-    {sec:34, key:'對乙酰氨基酚', text:'同時吃兩種感冒藥或止痛藥之前，會先看成分表'},
-    {sec:34, key:'普通感冒別找醫生要抗生素', text:'普通感冒不找醫生要抗生素'},
-    {sec:34, key:'頭孢、甲硝唑', text:'吃頭孢、甲硝唑期間和停藥後一週不喝酒'},
-    {sec:2, key:'有高血壓、高血脂', text:'有高血壓、高血脂的，在按醫囑規律吃藥', hint:'沒有這些病可以跳過'},
+  {name:'食藥', mod:'身體', qs:[
+    {sec:34, key:'對乙酰氨基酚', text:'同時食兩種傷風感冒藥或者止痛藥之前，會先睇成分表（唔好重複食撲熱息痛）'},
+    {sec:34, key:'普通感冒別找醫生要抗生素', text:'普通傷風感冒唔會搵醫生攞抗生素'},
+    {sec:34, key:'頭孢、甲硝唑', text:'食頭孢、甲硝唑期間同停藥後一星期唔飲酒'},
+    {sec:2, key:'有高血壓、高血脂', text:'有高血壓、高血脂嘅，有跟足醫生處方規律食藥', hint:'冇呢啲病可以跳過'},
   ]},
-  {name:'檢查和疫苗', mod:'身體', qs:[
-    {sec:1, key:'量血壓', text:'最近一年量過血壓，高了在吃藥控制'},
-    {sec:1, key:'空腹血糖', text:'查過空腹血糖', hint:'這條針對超重的人，不適用可以跳過', when:p => ageAtLeast(p,35)},
-    {sec:1, key:'乙肝兩對半', rev:2, text:'核對過乙肝接種史，需要補種的已按醫生建議接種', hint:'接種後抗體下降，不一定需要重打；拿不準可先查原條目'},
-    {sec:1, key:'幽門螺桿菌', text:'查過幽門螺桿菌'},
-    {sec:1, key:'HPV 疫苗', text:'打過 HPV 疫苗', when:p => p.sex === 'f'},
-    {sec:1, key:'宮頸癌篩查', text:'做過宮頸癌篩查', when:p => p.sex === 'f' && ageAtLeast(p,30)},
-    {sec:1, key:'乳腺癌篩查', text:'近兩年做過乳腺鉬靶', when:p => p.sex === 'f' && ageAtLeast(p,40)},
-    {sec:1, key:'結直腸癌篩查', text:'做過結直腸癌篩查（大便潛血或腸鏡）', when:p => ageAtLeast(p,45)},
-    {sec:1, key:'流感疫苗', text:'每年打流感疫苗', when:p => ageAtLeast(p,60)},
-    {sec:1, key:'帶狀皰疹疫苗', text:'打過帶狀皰疹疫苗', when:p => ageAtLeast(p,50)},
+  {name:'檢查同疫苗', mod:'身體', qs:[
+    {sec:1, key:'量血壓', text:'近一年量過血壓，偏高嘅有食藥控制'},
+    {sec:1, key:'空腹血糖', text:'驗過空腹血糖', hint:'呢條針對超重人士，唔適用可以跳過', when:p => ageAtLeast(p,35)},
+    {sec:1, key:'驗乙型肝炎抗原同抗體', rev:2, text:'核對過乙型肝炎接種紀錄，需要補打嘅已按醫生建議接種', hint:'打完針抗體跌咗，唔一定需要再打；唔肯定可以睇返原條目'},
+    {sec:1, key:'幽門螺桿菌', text:'驗過幽門螺桿菌'},
+    {sec:1, key:'HPV 疫苗', text:'打過 HPV（子宮頸癌）疫苗', when:p => p.sex === 'f'},
+    {sec:1, key:'宮頸癌篩查', text:'做過子宮頸癌篩查', when:p => p.sex === 'f' && ageAtLeast(p,30)},
+    {sec:1, key:'乳腺癌篩查', text:'近兩年做過乳房 X 光造影檢查', when:p => p.sex === 'f' && ageAtLeast(p,40)},
+    {sec:1, key:'結直腸癌篩查', text:'做過大腸癌篩查（大便隱血測試或大腸鏡）', when:p => ageAtLeast(p,45)},
+    {sec:1, key:'流感疫苗', text:'每年打季節性流感疫苗', when:p => ageAtLeast(p,60)},
+    {sec:1, key:'帶狀皰疹疫苗', text:'打過生蛇（帶狀皰疹）疫苗', when:p => ageAtLeast(p,50)},
     {sec:1, key:'肺炎球菌疫苗', text:'打過肺炎球菌疫苗', when:p => ageAtLeast(p,65)},
     {sec:1, key:'骨密度', text:'做過骨密度檢查', when:p => p.sex === 'f' && ageAtLeast(p,65)},
   ]},
   {name:'急救常識', mod:'急救常識', qs:[
-    {sec:13, key:'有人倒地沒呼吸', text:'看到有人倒地沒呼吸，知道要立刻用力按壓胸口，並讓旁人找 AED'},
-    {sec:13, key:'突然嘴歪', text:'知道突然嘴歪、一側胳膊沒勁要直接打 999，不自己開車去'},
-    {sec:13, key:'胸口壓著疼', text:'知道胸口壓著疼超過 15 分鐘不緩解要打 999'},
-    {sec:13, key:'有人噎住', text:'會給噎住的人做拍背加腹部衝擊'},
-    {sec:13, key:'燙傷後', text:'知道燙傷先用涼的流水衝 20 分鐘，不抹牙膏醬油'},
-    {sec:13, key:'被狗、貓咬傷', text:'被貓狗咬傷或抓破皮，會先沖洗再當天去打疫苗'},
-    {sec:13, key:'誤服', text:'知道誤服清潔劑、農藥不催吐，帶上瓶子去醫院'},
-    {sec:13, key:'火災時', text:'知道火災時貼地走、先摸門、走樓梯不坐電梯'},
-    {sec:13, key:'嬰兒噎住', text:'會給不滿 1 歲的嬰兒做拍背加按胸', when:p => p.kid === 'y'},
+    {sec:13, key:'有人倒地沒呼吸', text:'見到有人暈低冇呼吸，知要即刻用力按心口，叫隔離嘅人搵 AED'},
+    {sec:13, key:'突然嘴歪', text:'知突然嘴歪、半邊手腳無力要即刻打 999，唔好自己揸車去醫院'},
+    {sec:13, key:'胸口壓著疼', text:'知心口好似有嘢壓住痛超過 15 分鐘唔散要打 999'},
+    {sec:13, key:'有人噎住', text:'識幫鯁親嘅人拍背同做腹部衝擊法'},
+    {sec:13, key:'燙傷後', text:'知焫親／淥親要先用涼水長沖 20 分鐘，唔好搽牙膏或者豉油'},
+    {sec:13, key:'被狗、貓咬傷', text:'俾貓狗咬傷或者抓損皮膚，會先沖洗乾淨再即日去求醫／打疫苗'},
+    {sec:13, key:'誤服', text:'知誤吞清潔劑等化學品唔好扣喉催吐，帶埋個樽去急症室'},
+    {sec:13, key:'火災時', text:'知火警時低身爬行、先摸門板、行樓梯唔搭𨋢'},
+    {sec:13, key:'嬰兒噎住', text:'識幫未夠 1 歲嘅 BB 做拍背加按胸急救', when:p => p.kid === 'y'},
   ]},
-  {name:'精力和情緒', mod:'精力', qs:[
-    {sec:3, key:'關掉非必要通知', text:'關掉了手機上不必要的通知，工作時手機放在看不到的地方'},
-    {sec:3, key:'固定起牀時間', text:'週末也基本按平時的時間起牀'},
-    {sec:3, key:'下午兩點以後', text:'下午兩點以後不喝咖啡、濃茶'},
-    {sec:3, key:'到點就睡', text:'不會為了打遊戲、刷短片熬夜'},
-    {sec:3, key:'睡前一小時', text:'睡前一小時不看手機'},
-    {sec:3, key:'別人過得怎麼樣', text:'不會每天刷同齡人的動態'},
-    {sec:3, key:'49 小時', text:'每週工作時間基本不超過 50 小時', hint:'沒在上班可以跳過'},
-    {sec:3, key:'學會拒絕', text:'不想接的請求能說出「不」'},
-    {sec:22, key:'定期和人見面', text:'定期和朋友家人見面，不是心情差了才找人'},
+  {name:'精力同情緒', mod:'精力', qs:[
+    {sec:3, key:'關掉非必要通知', text:'熄咗手機唔必要嘅通知，做嘢時將手機放喺睇唔到嘅位'},
+    {sec:3, key:'固定起牀時間', text:'放假週末都基本跟返平時個時間起身'},
+    {sec:3, key:'下午兩點以後', text:'下晝兩點後唔飲咖啡、濃茶'},
+    {sec:3, key:'到點就睡', text:'唔會為咗打機、碌短片而捱夜'},
+    {sec:3, key:'睡前一小時', text:'瞓覺前一個鐘唔睇手機'},
+    {sec:3, key:'別人過得怎麼樣', text:'唔會日日碌同齡人嘅社交動態'},
+    {sec:3, key:'49 小時', text:'每星期工時基本唔超過 50 個鐘', hint:'冇返工可以跳過'},
+    {sec:3, key:'學會拒絕', text:'唔想接嘅要求可以講「唔好／唔得」'},
+    {sec:22, key:'定期和人見面', text:'定期約朋友屋企人見面，唔係唔開心先搵人'},
   ]},
   {name:'錢', mod:'錢', qs:[
-    {sec:5, key:'自動續費', text:'關掉了不用的自動續費'},
-    {sec:5, key:'個稅彙算', text:'每年做個稅彙算，該填的專項附加扣除都填了', hint:'沒有工資收入可以跳過'},
-    {sec:5, key:'最低還款', text:'不用信用卡最低還款，不開消費分期和消費貸'},
-    {sec:5, key:'先存出', text:'存了 3 到 6 個月生活費的應急金，能隨時取'},
-    {sec:5, key:'高收益', text:'看到「保本」「高收益」「穩賺」會直接走開'},
-    {sec:5, key:'家庭共濟', text:'在醫保 App 上辦了家庭共濟', hint:'沒有職工醫保可以跳過'},
-    {sec:5, key:'三者險', text:'開車的話，三者險買夠了', hint:'沒有車可以跳過'},
-    {sec:5, key:'定期壽險', text:'家裡有人靠你的收入過日子，你買了定期壽險', hint:'家裡沒人靠你收入可以跳過'},
-    {sec:5, key:'寬基指數', text:'長期投資的錢放在寬基指數基金，而不是主動基金或個股', hint:'沒有投資可以跳過'},
+    {sec:5, key:'自動續費', text:'熄晒唔用嘅自動續費／自動轉賬'},
+    {sec:5, key:'個稅彙算', text:'每年五月報薪俸稅，應報嘅免稅額同扣除（如強積金 TVC）都填晒', hint:'冇人工收入可以跳過'},
+    {sec:5, key:'最低還款', text:'唔會只還信用卡最低還款額，唔會亂做消費分期或者借私貸'},
+    {sec:5, key:'先存出', text:'儲起咗 3 至 6 個月生活費嘅應急錢，隨時攞得返'},
+    {sec:5, key:'高收益', text:'見到「保本」「高息」「穩賺」會直接行開'},
+    {sec:5, key:'家庭共濟', text:'已幫屋企兩公婆辦好長者醫療券配偶共用', hint:'屋企冇年滿 65 歲長者夫婦可以跳過'},
+    {sec:5, key:'三者險', text:'有揸車嘅話，第三者責任保險（三保）保額買夠', hint:'冇車可以跳過'},
+    {sec:5, key:'定期壽險', text:'屋企有人靠你份人工生活，你有買定期人壽保險', hint:'屋企冇人靠你份收入可以跳過'},
+    {sec:5, key:'寬基指數', text:'長期投資嘅錢擺喺低費率指數基金／ETF，而唔係主動基金或者單隻股票', hint:'冇投資可以跳過'},
   ]},
-  {name:'賬號與防騙', mod:'賬號與防騙', qs:[
-    {sec:14, key:'二次驗證', text:'郵箱、支付、社交賬號都開了二次驗證'},
-    {sec:14, key:'郵箱密碼單獨', text:'郵箱密碼單獨一個，沒在別的網站用過'},
-    {sec:14, key:'鎖屏密碼', text:'手機設了鎖屏密碼，SIM 卡設了 PIN 碼'},
-    {sec:8, key:'通訊錄裡的舊號碼', text:'家人影片或電話要你轉賬，會先掛斷，用通訊錄裡的舊號碼打回去核實'},
-    {sec:8, key:'不把銀行卡', text:'從不把銀行卡、手機卡、支付賬號借給別人'},
-    {sec:8, key:'信貸報告', text:'查過自己的個人信貸報告'},
-    {sec:8, key:'簽字前', text:'簽字前會把紙看完，不在空白紙上籤'},
+  {name:'賬號同防騙', mod:'賬號與防騙', qs:[
+    {sec:14, key:'二次驗證', text:'電郵、付款、社交賬號都開咗雙重認證（2FA）'},
+    {sec:14, key:'郵箱密碼單獨', text:'主電郵密碼獨立一個，冇喺其他網站重複用'},
+    {sec:14, key:'鎖屏密碼', text:'手機設咗鎖屏密碼，SIM 卡設咗 PIN 碼'},
+    {sec:8, key:'通訊錄裡的舊號碼', text:'屋企人打電話或者視像叫你過數，會先收線，再打通訊錄原有號碼核實'},
+    {sec:8, key:'不把銀行卡', text:'從來唔借銀行戶口、手機卡、FPS／電子錢包戶口畀人'},
+    {sec:8, key:'信貸報告', text:'查過自己嘅個人信貸報告（如 TU）'},
+    {sec:8, key:'簽字前', text:'簽名前會睇清楚晒份嘢，唔會喺空白紙上面簽名'},
   ]},
 ];
 const MODS = ['身體', '急救常識', '精力', '錢', '賬號與防騙'];
@@ -331,18 +332,18 @@ function seg(name, opts, cur){
   return `<div class="seg" role="group">` + opts.map(([v, t, cls]) =>
     `<button type="button" data-k="${esc(name)}" data-v="${v}" class="${cls||''}" aria-pressed="${cur === v}">${t}</button>`).join('') + `</div>`;
 }
-const YN = [['y','做到了','yes'],['n','沒做到','no'],['s','跳過']];
+const YN = [['y','做到','yes'],['n','未做到','no'],['s','跳過']];
 
 function renderAsk(updateProfile = true){
   const p = profile();
-  let h = `<h2 style="border-top:0;padding-top:0;margin-top:0">基本情況<small>決定問哪些題</small></h2>`;
+  let h = `<h2 style="border-top:0;padding-top:0;margin-top:0">基本情況<small>決定問邊啲題</small></h2>`;
   for (const f of PROFILE) {
     const control = f.type === 'number'
       ? `<input class="profile-age" id="profile-age" type="number" inputmode="numeric" min="0" max="120" step="1" data-k="p:${f.id}" aria-label="${f.text}" value="${esc(String(ans['p:'+f.id] ?? ''))}">`
       : seg('p:'+f.id, f.opts, ans['p:'+f.id]);
     h += `<div class="q"><div class="txt">${f.text}</div>${control}</div>`;
   }
-  h += `<div class="q"><div class="txt">想查哪幾塊<small>點一下取消，不查的整塊不出題</small></div><div class="mods">`
+  h += `<div class="q"><div class="txt">想查邊幾範<small>撳一下取消，唔查嘅成範唔出題</small></div><div class="mods">`
     + MODS.map(m => `<button type="button" data-mod="${m}" aria-pressed="${modOn(m)}">${m}</button>`).join('') + `</div></div>`;
   if (updateProfile) document.getElementById('profile-qs').innerHTML = h;
   h = '';
@@ -371,11 +372,11 @@ function card(e, also){
     <div class="cost">要花的：${esc(plain(e.cost))}</div>${alsoH}
   </div>`;
 }
-/* 沒做到的事按「要不要改習慣」分三堆：成本標籤裡的毅力一項直接決定 */
+/* 未做到嘅事按「要唔要改習慣」分三堆：成本標籤入面嘅毅力一項直接決定 */
 const PILES = [
-  {will:'否', name:'一次辦完就行', sub:'做一次或者記住就夠，不用改習慣'},
-  {will:'些', name:'要改一個習慣', sub:'要忍一點不適，堅持幾週就成了習慣'},
-  {will:'是', name:'要長期堅持', sub:'和慣性長期對著幹，最難，挑一件慢慢來'},
+  {will:'否', name:'做一次搞掂', sub:'做一次或者記住就夠，唔使改習慣'},
+  {will:'些', name:'要改一個習慣', sub:'要忍少少唔舒服，堅持幾個星期就成習慣'},
+  {will:'是', name:'要長期堅持', sub:'同慣性長期鬥爭，最難，揀一件慢慢嚟'},
 ];
 const WILL = {'否':0,'些':1,'是':2};
 const byValue = (a, b) => RANK[a.entry.ratio] - RANK[b.entry.ratio] || LV[a.entry.level] - LV[b.entry.level]
@@ -398,29 +399,29 @@ function renderOut(){
   const easy = no.filter(q => q.entry.will === '否'), free = easy.filter(q => q.entry.money === '0');
   const good = no.filter(q => q.entry.ratio !== '一般'), disp = no.filter(q => q.entry.dispute);
   const weak = groups.find(r => r.t >= 2 && r.pct < 1);
-  let v = `你答了 ${answered} 題，做到 <b>${yes.length}</b> 項，沒做到 <b>${no.length}</b> 項。`;
-  if (answered > 0 && !no.length) v += '書裡這些事你都做到了。';
-  else if (!answered) v += '你還沒有回答任何具體題目，返回答題後查看分析。';
-  if (weak) v += `漏得最多的是「${esc(weak.g.name)}」，${weak.t} 項裡做到 ${weak.y} 項。`;
-  if (easy.length) v += `沒做到的裡有 <b>${easy.length}</b> 項一次辦完就行，不用改習慣` + (free.length ? `，其中 ${free.length} 項不花錢。` : '。');
-  if (disp.length) v += `有 ${disp.length} 項證據有爭議，先看原條目的備註再決定。`;
+  let v = `你答咗 ${answered} 題，做到 <b>${yes.length}</b> 項，未做到 <b>${no.length}</b> 項。`;
+  if (answered > 0 && !no.length) v += '書入面呢啲事你都做齊晒。';
+  else if (!answered) v += '你仲未答任何具體題目，返去答題再睇分析。';
+  if (weak) v += `漏得最多嘅係「${esc(weak.g.name)}」，${weak.t} 項入面做到 ${weak.y} 項。`;
+  if (easy.length) v += `未做到嘅入面有 <b>${easy.length}</b> 項做一次就搞掂，唔使改習慣` + (free.length ? `，當中 ${free.length} 項唔使錢。` : '。');
+  if (disp.length) v += `有 ${disp.length} 項證據有爭議，先睇原條目備註再決定。`;
   document.getElementById('verdict').innerHTML = v;
 
   document.getElementById('sum').innerHTML =
-    `<div class="tile"><b>${answered ? Math.round(yes.length / answered * 100) : 0}%</b><span>答過的題裡做到的比例</span></div>` +
-    `<div class="tile"><b>${no.length}</b><span>還沒做到</span></div>` +
-    `<div class="tile r3"><b>${good.length}</b><span>其中性價比高或極高</span></div>` +
-    `<div class="tile r2"><b>${easy.length}</b><span>其中一次辦完就行</span></div>`;
+    `<div class="tile"><b>${answered ? Math.round(yes.length / answered * 100) : 0}%</b><span>答過嘅題入面做到嘅比例</span></div>` +
+    `<div class="tile"><b>${no.length}</b><span>仲未做到</span></div>` +
+    `<div class="tile r3"><b>${good.length}</b><span>當中性價比高或極高</span></div>` +
+    `<div class="tile r2"><b>${easy.length}</b><span>當中做一次搞掂</span></div>`;
 
-  // 先做這三件：性價比最高的排前；同檔裡先挑不用改習慣的
+  // 先做呢三件：性價比最高排前；同檔先揀唔使改習慣嘅
   const top = no.slice(0, 3);
-  const topTitle = `先做這${top.length === 3 ? '三' : top.length === 2 ? '兩' : '一'}件`;
+  const topTitle = `先做呢${top.length === 3 ? '三' : top.length === 2 ? '兩' : '一'}件`;
   const alsoOf = q => (q.also || []).map(a => find(a.sec, a.key)).filter(Boolean);
   let h = '';
-  if (top.length) h += `<h2>${topTitle}<small>沒做到的裡性價比最高的</small></h2><ol class="top3">`
+  if (top.length) h += `<h2>${topTitle}<small>未做到嘅入面性價比最高</small></h2><ol class="top3">`
     + top.map(q => `<li><a href="#c-${q.entry.sec}-${q.entry.n}">${esc(plain(q.entry.title))}</a> <span class="why">性價比${q.entry.ratio}，證據 ${q.entry.grade} 級，${PILES.find(p => p.will === q.entry.will)?.name ?? ''}</span></li>`).join('') + '</ol>'
     + `<div class="copy-tools">
-      <button class="btn" id="copy-actions" type="button">複製這幾件事</button>
+      <button class="btn" id="copy-actions" type="button">複製呢幾件事</button>
       <p class="copy-status" id="copy-status" role="status" aria-live="polite" aria-atomic="true"></p>
       <div id="copy-fallback" hidden>
         <label for="copy-text">行動清單</label>
@@ -459,12 +460,12 @@ document.getElementById('todo').addEventListener('click', async ev => {
   status.textContent = '正在複製…';
   try {
     await navigator.clipboard.writeText(text.value);
-    if (b.isConnected && !document.getElementById('out').hidden) status.textContent = '已複製，可以粘貼到備忘錄或待辦應用。';
+    if (b.isConnected && !document.getElementById('out').hidden) status.textContent = '已複製，可以貼去備忘錄或者待辦 app。';
   } catch (err) {
     // 等待剪貼板權限時可能已經返回改答案，不把焦點拉回舊結果。
     if (!b.isConnected || document.getElementById('out').hidden) return;
     fallback.hidden = false;
-    status.textContent = '無法自動複製，請在下方手動複製清單。';
+    status.textContent = '自動複製唔到，請喺下面手動複製清單。';
     text.focus();
     text.select();
     text.scrollTop = 0;
@@ -486,7 +487,7 @@ document.getElementById('qs').addEventListener('input', ev => {
   save(); renderAsk(false);
 });
 document.getElementById('go').addEventListener('click', () => {
-  if (!profileDone()) { document.getElementById('prog').textContent = '請填完整基本情況，年齡填 0 到 120 的整數'; return; }
+  if (!profileDone()) { document.getElementById('prog').textContent = '請填晒基本情況，年齡填 0 至 120 嘅整數'; return; }
   renderOut(); show('out');
 });
 document.getElementById('back').addEventListener('click', () => show('ask'));
